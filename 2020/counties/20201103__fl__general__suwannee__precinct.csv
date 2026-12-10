@@ -1,6 +1,6 @@
 county,precinct,office,district,party,candidate,votes,early_voting,absentee,election_day,provisional
-Suwannee,Precinct 1 - Recreation Center,,,,Ballots Cast,1560,683,482,395,0
-Suwannee,Precinct 1 - Recreation Center,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 1 - Recreation Center,Ballots Cast,,,,1560,683,482,395,0
+Suwannee,Precinct 1 - Recreation Center,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 1 - Recreation Center,President,,REP,Donald J. Trump,638,278,152,208,0
 Suwannee,Precinct 1 - Recreation Center,President,,DEM,Joseph R. Biden,908,401,327,180,0
 Suwannee,Precinct 1 - Recreation Center,President,,LPF,Jo Jorgensen,6,1,0,5,0
@@ -23,8 +23,8 @@ Suwannee,Precinct 1 - Recreation Center,State House,10,REP,Chuck Brannan,662,296
 Suwannee,Precinct 1 - Recreation Center,State House,10,DEM,Rock Aboujaoude Jr,802,345,290,167,0
 Suwannee,Precinct 1 - Recreation Center,State House,10,,Over Votes,1,1,0,0,0
 Suwannee,Precinct 1 - Recreation Center,State House,10,,Under Votes,95,41,37,17,0
-Suwannee,Precinct 2 - Church of God,,,,Ballots Cast,1590,711,485,393,1
-Suwannee,Precinct 2 - Church of God,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 2 - Church of God,Ballots Cast,,,,1590,711,485,393,1
+Suwannee,Precinct 2 - Church of God,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 2 - Church of God,President,,REP,Donald J. Trump,1181,556,308,316,1
 Suwannee,Precinct 2 - Church of God,President,,DEM,Joseph R. Biden,385,150,161,74,0
 Suwannee,Precinct 2 - Church of God,President,,LPF,Jo Jorgensen,9,3,4,2,0
@@ -47,8 +47,8 @@ Suwannee,Precinct 2 - Church of God,State House,10,REP,Chuck Brannan,1169,538,31
 Suwannee,Precinct 2 - Church of God,State House,10,DEM,Rock Aboujaoude Jr,346,132,144,70,0
 Suwannee,Precinct 2 - Church of God,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 2 - Church of God,State House,10,,Under Votes,75,41,24,10,0
-Suwannee,Precinct 3 - Presbyterian Church,,,,Ballots Cast,1322,541,440,340,1
-Suwannee,Precinct 3 - Presbyterian Church,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 3 - Presbyterian Church,Ballots Cast,,,,1322,541,440,340,1
+Suwannee,Precinct 3 - Presbyterian Church,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 3 - Presbyterian Church,President,,REP,Donald J. Trump,984,412,294,278,0
 Suwannee,Precinct 3 - Presbyterian Church,President,,DEM,Joseph R. Biden,322,122,141,58,1
 Suwannee,Precinct 3 - Presbyterian Church,President,,LPF,Jo Jorgensen,4,3,0,1,0
@@ -71,8 +71,8 @@ Suwannee,Precinct 3 - Presbyterian Church,State House,10,REP,Chuck Brannan,986,4
 Suwannee,Precinct 3 - Presbyterian Church,State House,10,DEM,Rock Aboujaoude Jr,282,113,115,54,0
 Suwannee,Precinct 3 - Presbyterian Church,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 3 - Presbyterian Church,State House,10,,Under Votes,54,18,22,14,0
-Suwannee,Precinct 4 - Coliseum,,,,Ballots Cast,1853,832,578,442,1
-Suwannee,Precinct 4 - Coliseum,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 4 - Coliseum,Ballots Cast,,,,1853,832,578,442,1
+Suwannee,Precinct 4 - Coliseum,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 4 - Coliseum,President,,REP,Donald J. Trump,1459,685,403,370,1
 Suwannee,Precinct 4 - Coliseum,President,,DEM,Joseph R. Biden,376,140,169,67,0
 Suwannee,Precinct 4 - Coliseum,President,,LPF,Jo Jorgensen,7,4,0,3,0
@@ -88,15 +88,15 @@ Suwannee,Precinct 4 - Coliseum,U.S. House,2,DEM,Write-In,7,2,4,1,0
 Suwannee,Precinct 4 - Coliseum,U.S. House,2,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 4 - Coliseum,U.S. House,2,,Under Votes,203,76,80,47,0
 Suwannee,Precinct 4 - Coliseum,State Senate,5,REP,Jennifer Bradley,1440,680,407,352,1
-Suwannee,Precinct 4 - Coliseum,State Senate,5,DEM,Melina Rayna Barratt,346,137,147,65,0
+Suwannee,Precinct 4 - Coliseum,State Senate,5,DEM,Melina Rayna Barratt,346,134,147,65,0
 Suwannee,Precinct 4 - Coliseum,State Senate,5,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 4 - Coliseum,State Senate,5,,Under Votes,67,18,24,25,0
 Suwannee,Precinct 4 - Coliseum,State House,10,REP,Chuck Brannan,1477,691,421,364,1
 Suwannee,Precinct 4 - Coliseum,State House,10,DEM,Rock Aboujaoude Jr,303,120,132,51,0
 Suwannee,Precinct 4 - Coliseum,State House,10,,Over Votes,1,1,0,0,0
 Suwannee,Precinct 4 - Coliseum,State House,10,,Under Votes,72,20,25,27,0
-Suwannee,Precinct 5 - Diagnostic Center,,,,Ballots Cast,1163,534,352,277,0
-Suwannee,Precinct 5 - Diagnostic Center,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 5 - Diagnostic Center,Ballots Cast,,,,1163,534,352,277,0
+Suwannee,Precinct 5 - Diagnostic Center,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 5 - Diagnostic Center,President,,REP,Donald J. Trump,900,431,235,234,0
 Suwannee,Precinct 5 - Diagnostic Center,President,,DEM,Joseph R. Biden,248,96,112,40,0
 Suwannee,Precinct 5 - Diagnostic Center,President,,LPF,Jo Jorgensen,11,6,2,3,0
@@ -119,8 +119,8 @@ Suwannee,Precinct 5 - Diagnostic Center,State House,10,REP,Chuck Brannan,900,437
 Suwannee,Precinct 5 - Diagnostic Center,State House,10,DEM,Rock Aboujaoude Jr,210,77,94,39,0
 Suwannee,Precinct 5 - Diagnostic Center,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 5 - Diagnostic Center,State House,10,,Under Votes,53,20,23,10,0
-Suwannee,Precinct 6 - Luraville,,,,Ballots Cast,1185,374,377,430,4
-Suwannee,Precinct 6 - Luraville,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 6 - Luraville,Ballots Cast,,,,1185,374,377,430,4
+Suwannee,Precinct 6 - Luraville,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 6 - Luraville,President,,REP,Donald J. Trump,985,336,265,380,4
 Suwannee,Precinct 6 - Luraville,President,,DEM,Joseph R. Biden,186,36,110,40,0
 Suwannee,Precinct 6 - Luraville,President,,LPF,Jo Jorgensen,7,1,0,6,0
@@ -143,8 +143,8 @@ Suwannee,Precinct 6 - Luraville,State House,10,REP,Chuck Brannan,981,330,272,375
 Suwannee,Precinct 6 - Luraville,State House,10,DEM,Rock Aboujaoude Jr,168,33,95,40,0
 Suwannee,Precinct 6 - Luraville,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 6 - Luraville,State House,10,,Under Votes,36,11,10,15,0
-Suwannee,Precinct 7 - Mt. Gilead,,,,Ballots Cast,786,300,245,239,2
-Suwannee,Precinct 7 - Mt. Gilead,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 7 - Mt. Gilead,Ballots Cast,,,,786,300,245,239,2
+Suwannee,Precinct 7 - Mt. Gilead,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 7 - Mt. Gilead,President,,REP,Donald J. Trump,630,262,155,212,1
 Suwannee,Precinct 7 - Mt. Gilead,President,,DEM,Joseph R. Biden,149,38,85,25,1
 Suwannee,Precinct 7 - Mt. Gilead,President,,LPF,Jo Jorgensen,2,0,0,2,0
@@ -167,8 +167,8 @@ Suwannee,Precinct 7 - Mt. Gilead,State House,10,REP,Chuck Brannan,636,258,162,21
 Suwannee,Precinct 7 - Mt. Gilead,State House,10,DEM,Rock Aboujaoude Jr,126,32,75,19,0
 Suwannee,Precinct 7 - Mt. Gilead,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 7 - Mt. Gilead,State House,10,,Under Votes,24,10,8,5,1
-Suwannee,Precinct 8 - Rocky Sink,,,,Ballots Cast,948,347,266,330,5
-Suwannee,Precinct 8 - Rocky Sink,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 8 - Rocky Sink,Ballots Cast,,,,948,347,266,330,5
+Suwannee,Precinct 8 - Rocky Sink,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 8 - Rocky Sink,President,,REP,Donald J. Trump,772,309,182,278,3
 Suwannee,Precinct 8 - Rocky Sink,President,,DEM,Joseph R. Biden,160,35,80,44,1
 Suwannee,Precinct 8 - Rocky Sink,President,,LPF,Jo Jorgensen,9,2,1,6,0
@@ -191,8 +191,8 @@ Suwannee,Precinct 8 - Rocky Sink,State House,10,REP,Chuck Brannan,774,309,177,28
 Suwannee,Precinct 8 - Rocky Sink,State House,10,DEM,Rock Aboujaoude Jr,132,27,73,31,1
 Suwannee,Precinct 8 - Rocky Sink,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 8 - Rocky Sink,State House,10,,Under Votes,42,11,16,14,1
-Suwannee,Precinct 9 - Dowling Park,,,,Ballots Cast,1255,604,460,191,0
-Suwannee,Precinct 9 - Dowling Park,,,,Ballots Cast Blank,1,0,1,0,0
+Suwannee,Precinct 9 - Dowling Park,Ballots Cast,,,,1255,604,460,191,0
+Suwannee,Precinct 9 - Dowling Park,Ballots Cast Blank,,,,1,0,1,0,0
 Suwannee,Precinct 9 - Dowling Park,President,,REP,Donald J. Trump,997,520,310,167,0
 Suwannee,Precinct 9 - Dowling Park,President,,DEM,Joseph R. Biden,233,76,138,19,0
 Suwannee,Precinct 9 - Dowling Park,President,,LPF,Jo Jorgensen,6,3,1,2,0
@@ -215,8 +215,8 @@ Suwannee,Precinct 9 - Dowling Park,State House,10,REP,Chuck Brannan,984,504,321,
 Suwannee,Precinct 9 - Dowling Park,State House,10,DEM,Rock Aboujaoude Jr,190,61,107,22,0
 Suwannee,Precinct 9 - Dowling Park,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 9 - Dowling Park,State House,10,,Under Votes,81,39,32,10,0
-Suwannee,Precinct 10 - McAlpin,,,,Ballots Cast,1428,542,406,478,2
-Suwannee,Precinct 10 - McAlpin,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 10 - McAlpin,Ballots Cast,,,,1428,542,406,478,2
+Suwannee,Precinct 10 - McAlpin,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 10 - McAlpin,President,,REP,Donald J. Trump,1155,455,265,433,2
 Suwannee,Precinct 10 - McAlpin,President,,DEM,Joseph R. Biden,254,81,132,41,0
 Suwannee,Precinct 10 - McAlpin,President,,LPF,Jo Jorgensen,5,2,1,2,0
@@ -239,8 +239,8 @@ Suwannee,Precinct 10 - McAlpin,State House,10,REP,Chuck Brannan,1152,450,277,423
 Suwannee,Precinct 10 - McAlpin,State House,10,DEM,Rock Aboujaoude Jr,223,68,117,38,0
 Suwannee,Precinct 10 - McAlpin,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 10 - McAlpin,State House,10,,Under Votes,53,24,12,17,0
-Suwannee,Precinct 11 - O'Brien,,,,Ballots Cast,1467,588,373,503,3
-Suwannee,Precinct 11 - O'Brien,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 11 - O'Brien,Ballots Cast,,,,1467,588,373,503,3
+Suwannee,Precinct 11 - O'Brien,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 11 - O'Brien,President,,REP,Donald J. Trump,1202,494,255,450,3
 Suwannee,Precinct 11 - O'Brien,President,,DEM,Joseph R. Biden,241,87,109,45,0
 Suwannee,Precinct 11 - O'Brien,President,,LPF,Jo Jorgensen,10,4,0,6,0
@@ -263,8 +263,8 @@ Suwannee,Precinct 11 - O'Brien,State House,10,REP,Chuck Brannan,1189,485,257,444
 Suwannee,Precinct 11 - O'Brien,State House,10,DEM,Rock Aboujaoude Jr,208,69,97,42,0
 Suwannee,Precinct 11 - O'Brien,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 11 - O'Brien,State House,10,,Under Votes,70,34,19,17,0
-Suwannee,Precinct 12 - Wellborn,,,,Ballots Cast,1669,468,498,700,3
-Suwannee,Precinct 12 - Wellborn,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 12 - Wellborn,Ballots Cast,,,,1669,468,498,700,3
+Suwannee,Precinct 12 - Wellborn,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 12 - Wellborn,President,,REP,Donald J. Trump,1385,413,352,618,2
 Suwannee,Precinct 12 - Wellborn,President,,DEM,Joseph R. Biden,255,50,135,69,1
 Suwannee,Precinct 12 - Wellborn,President,,LPF,Jo Jorgensen,14,4,4,6,0
@@ -287,8 +287,8 @@ Suwannee,Precinct 12 - Wellborn,State House,10,REP,Chuck Brannan,1409,412,367,62
 Suwannee,Precinct 12 - Wellborn,State House,10,DEM,Rock Aboujaoude Jr,221,41,117,62,1
 Suwannee,Precinct 12 - Wellborn,State House,10,,Over Votes,1,1,0,0,0
 Suwannee,Precinct 12 - Wellborn,State House,10,,Under Votes,38,14,14,10,0
-Suwannee,Precinct 13 - Branford,,,,Ballots Cast,1801,953,367,477,4
-Suwannee,Precinct 13 - Branford,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 13 - Branford,Ballots Cast,,,,1801,953,367,477,4
+Suwannee,Precinct 13 - Branford,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 13 - Branford,President,,REP,Donald J. Trump,1517,847,242,424,4
 Suwannee,Precinct 13 - Branford,President,,DEM,Joseph R. Biden,259,99,118,42,0
 Suwannee,Precinct 13 - Branford,President,,LPF,Jo Jorgensen,16,6,3,7,0
@@ -311,8 +311,8 @@ Suwannee,Precinct 13 - Branford,State House,10,REP,Chuck Brannan,1520,832,258,42
 Suwannee,Precinct 13 - Branford,State House,10,DEM,Rock Aboujaoude Jr,221,91,91,39,0
 Suwannee,Precinct 13 - Branford,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 13 - Branford,State House,10,,Under Votes,60,30,18,12,0
-Suwannee,Precinct 14 - Clayland,,,,Ballots Cast,863,302,259,302,0
-Suwannee,Precinct 14 - Clayland,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 14 - Clayland,Ballots Cast,,,,863,302,259,302,0
+Suwannee,Precinct 14 - Clayland,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 14 - Clayland,President,,REP,Donald J. Trump,705,254,188,263,0
 Suwannee,Precinct 14 - Clayland,President,,DEM,Joseph R. Biden,145,46,68,31,0
 Suwannee,Precinct 14 - Clayland,President,,LPF,Jo Jorgensen,1,0,0,1,0
@@ -335,8 +335,8 @@ Suwannee,Precinct 14 - Clayland,State House,10,REP,Chuck Brannan,720,256,196,268
 Suwannee,Precinct 14 - Clayland,State House,10,DEM,Rock Aboujaoude Jr,116,39,52,25,0
 Suwannee,Precinct 14 - Clayland,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 14 - Clayland,State House,10,,Under Votes,27,7,11,9,0
-Suwannee,Precinct 15 - Pinegrove,,,,Ballots Cast,1002,318,282,402,0
-Suwannee,Precinct 15 - Pinegrove,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 15 - Pinegrove,Ballots Cast,,,,1002,318,282,402,0
+Suwannee,Precinct 15 - Pinegrove,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 15 - Pinegrove,President,,REP,Donald J. Trump,844,275,197,372,0
 Suwannee,Precinct 15 - Pinegrove,President,,DEM,Joseph R. Biden,154,43,84,27,0
 Suwannee,Precinct 15 - Pinegrove,President,,LPF,Jo Jorgensen,4,0,1,3,0
@@ -359,8 +359,8 @@ Suwannee,Precinct 15 - Pinegrove,State House,10,REP,Chuck Brannan,830,268,199,36
 Suwannee,Precinct 15 - Pinegrove,State House,10,DEM,Rock Aboujaoude Jr,137,39,72,26,0
 Suwannee,Precinct 15 - Pinegrove,State House,10,,Over Votes,0,0,0,0,0
 Suwannee,Precinct 15 - Pinegrove,State House,10,,Under Votes,35,11,11,13,0
-Suwannee,Precinct 16 - Anchor Church,,,,Ballots Cast,1279,527,303,447,2
-Suwannee,Precinct 16 - Anchor Church,,,,Ballots Cast Blank,0,0,0,0,0
+Suwannee,Precinct 16 - Anchor Church,Ballots Cast,,,,1279,527,303,447,2
+Suwannee,Precinct 16 - Anchor Church,Ballots Cast Blank,,,,0,0,0,0,0
 Suwannee,Precinct 16 - Anchor Church,President,,REP,Donald J. Trump,1056,460,194,401,1
 Suwannee,Precinct 16 - Anchor Church,President,,DEM,Joseph R. Biden,210,66,102,41,1
 Suwannee,Precinct 16 - Anchor Church,President,,LPF,Jo Jorgensen,8,1,3,4,0

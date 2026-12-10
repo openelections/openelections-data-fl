@@ -1345,7 +1345,7 @@ Sumter,0113 113 ROYAL COMM BLDG,U.S. House,11,Dana Marie Cottrell,DEM,403,141,13
 Sumter,0113 113 ROYAL COMM BLDG,U.S. House,11,Over Votes,,0,0,0,0,,,
 Sumter,0113 113 ROYAL COMM BLDG,U.S. House,11,Under Votes,,18,,,,,,
 Sumter,0113 113 ROYAL COMM BLDG,State House,33,Brett T. Hage,REP,550,129,136,285,,,
-Sumter,0113 113 ROYAL COMM BLDG,State House,33,"Mamie ""Dee"" Melvin",DEM,141,133,,137,,,
+Sumter,0113 113 ROYAL COMM BLDG,State House,33,"Mamie ""Dee"" Melvin",DEM,411,141,137,133,,,
 Sumter,0113 113 ROYAL COMM BLDG,State House,33,Over Votes,,0,0,0,0,,,
 Sumter,0113 113 ROYAL COMM BLDG,State House,33,Under Votes,,33,,,,,,
 Sumter,0114 114 LAKE PAN REC BLDG,Registered Voters,,,,3195,,,,,,
@@ -1450,7 +1450,7 @@ Sumter,0119 119 CENTER HILL COMM,U.S. House,11,Dana Marie Cottrell,DEM,185,91,52
 Sumter,0119 119 CENTER HILL COMM,U.S. House,11,Over Votes,,0,0,0,0,,,
 Sumter,0119 119 CENTER HILL COMM,U.S. House,11,Under Votes,,15,,,,,,
 Sumter,0119 119 CENTER HILL COMM,State House,33,Brett T. Hage,REP,692,116,307,269,,,
-Sumter,0119 119 CENTER HILL COMM,State House,33,"Mamie ""Dee"" Melvin",DEM,90,44,,60,,,
+Sumter,0119 119 CENTER HILL COMM,State House,33,"Mamie ""Dee"" Melvin",DEM,194,90,60,44,,,
 Sumter,0119 119 CENTER HILL COMM,State House,33,Over Votes,,0,0,0,0,,,
 Sumter,0119 119 CENTER HILL COMM,State House,33,Under Votes,,32,,,,,,
 Sumter,0120 120 BUSHNELL COMM,Registered Voters,,,,6360,,,,,,
@@ -1492,7 +1492,7 @@ Sumter,0121 121 INDIAN HILL BAPT,U.S. House,11,Dana Marie Cottrell,DEM,297,133,6
 Sumter,0121 121 INDIAN HILL BAPT,U.S. House,11,Over Votes,,2,,,,,,
 Sumter,0121 121 INDIAN HILL BAPT,U.S. House,11,Under Votes,,38,,,,,,
 Sumter,0121 121 INDIAN HILL BAPT,State House,33,Brett T. Hage,REP,1143,,,,,,
-Sumter,0121 121 INDIAN HILL BAPT,State House,33,"Mamie ""Dee"" Melvin",DEM,135,99,,68,,,
+Sumter,0121 121 INDIAN HILL BAPT,State House,33,"Mamie ""Dee"" Melvin",DEM,302,135,68,99,,,
 Sumter,0121 121 INDIAN HILL BAPT,State House,33,Over Votes,,0,0,0,0,,,
 Sumter,0121 121 INDIAN HILL BAPT,State House,33,Under Votes,,67,,,,,,
 Sumter,0123 123 WEBSTER COMM,Registered Voters,,,,2589,,,,,,
@@ -1513,7 +1513,7 @@ Sumter,0123 123 WEBSTER COMM,U.S. House,11,Dana Marie Cottrell,DEM,457,188,112,1
 Sumter,0123 123 WEBSTER COMM,U.S. House,11,Over Votes,,0,0,0,0,,,
 Sumter,0123 123 WEBSTER COMM,U.S. House,11,Under Votes,,37,,,,,,
 Sumter,0123 123 WEBSTER COMM,State House,33,Brett T. Hage,REP,1363,253,505,605,,,
-Sumter,0123 123 WEBSTER COMM,State House,33,"Mamie ""Dee"" Melvin",DEM,195,165,,116,,,
+Sumter,0123 123 WEBSTER COMM,State House,33,"Mamie ""Dee"" Melvin",DEM,476,195,116,165,,,
 Sumter,0123 123 WEBSTER COMM,State House,33,Over Votes,,1,,,,,,
 Sumter,0123 123 WEBSTER COMM,State House,33,Under Votes,,68,,,,,,
 Sumter,0125 125 EL SANTIAGO REC,Registered Voters,,,,3426,,,,,,
@@ -35602,7 +35602,7 @@ Charlotte,80 - Tringali Park,State House,75,Michael Grant,REP,"1,170",,230,598,3
 Charlotte,80 - Tringali Park,State House,75,David G. Jones,DEM,636,,45,179,412,0,
 Charlotte,54.1 - Mid-County Regional Lib,State House,75,Michael Grant,REP,397,,,,,,
 Charlotte,54.1 - Mid-County Regional Lib,State House,75,David G. Jones,DEM,259,,,,,,
-Dixie,1 1ST DIST. COM. BLDG,Registered Voters,,,,2436,2436,2436,2436,,2436,2436
+Dixie,1 1ST DIST. COM. BLDG,Registered Voters,,,,2436,,,,,,
 Dixie,1 1ST DIST. COM. BLDG,Ballots Cast,,,,1871,658,569,644,,0,0
 Dixie,1 1ST DIST. COM. BLDG,President,,Donald J. Trump,REP,1562,485,516,561,,0,0
 Dixie,1 1ST DIST. COM. BLDG,President,,Joseph R. Biden,DEM,289,162,47,80,,0,0
@@ -35618,7 +35618,7 @@ Dixie,1 1ST DIST. COM. BLDG,State Senate,5,Jennifer Bradley,REP,1491,482,486,523
 Dixie,1 1ST DIST. COM. BLDG,State Senate,5,Melina Rayna Barratt,DEM,283,141,62,80,,0,0
 Dixie,1 1ST DIST. COM. BLDG,State House,21,Chuck Clemons,REP,1542,495,508,539,,0,0
 Dixie,1 1ST DIST. COM. BLDG,State House,21,Kayser Enneking,DEM,271,142,48,81,,0,0
-Dixie,2 MASONIC LODGE,Registered Voters,,,,518,518,518,518,,518,518
+Dixie,2 MASONIC LODGE,Registered Voters,,,,518,,,,,,
 Dixie,2 MASONIC LODGE,Ballots Cast,,,,425,103,100,221,,0,1
 Dixie,2 MASONIC LODGE,President,,Donald J. Trump,REP,353,77,78,197,,0,1
 Dixie,2 MASONIC LODGE,President,,Joseph R. Biden,DEM,66,25,20,21,,0,0
@@ -35634,7 +35634,7 @@ Dixie,2 MASONIC LODGE,State Senate,5,Jennifer Bradley,REP,325,65,78,181,,0,1
 Dixie,2 MASONIC LODGE,State Senate,5,Melina Rayna Barratt,DEM,57,25,12,20,,0,0
 Dixie,2 MASONIC LODGE,State House,21,Chuck Clemons,REP,356,79,84,192,,0,1
 Dixie,2 MASONIC LODGE,State House,21,Kayser Enneking,DEM,48,19,11,18,,0,0
-Dixie,4 Old Town CTR,Registered Voters,,,,2962,2962,2962,2962,,2962,2962
+Dixie,4 Old Town CTR,Registered Voters,,,,2962,,,,,,
 Dixie,4 Old Town CTR,Ballots Cast,,,,2196,720,687,788,,0,1
 Dixie,4 Old Town CTR,President,,Donald J. Trump,REP,1841,513,630,697,,0,1
 Dixie,4 Old Town CTR,President,,Joseph R. Biden,DEM,332,199,51,82,,0,0
@@ -35650,7 +35650,7 @@ Dixie,4 Old Town CTR,State Senate,5,Jennifer Bradley,REP,1748,492,589,666,,0,1
 Dixie,4 Old Town CTR,State Senate,5,Melina Rayna Barratt,DEM,351,191,71,89,,0,0
 Dixie,4 Old Town CTR,State House,21,Chuck Clemons,REP,1822,514,616,691,,0,1
 Dixie,4 Old Town CTR,State House,21,Kayser Enneking,DEM,308,180,56,72,,0,0
-Dixie,5 SUWANNEE COM. CENTER,Registered Voters,,,,394,394,394,394,,394,394
+Dixie,5 SUWANNEE COM. CENTER,Registered Voters,,,,394,,,,,,
 Dixie,5 SUWANNEE COM. CENTER,Ballots Cast,,,,324,95,166,63,,0,0
 Dixie,5 SUWANNEE COM. CENTER,President,,Donald J. Trump,REP,297,85,151,61,,0,0
 Dixie,5 SUWANNEE COM. CENTER,President,,Joseph R. Biden,DEM,25,10,13,2,,0,0
@@ -35666,7 +35666,7 @@ Dixie,5 SUWANNEE COM. CENTER,State Senate,5,Jennifer Bradley,REP,284,83,142,59,,
 Dixie,5 SUWANNEE COM. CENTER,State Senate,5,Melina Rayna Barratt,DEM,23,7,14,2,,0,0
 Dixie,5 SUWANNEE COM. CENTER,State House,21,Chuck Clemons,REP,285,81,146,58,,0,0
 Dixie,5 SUWANNEE COM. CENTER,State House,21,Kayser Enneking,DEM,29,10,16,3,,0,0
-Dixie,6 COM. BUILDING HWY 55A,Registered Voters,,,,1127,1127,1127,1127,,1127,1127
+Dixie,6 COM. BUILDING HWY 55A,Registered Voters,,,,1127,,,,,,
 Dixie,6 COM. BUILDING HWY 55A,Ballots Cast,,,,832,293,258,280,,0,1
 Dixie,6 COM. BUILDING HWY 55A,President,,Donald J. Trump,REP,732,243,239,250,,0,0
 Dixie,6 COM. BUILDING HWY 55A,President,,Joseph R. Biden,DEM,94,46,17,30,,0,1
@@ -35682,7 +35682,7 @@ Dixie,6 COM. BUILDING HWY 55A,State Senate,5,Jennifer Bradley,REP,683,229,223,23
 Dixie,6 COM. BUILDING HWY 55A,State Senate,5,Melina Rayna Barratt,DEM,99,46,21,32,,0,0
 Dixie,6 COM. BUILDING HWY 55A,State House,21,Chuck Clemons,REP,727,244,238,245,,0,0
 Dixie,6 COM. BUILDING HWY 55A,State House,21,Kayser Enneking,DEM,78,37,13,27,,0,1
-Dixie,7 CO BLDG WARD AVE,Registered Voters,,,,379,379,379,379,,379,379
+Dixie,7 CO BLDG WARD AVE,Registered Voters,,,,379,,,,,,
 Dixie,7 CO BLDG WARD AVE,Ballots Cast,,,,321,90,82,149,,0,0
 Dixie,7 CO BLDG WARD AVE,President,,Donald J. Trump,REP,277,68,74,135,,0,0
 Dixie,7 CO BLDG WARD AVE,President,,Joseph R. Biden,DEM,39,20,6,13,,0,0
@@ -35698,7 +35698,7 @@ Dixie,7 CO BLDG WARD AVE,State Senate,5,Jennifer Bradley,REP,263,70,73,120,,0,0
 Dixie,7 CO BLDG WARD AVE,State Senate,5,Melina Rayna Barratt,DEM,33,14,2,17,,0,0
 Dixie,7 CO BLDG WARD AVE,State House,21,Chuck Clemons,REP,274,72,75,127,,0,0
 Dixie,7 CO BLDG WARD AVE,State House,21,Kayser Enneking,DEM,34,16,5,13,,0,0
-Dixie,9 CITY HALL,Registered Voters,,,,1449,1449,1449,1449,,1449,1449
+Dixie,9 CITY HALL,Registered Voters,,,,1449,,,,,,
 Dixie,9 CITY HALL,Ballots Cast,,,,1132,396,218,518,,0,0
 Dixie,9 CITY HALL,President,,Donald J. Trump,REP,708,228,143,337,,0,0
 Dixie,9 CITY HALL,President,,Joseph R. Biden,DEM,410,164,71,175,,0,0
@@ -35714,7 +35714,7 @@ Dixie,9 CITY HALL,State Senate,5,Jennifer Bradley,REP,705,237,151,317,,0,0
 Dixie,9 CITY HALL,State Senate,5,Melina Rayna Barratt,DEM,310,120,48,142,,0,0
 Dixie,9 CITY HALL,State House,21,Chuck Clemons,REP,751,244,157,350,,0,0
 Dixie,9 CITY HALL,State House,21,Kayser Enneking,DEM,304,119,45,140,,0,0
-Dixie,10 COUNTY BLDG 292 Ave,Registered Voters,,,,531,531,531,531,,531,531
+Dixie,10 COUNTY BLDG 292 Ave,Registered Voters,,,,531,,,,,,
 Dixie,10 COUNTY BLDG 292 Ave,Ballots Cast,,,,436,111,139,186,,0,0
 Dixie,10 COUNTY BLDG 292 Ave,President,,Donald J. Trump,REP,398,97,129,172,,0,0
 Dixie,10 COUNTY BLDG 292 Ave,President,,Joseph R. Biden,DEM,34,11,10,13,,0,0
@@ -35730,7 +35730,7 @@ Dixie,10 COUNTY BLDG 292 Ave,State Senate,5,Jennifer Bradley,REP,368,93,114,161,
 Dixie,10 COUNTY BLDG 292 Ave,State Senate,5,Melina Rayna Barratt,DEM,41,14,12,15,,0,0
 Dixie,10 COUNTY BLDG 292 Ave,State House,21,Chuck Clemons,REP,398,102,123,173,,0,0
 Dixie,10 COUNTY BLDG 292 Ave,State House,21,Kayser Enneking,DEM,27,7,9,11,,0,0
-Dixie,11 JENA COM. CENTER,Registered Voters,,,,421,421,421,421,,421,421
+Dixie,11 JENA COM. CENTER,Registered Voters,,,,421,,,,,,
 Dixie,11 JENA COM. CENTER,Ballots Cast,,,,355,94,171,90,,0,0
 Dixie,11 JENA COM. CENTER,President,,Donald J. Trump,REP,309,69,156,84,,0,0
 Dixie,11 JENA COM. CENTER,President,,Joseph R. Biden,DEM,46,25,15,6,,0,0
@@ -35746,7 +35746,7 @@ Dixie,11 JENA COM. CENTER,State Senate,5,Jennifer Bradley,REP,293,65,146,82,,0,0
 Dixie,11 JENA COM. CENTER,State Senate,5,Melina Rayna Barratt,DEM,45,25,15,5,,0,0
 Dixie,11 JENA COM. CENTER,State House,21,Chuck Clemons,REP,301,68,151,82,,0,0
 Dixie,11 JENA COM. CENTER,State House,21,Kayser Enneking,DEM,38,22,10,6,,0,0
-Dixie,12 HORSESHOE BCH CITY HALL,Registered Voters,,,,377,377,377,377,,377,377
+Dixie,12 HORSESHOE BCH CITY HALL,Registered Voters,,,,377,,,,,,
 Dixie,12 HORSESHOE BCH CITY HALL,Ballots Cast,,,,314,88,128,98,,0,0
 Dixie,12 HORSESHOE BCH CITY HALL,President,,Donald J. Trump,REP,282,79,118,85,,0,0
 Dixie,12 HORSESHOE BCH CITY HALL,President,,Joseph R. Biden,DEM,30,8,10,12,,0,0
@@ -57288,7 +57288,7 @@ Clay,113 - Oakleaf Baptist Church,President,,Don Blankenship,CPF,3,,1,1,1,,
 Clay,113 - Oakleaf Baptist Church,President,,Write-In,NPA,21,,6,9,6,,
 Clay,113 - Oakleaf Baptist Church,President,,Over Votes,,15,,3,5,7,,
 Clay,113 - Oakleaf Baptist Church,President,,Under Votes,,7,,4,3,0,,
-Clay,113 - Oakleaf Baptist Church,U.S. House,3,Kat Cammack,REP,3438,,586,2227,628,,
+Clay,113 - Oakleaf Baptist Church,U.S. House,3,Kat Cammack,REP,3438,,586,2224,628,,
 Clay,113 - Oakleaf Baptist Church,U.S. House,3,Adam Christensen,DEM,4351,,520,2603,1228,,
 Clay,113 - Oakleaf Baptist Church,U.S. House,3,Over Votes,,2,,1,0,1,,
 Clay,113 - Oakleaf Baptist Church,U.S. House,3,Under Votes,,147,,42,73,32,,
@@ -65056,7 +65056,7 @@ Suwannee,Precinct 4 - Coliseum,U.S. House,2,Write-In,DEM,7,4,1,2,,0,
 Suwannee,Precinct 4 - Coliseum,U.S. House,2,Over Votes,,0,0,0,0,,0,
 Suwannee,Precinct 4 - Coliseum,U.S. House,2,Under Votes,,203,80,47,76,,0,
 Suwannee,Precinct 4 - Coliseum,State Senate,5,Jennifer Bradley,REP,1440,407,352,680,,1,
-Suwannee,Precinct 4 - Coliseum,State Senate,5,Melina Rayna Barratt,DEM,346,147,65,137,,0,
+Suwannee,Precinct 4 - Coliseum,State Senate,5,Melina Rayna Barratt,DEM,346,147,65,134,,0,
 Suwannee,Precinct 4 - Coliseum,State Senate,5,Over Votes,,0,0,0,0,,0,
 Suwannee,Precinct 4 - Coliseum,State Senate,5,Under Votes,,67,24,25,18,,0,
 Suwannee,Precinct 4 - Coliseum,State House,10,Chuck Brannan,REP,1477,421,364,691,,1,
@@ -65794,7 +65794,7 @@ Okeechobee,8,President,,Don Blankenship,CPF,1,1,0,0,,0,0
 Okeechobee,8,President,,Write-In,,3,2,0,1,,0,0
 Okeechobee,8,U.S. House,17,Greg Steube,REP,1870,492,486,890,,2,0
 Okeechobee,8,U.S. House,17,Allen Ellison,DEM,629,326,91,211,,1,0
-Okeechobee,8,U.S. House,17,"Theodore ""Pink Tie"" Murray",NPA,38,9,17,15,,0,0
+Okeechobee,8,U.S. House,17,"Theodore ""Pink Tie"" Murray",NPA,38,9,14,15,,0,0
 Okeechobee,8,State House,55,Kaylee Tuck,REP,1924,506,508,908,,2,0
 Okeechobee,8,State House,55,Linda Tripp,DEM,635,326,91,217,,1,0
 Okeechobee,8,State House,55,Write-In,,0,0,0,0,,0,0
@@ -70723,7 +70723,7 @@ Madison,2,U.S. House,5,Al Lawson,DEM,261,88,54,119,,0,0
 Madison,2,State Senate,3,Marva Harris Preston,REP,73,15,16,42,,0,0
 Madison,2,State Senate,3,Loranne Ausley,DEM,244,87,46,111,,0,0
 Madison,3,Registered Voters,,,,2096,,,,,,
-Madison,3,Ballots Cast,,,,1736,274,279,11178,,5,0
+Madison,3,Ballots Cast,,,,1736,274,279,1178,,5,0
 Madison,3,President,,Donald J. Trump,REP,1424,178,252,991,,3,0
 Madison,3,President,,Joseph R. Biden,DEM,289,91,25,172,,1,0
 Madison,3,President,,Jo Jorgensen,LPF,4,1,1,2,,0,0

@@ -1,7 +1,7 @@
 candidate,office,district,party,county,precinct,votes,election_day,early_voting,mail
-Registered Voters,,,,Clay,100 - Clay Hill Baptist Church,3136,,,
-Ballots Cast,,,,Clay,100 - Clay Hill Baptist Church,2334,803,1067,464
-Ballots Cast Blank,,,,Clay,100 - Clay Hill Baptist Church,47,18,26,3
+,Registered Voters,,,Clay,100 - Clay Hill Baptist Church,3136,,,
+,Ballots Cast,,,Clay,100 - Clay Hill Baptist Church,2334,803,1067,464
+,Ballots Cast Blank,,,Clay,100 - Clay Hill Baptist Church,47,18,26,3
 Donald J. Trump,President,,REP,Clay,100 - Clay Hill Baptist Church,2100,751,986,363
 Joseph R. Biden,President,,DEM,Clay,100 - Clay Hill Baptist Church,213,44,75,94
 Jo Jorgensen,President,,LPF,Clay,100 - Clay Hill Baptist Church,14,7,4,3
@@ -25,9 +25,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,100 - Clay Hill Baptist Church,195
 Ken Willey,State House,18,LPF,Clay,100 - Clay Hill Baptist Church,47,18,10,19
 Over Votes,State House,18,,Clay,100 - Clay Hill Baptist Church,0,0,0,0
 Under Votes,State House,18,,Clay,100 - Clay Hill Baptist Church,63,26,30,7
-Registered Voters,,,,Clay,102 - VFW Post #8255,3977,,,
-Ballots Cast,,,,Clay,102 - VFW Post #8255,2712,735,1454,523
-Ballots Cast Blank,,,,Clay,102 - VFW Post #8255,80,23,44,13
+,Registered Voters,,,Clay,102 - VFW Post #8255,3977,,,
+,Ballots Cast,,,Clay,102 - VFW Post #8255,2712,735,1454,523
+,Ballots Cast Blank,,,Clay,102 - VFW Post #8255,80,23,44,13
 Donald J. Trump,President,,REP,Clay,102 - VFW Post #8255,2249,649,1263,337
 Joseph R. Biden,President,,DEM,Clay,102 - VFW Post #8255,429,78,175,176
 Jo Jorgensen,President,,LPF,Clay,102 - VFW Post #8255,20,6,8,6
@@ -51,9 +51,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,102 - VFW Post #8255,380,73,153,15
 Ken Willey,State House,18,LPF,Clay,102 - VFW Post #8255,82,24,35,23
 Over Votes,State House,18,,Clay,102 - VFW Post #8255,0,0,0,0
 Under Votes,State House,18,,Clay,102 - VFW Post #8255,93,24,50,19
-Registered Voters,,,,Clay,106 - Cornerstone Bapt Church,4606,,,
-Ballots Cast,,,,Clay,106 - Cornerstone Bapt Church,3257,863,1766,628
-Ballots Cast Blank,,,,Clay,106 - Cornerstone Bapt Church,73,19,42,12
+,Registered Voters,,,Clay,106 - Cornerstone Bapt Church,4606,,,
+,Ballots Cast,,,Clay,106 - Cornerstone Bapt Church,3257,863,1766,628
+,Ballots Cast Blank,,,Clay,106 - Cornerstone Bapt Church,73,19,42,12
 Donald J. Trump,President,,REP,Clay,106 - Cornerstone Bapt Church,2731,757,1566,408
 Joseph R. Biden,President,,DEM,Clay,106 - Cornerstone Bapt Church,461,87,174,200
 Jo Jorgensen,President,,LPF,Clay,106 - Cornerstone Bapt Church,45,17,17,11
@@ -77,9 +77,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,106 - Cornerstone Bapt Church,396,
 Ken Willey,State House,18,LPF,Clay,106 - Cornerstone Bapt Church,114,36,50,28
 Over Votes,State House,18,,Clay,106 - Cornerstone Bapt Church,1,1,0,0
 Under Votes,State House,18,,Clay,106 - Cornerstone Bapt Church,98,30,51,17
-Registered Voters,,,,Clay,110 - Middleburg Civic Center,3224,,,
-Ballots Cast,,,,Clay,110 - Middleburg Civic Center,2481,389,1496,596
-Ballots Cast Blank,,,,Clay,110 - Middleburg Civic Center,50,13,29,8
+,Registered Voters,,,Clay,110 - Middleburg Civic Center,3224,,,
+,Ballots Cast,,,Clay,110 - Middleburg Civic Center,2481,389,1496,596
+,Ballots Cast Blank,,,Clay,110 - Middleburg Civic Center,50,13,29,8
 Donald J. Trump,President,,REP,Clay,110 - Middleburg Civic Center,1859,326,1188,345
 Joseph R. Biden,President,,DEM,Clay,110 - Middleburg Civic Center,570,50,283,237
 Jo Jorgensen,President,,LPF,Clay,110 - Middleburg Civic Center,36,9,16,11
@@ -103,9 +103,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,110 - Middleburg Civic Center,498,
 Ken Willey,State House,18,LPF,Clay,110 - Middleburg Civic Center,86,20,41,25
 Over Votes,State House,18,,Clay,110 - Middleburg Civic Center,0,0,0,0
 Under Votes,State House,18,,Clay,110 - Middleburg Civic Center,69,16,25,28
-Registered Voters,,,,Clay,112 - Clay County Util Auth,6786,,,
-Ballots Cast,,,,Clay,112 - Clay County Util Auth,5347,1026,2976,1345
-Ballots Cast Blank,,,,Clay,112 - Clay County Util Auth,84,13,42,29
+,Registered Voters,,,Clay,112 - Clay County Util Auth,6786,,,
+,Ballots Cast,,,Clay,112 - Clay County Util Auth,5347,1026,2976,1345
+,Ballots Cast Blank,,,Clay,112 - Clay County Util Auth,84,13,42,29
 Donald J. Trump,President,,REP,Clay,112 - Clay County Util Auth,3500,743,2109,648
 Joseph R. Biden,President,,DEM,Clay,112 - Clay County Util Auth,1740,254,822,664
 Jo Jorgensen,President,,LPF,Clay,112 - Clay County Util Auth,65,19,30,16
@@ -129,9 +129,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,112 - Clay County Util Auth,1619,2
 Ken Willey,State House,18,LPF,Clay,112 - Clay County Util Auth,162,39,78,45
 Over Votes,State House,18,,Clay,112 - Clay County Util Auth,1,1,0,0
 Under Votes,State House,18,,Clay,112 - Clay County Util Auth,136,36,60,40
-Registered Voters,,,,Clay,113 - Oakleaf Baptist Church,10283,,,
-Ballots Cast,,,,Clay,113 - Oakleaf Baptist Church,7938,1149,4900,1889
-Ballots Cast Blank,,,,Clay,113 - Oakleaf Baptist Church,159,43,81,35
+,Registered Voters,,,Clay,113 - Oakleaf Baptist Church,10283,,,
+,Ballots Cast,,,Clay,113 - Oakleaf Baptist Church,7938,1149,4900,1889
+,Ballots Cast Blank,,,Clay,113 - Oakleaf Baptist Church,159,43,81,35
 Donald J. Trump,President,,REP,Clay,113 - Oakleaf Baptist Church,3334,577,2153,604
 Joseph R. Biden,President,,DEM,Clay,113 - Oakleaf Baptist Church,4471,540,2681,1250
 Jo Jorgensen,President,,LPF,Clay,113 - Oakleaf Baptist Church,66,14,37,15
@@ -142,7 +142,7 @@ Don Blankenship,President,,CPF,Clay,113 - Oakleaf Baptist Church,3,1,1,1
 Write-In,President,,NPA,Clay,113 - Oakleaf Baptist Church,21,6,9,6
 Over Votes,President,,,Clay,113 - Oakleaf Baptist Church,15,3,5,7
 Under Votes,President,,,Clay,113 - Oakleaf Baptist Church,7,4,3,0
-Kat Cammack,U.S. House,3,REP,Clay,113 - Oakleaf Baptist Church,3438,586,2227,628
+Kat Cammack,U.S. House,3,REP,Clay,113 - Oakleaf Baptist Church,3438,586,2224,628
 Adam Christensen,U.S. House,3,DEM,Clay,113 - Oakleaf Baptist Church,4351,520,2603,1228
 Over Votes,U.S. House,3,,Clay,113 - Oakleaf Baptist Church,2,1,0,1
 Under Votes,U.S. House,3,,Clay,113 - Oakleaf Baptist Church,147,42,73,32
@@ -155,9 +155,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,113 - Oakleaf Baptist Church,4127,
 Ken Willey,State House,18,LPF,Clay,113 - Oakleaf Baptist Church,231,53,111,67
 Over Votes,State House,18,,Clay,113 - Oakleaf Baptist Church,0,0,0,0
 Under Votes,State House,18,,Clay,113 - Oakleaf Baptist Church,214,58,102,54
-Registered Voters,,,,Clay,115 - Oakleaf Plant Athl Cntr,5804,,,
-Ballots Cast,,,,Clay,115 - Oakleaf Plant Athl Cntr,4200,790,2297,1113
-Ballots Cast Blank,,,,Clay,115 - Oakleaf Plant Athl Cntr,89,20,44,25
+,Registered Voters,,,Clay,115 - Oakleaf Plant Athl Cntr,5804,,,
+,Ballots Cast,,,Clay,115 - Oakleaf Plant Athl Cntr,4200,790,2297,1113
+,Ballots Cast Blank,,,Clay,115 - Oakleaf Plant Athl Cntr,89,20,44,25
 Donald J. Trump,President,,REP,Clay,115 - Oakleaf Plant Athl Cntr,1953,435,1150,368
 Joseph R. Biden,President,,DEM,Clay,115 - Oakleaf Plant Athl Cntr,2167,330,1117,720
 Jo Jorgensen,President,,LPF,Clay,115 - Oakleaf Plant Athl Cntr,45,17,16,12
@@ -181,9 +181,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,115 - Oakleaf Plant Athl Cntr,1969
 Ken Willey,State House,18,LPF,Clay,115 - Oakleaf Plant Athl Cntr,142,45,54,43
 Over Votes,State House,18,,Clay,115 - Oakleaf Plant Athl Cntr,0,0,0,0
 Under Votes,State House,18,,Clay,115 - Oakleaf Plant Athl Cntr,143,33,61,49
-Registered Voters,,,,Clay,116 - Argyle Elementary,5251,,,
-Ballots Cast,,,,Clay,116 - Argyle Elementary,3821,771,1963,1087
-Ballots Cast Blank,,,,Clay,116 - Argyle Elementary,71,21,38,12
+,Registered Voters,,,Clay,116 - Argyle Elementary,5251,,,
+,Ballots Cast,,,Clay,116 - Argyle Elementary,3821,771,1963,1087
+,Ballots Cast Blank,,,Clay,116 - Argyle Elementary,71,21,38,12
 Donald J. Trump,President,,REP,Clay,116 - Argyle Elementary,1752,433,943,376
 Joseph R. Biden,President,,DEM,Clay,116 - Argyle Elementary,1983,314,985,684
 Jo Jorgensen,President,,LPF,Clay,116 - Argyle Elementary,43,10,18,15
@@ -207,9 +207,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,116 - Argyle Elementary,1851,287,9
 Ken Willey,State House,18,LPF,Clay,116 - Argyle Elementary,143,38,65,40
 Over Votes,State House,18,,Clay,116 - Argyle Elementary,2,2,0,0
 Under Votes,State House,18,,Clay,116 - Argyle Elementary,99,39,41,19
-Registered Voters,,,,Clay,118 - Asbury United Method Chu,4353,,,
-Ballots Cast,,,,Clay,118 - Asbury United Method Chu,3242,688,1721,833
-Ballots Cast Blank,,,,Clay,118 - Asbury United Method Chu,77,19,43,15
+,Registered Voters,,,Clay,118 - Asbury United Method Chu,4353,,,
+,Ballots Cast,,,Clay,118 - Asbury United Method Chu,3242,688,1721,833
+,Ballots Cast Blank,,,Clay,118 - Asbury United Method Chu,77,19,43,15
 Donald J. Trump,President,,REP,Clay,118 - Asbury United Method Chu,2283,549,1297,437
 Joseph R. Biden,President,,DEM,Clay,118 - Asbury United Method Chu,896,125,393,378
 Jo Jorgensen,President,,LPF,Clay,118 - Asbury United Method Chu,43,8,24,11
@@ -233,9 +233,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,118 - Asbury United Method Chu,803
 Ken Willey,State House,18,LPF,Clay,118 - Asbury United Method Chu,95,26,43,26
 Over Votes,State House,18,,Clay,118 - Asbury United Method Chu,0,0,0,0
 Under Votes,State House,18,,Clay,118 - Asbury United Method Chu,100,27,42,31
-Registered Voters,,,,Clay,122 - Advent Lutheran Church,4317,,,
-Ballots Cast,,,,Clay,122 - Advent Lutheran Church,3048,573,1633,842
-Ballots Cast Blank,,,,Clay,122 - Advent Lutheran Church,59,9,34,16
+,Registered Voters,,,Clay,122 - Advent Lutheran Church,4317,,,
+,Ballots Cast,,,Clay,122 - Advent Lutheran Church,3048,573,1633,842
+,Ballots Cast Blank,,,Clay,122 - Advent Lutheran Church,59,9,34,16
 Donald J. Trump,President,,REP,Clay,122 - Advent Lutheran Church,1904,414,1100,390
 Joseph R. Biden,President,,DEM,Clay,122 - Advent Lutheran Church,1075,147,503,425
 Jo Jorgensen,President,,LPF,Clay,122 - Advent Lutheran Church,39,8,18,13
@@ -259,9 +259,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,122 - Advent Lutheran Church,977,1
 Ken Willey,State House,18,LPF,Clay,122 - Advent Lutheran Church,95,24,51,20
 Over Votes,State House,18,,Clay,122 - Advent Lutheran Church,0,0,0,0
 Under Votes,State House,18,,Clay,122 - Advent Lutheran Church,72,12,45,15
-Registered Voters,,,,Clay,124 - Advent Lutheran Church,2225,,,
-Ballots Cast,,,,Clay,124 - Advent Lutheran Church,1909,308,993,608
-Ballots Cast Blank,,,,Clay,124 - Advent Lutheran Church,29,4,17,8
+,Registered Voters,,,Clay,124 - Advent Lutheran Church,2225,,,
+,Ballots Cast,,,Clay,124 - Advent Lutheran Church,1909,308,993,608
+,Ballots Cast Blank,,,Clay,124 - Advent Lutheran Church,29,4,17,8
 Donald J. Trump,President,,REP,Clay,124 - Advent Lutheran Church,1269,244,706,319
 Joseph R. Biden,President,,DEM,Clay,124 - Advent Lutheran Church,613,54,279,280
 Jo Jorgensen,President,,LPF,Clay,124 - Advent Lutheran Church,12,7,4,1
@@ -285,9 +285,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,124 - Advent Lutheran Church,526,4
 Ken Willey,State House,18,LPF,Clay,124 - Advent Lutheran Church,40,11,17,12
 Over Votes,State House,18,,Clay,124 - Advent Lutheran Church,0,0,0,0
 Under Votes,State House,18,,Clay,124 - Advent Lutheran Church,50,13,26,11
-Registered Voters,,,,Clay,128 - Calvary United,2792,,,
-Ballots Cast,,,,Clay,128 - Calvary United,1618,503,733,382
-Ballots Cast Blank,,,,Clay,128 - Calvary United,41,12,16,13
+,Registered Voters,,,Clay,128 - Calvary United,2792,,,
+,Ballots Cast,,,Clay,128 - Calvary United,1618,503,733,382
+,Ballots Cast Blank,,,Clay,128 - Calvary United,41,12,16,13
 Donald J. Trump,President,,REP,Clay,128 - Calvary United,835,296,406,133
 Joseph R. Biden,President,,DEM,Clay,128 - Calvary United,730,191,304,235
 Jo Jorgensen,President,,LPF,Clay,128 - Calvary United,26,10,10,6
@@ -311,9 +311,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,128 - Calvary United,673,173,280,2
 Ken Willey,State House,18,LPF,Clay,128 - Calvary United,66,26,24,16
 Over Votes,State House,18,,Clay,128 - Calvary United,1,1,0,0
 Under Votes,State House,18,,Clay,128 - Calvary United,73,20,31,22
-Registered Voters,,,,Clay,202 - The Springs Church,3738,,,
-Ballots Cast,,,,Clay,202 - The Springs Church,2448,573,1243,632
-Ballots Cast Blank,,,,Clay,202 - The Springs Church,58,21,19,18
+,Registered Voters,,,Clay,202 - The Springs Church,3738,,,
+,Ballots Cast,,,Clay,202 - The Springs Church,2448,573,1243,632
+,Ballots Cast Blank,,,Clay,202 - The Springs Church,58,21,19,18
 Donald J. Trump,President,,REP,Clay,202 - The Springs Church,1451,371,787,293
 Joseph R. Biden,President,,DEM,Clay,202 - The Springs Church,929,176,430,323
 Jo Jorgensen,President,,LPF,Clay,202 - The Springs Church,43,20,17,6
@@ -337,9 +337,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,202 - The Springs Church,848,157,3
 Ken Willey,State House,18,LPF,Clay,202 - The Springs Church,113,50,50,13
 Over Votes,State House,18,,Clay,202 - The Springs Church,0,0,0,0
 Under Votes,State House,18,,Clay,202 - The Springs Church,53,16,27,10
-Registered Voters,,,,Clay,204 - Outreach of America,2967,,,
-Ballots Cast,,,,Clay,204 - Outreach of America,1987,377,999,611
-Ballots Cast Blank,,,,Clay,204 - Outreach of America,46,5,26,15
+,Registered Voters,,,Clay,204 - Outreach of America,2967,,,
+,Ballots Cast,,,Clay,204 - Outreach of America,1987,377,999,611
+,Ballots Cast Blank,,,Clay,204 - Outreach of America,46,5,26,15
 Donald J. Trump,President,,REP,Clay,204 - Outreach of America,1164,254,619,291
 Joseph R. Biden,President,,DEM,Clay,204 - Outreach of America,789,114,368,307
 Jo Jorgensen,President,,LPF,Clay,204 - Outreach of America,21,8,5,8
@@ -363,9 +363,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,204 - Outreach of America,700,98,3
 Ken Willey,State House,18,LPF,Clay,204 - Outreach of America,70,17,28,25
 Over Votes,State House,18,,Clay,204 - Outreach of America,0,0,0,0
 Under Votes,State House,18,,Clay,204 - Outreach of America,55,10,29,16
-Registered Voters,,,,Clay,206 - Orange Park Town,1704,,,
-Ballots Cast,,,,Clay,206 - Orange Park Town,1190,219,613,368
-Ballots Cast Blank,,,,Clay,206 - Orange Park Town,32,5,18,9
+,Registered Voters,,,Clay,206 - Orange Park Town,1704,,,
+,Ballots Cast,,,Clay,206 - Orange Park Town,1190,219,603,368
+,Ballots Cast Blank,,,Clay,206 - Orange Park Town,32,5,18,9
 Donald J. Trump,President,,REP,Clay,206 - Orange Park Town,706,136,386,184
 Joseph R. Biden,President,,DEM,Clay,206 - Orange Park Town,457,80,204,173
 Jo Jorgensen,President,,LPF,Clay,206 - Orange Park Town,9,1,6,2
@@ -389,9 +389,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,206 - Orange Park Town,404,68,179,
 Ken Willey,State House,18,LPF,Clay,206 - Orange Park Town,43,11,16,16
 Over Votes,State House,18,,Clay,206 - Orange Park Town,1,0,1,0
 Under Votes,State House,18,,Clay,206 - Orange Park Town,38,12,20,6
-Registered Voters,,,,Clay,208 - Club Continental,1669,,,
-Ballots Cast,,,,Clay,208 - Club Continental,1248,225,492,531
-Ballots Cast Blank,,,,Clay,208 - Club Continental,44,4,15,25
+,Registered Voters,,,Clay,208 - Club Continental,1669,,,
+,Ballots Cast,,,Clay,208 - Club Continental,1248,225,492,531
+,Ballots Cast Blank,,,Clay,208 - Club Continental,44,4,15,25
 Donald J. Trump,President,,REP,Clay,208 - Club Continental,761,158,329,274
 Joseph R. Biden,President,,DEM,Clay,208 - Club Continental,456,62,155,239
 Jo Jorgensen,President,,LPF,Clay,208 - Club Continental,12,3,5,4
@@ -415,9 +415,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,208 - Club Continental,377,56,127,
 Ken Willey,State House,18,LPF,Clay,208 - Club Continental,34,13,9,12
 Over Votes,State House,18,,Clay,208 - Club Continental,1,0,0,1
 Under Votes,State House,18,,Clay,208 - Club Continental,64,8,17,39
-Registered Voters,,,,Clay,210 - Orange Park Library,3378,,,
-Ballots Cast,,,,Clay,210 - Orange Park Library,2544,330,1467,747
-Ballots Cast Blank,,,,Clay,210 - Orange Park Library,43,6,24,13
+,Registered Voters,,,Clay,210 - Orange Park Library,3378,,,
+,Ballots Cast,,,Clay,210 - Orange Park Library,2544,330,1467,747
+,Ballots Cast Blank,,,Clay,210 - Orange Park Library,43,6,24,13
 Donald J. Trump,President,,REP,Clay,210 - Orange Park Library,1647,241,1009,397
 Joseph R. Biden,President,,DEM,Clay,210 - Orange Park Library,856,75,443,338
 Jo Jorgensen,President,,LPF,Clay,210 - Orange Park Library,25,7,13,5
@@ -441,9 +441,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,210 - Orange Park Library,740,61,3
 Ken Willey,State House,18,LPF,Clay,210 - Orange Park Library,89,20,46,23
 Over Votes,State House,18,,Clay,210 - Orange Park Library,0,0,0,0
 Under Votes,State House,18,,Clay,210 - Orange Park Library,55,11,27,17
-Registered Voters,,,,Clay,216 - Lakeside Church of Chris,4264,,,
-Ballots Cast,,,,Clay,216 - Lakeside Church of Chris,3297,695,1695,907
-Ballots Cast Blank,,,,Clay,216 - Lakeside Church of Chris,50,7,29,14
+,Registered Voters,,,Clay,216 - Lakeside Church of Chris,4264,,,
+,Ballots Cast,,,Clay,216 - Lakeside Church of Chris,3297,695,1695,907
+,Ballots Cast Blank,,,Clay,216 - Lakeside Church of Chris,50,7,29,14
 Donald J. Trump,President,,REP,Clay,216 - Lakeside Church of Chris,2331,558,1285,488
 Joseph R. Biden,President,,DEM,Clay,216 - Lakeside Church of Chris,897,123,379,395
 Jo Jorgensen,President,,LPF,Clay,216 - Lakeside Church of Chris,43,12,19,12
@@ -467,9 +467,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,216 - Lakeside Church of Chris,758
 Ken Willey,State House,18,LPF,Clay,216 - Lakeside Church of Chris,117,41,49,27
 Over Votes,State House,18,,Clay,216 - Lakeside Church of Chris,0,0,0,0
 Under Votes,State House,18,,Clay,216 - Lakeside Church of Chris,74,17,35,22
-Registered Voters,,,,Clay,218 - Orange Park Christian Church,3386,,,
-Ballots Cast,,,,Clay,218 - Orange Park Christian Church,2556,510,1391,655
-Ballots Cast Blank,,,,Clay,218 - Orange Park Christian Church,66,15,35,16
+,Registered Voters,,,Clay,218 - Orange Park Christian Church,3386,,,
+,Ballots Cast,,,Clay,218 - Orange Park Christian Church,2556,510,1391,655
+,Ballots Cast Blank,,,Clay,218 - Orange Park Christian Church,66,15,35,16
 Donald J. Trump,President,,REP,Clay,218 - Orange Park Christian Church,1838,408,1073,357
 Joseph R. Biden,President,,DEM,Clay,218 - Orange Park Christian Church,682,94,303,285
 Jo Jorgensen,President,,LPF,Clay,218 - Orange Park Christian Church,24,6,10,8
@@ -493,9 +493,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,218 - Orange Park Christian Church
 Ken Willey,State House,18,LPF,Clay,218 - Orange Park Christian Church,81,14,43,24
 Over Votes,State House,18,,Clay,218 - Orange Park Christian Church,0,0,0,0
 Under Votes,State House,18,,Clay,218 - Orange Park Christian Church,93,24,49,20
-Registered Voters,,,,Clay,302 - Thrasher - Horne Conf Cntr,4904,,,
-Ballots Cast,,,,Clay,302 - Thrasher - Horne Conf Cntr,3405,656,1812,937
-Ballots Cast Blank,,,,Clay,302 - Thrasher - Horne Conf Cntr,75,20,40,15
+,Registered Voters,,,Clay,302 - Thrasher - Horne Conf Cntr,4904,,,
+,Ballots Cast,,,Clay,302 - Thrasher - Horne Conf Cntr,3405,656,1812,937
+,Ballots Cast Blank,,,Clay,302 - Thrasher - Horne Conf Cntr,75,20,40,15
 Donald J. Trump,President,,REP,Clay,302 - Thrasher - Horne Conf Cntr,2230,473,1314,443
 Joseph R. Biden,President,,DEM,Clay,302 - Thrasher - Horne Conf Cntr,1104,166,470,468
 Jo Jorgensen,President,,LPF,Clay,302 - Thrasher - Horne Conf Cntr,42,10,15,17
@@ -519,9 +519,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,302 - Thrasher - Horne Conf Cntr,9
 Ken Willey,State House,18,LPF,Clay,302 - Thrasher - Horne Conf Cntr,130,31,56,43
 Over Votes,State House,18,,Clay,302 - Thrasher - Horne Conf Cntr,0,0,0,0
 Under Votes,State House,18,,Clay,302 - Thrasher - Horne Conf Cntr,93,22,44,27
-Registered Voters,,,,Clay,304 - Clay county Salvation Ar,4398,,,
-Ballots Cast,,,,Clay,304 - Clay county Salvation Ar,3235,645,1734,856
-Ballots Cast Blank,,,,Clay,304 - Clay county Salvation Ar,99,22,57,20
+,Registered Voters,,,Clay,304 - Clay county Salvation Ar,4398,,,
+,Ballots Cast,,,Clay,304 - Clay county Salvation Ar,3235,645,1734,856
+,Ballots Cast Blank,,,Clay,304 - Clay county Salvation Ar,99,22,57,20
 Donald J. Trump,President,,REP,Clay,304 - Clay county Salvation Ar,2133,482,1233,418
 Joseph R. Biden,President,,DEM,Clay,304 - Clay county Salvation Ar,1033,153,470,410
 Jo Jorgensen,President,,LPF,Clay,304 - Clay county Salvation Ar,33,3,16,14
@@ -545,9 +545,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,304 - Clay county Salvation Ar,935
 Ken Willey,State House,18,LPF,Clay,304 - Clay county Salvation Ar,94,25,50,19
 Over Votes,State House,18,,Clay,304 - Clay county Salvation Ar,0,0,0,0
 Under Votes,State House,18,,Clay,304 - Clay county Salvation Ar,117,22,57,38
-Registered Voters,,,,Clay,308 - Frat Order of Police #10,3137,,,
-Ballots Cast,,,,Clay,308 - Frat Order of Police #10,2276,426,1295,555
-Ballots Cast Blank,,,,Clay,308 - Frat Order of Police #10,55,15,23,17
+,Registered Voters,,,Clay,308 - Frat Order of Police #10,3137,,,
+,Ballots Cast,,,Clay,308 - Frat Order of Police #10,2276,426,1295,555
+,Ballots Cast Blank,,,Clay,308 - Frat Order of Police #10,55,15,23,17
 Donald J. Trump,President,,REP,Clay,308 - Frat Order of Police #10,1521,321,922,278
 Joseph R. Biden,President,,DEM,Clay,308 - Frat Order of Police #10,721,97,358,266
 Jo Jorgensen,President,,LPF,Clay,308 - Frat Order of Police #10,21,6,9,6
@@ -571,9 +571,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,308 - Frat Order of Police #10,644
 Ken Willey,State House,18,LPF,Clay,308 - Frat Order of Police #10,71,18,36,17
 Over Votes,State House,18,,Clay,308 - Frat Order of Police #10,0,0,0,0
 Under Votes,State House,18,,Clay,308 - Frat Order of Police #10,83,19,43,21
-Registered Voters,,,,Clay,310 - Clay County Shrine Club,3093,,,
-Ballots Cast,,,,Clay,310 - Clay County Shrine Club,2451,552,1330,569
-Ballots Cast Blank,,,,Clay,310 - Clay County Shrine Club,60,12,37,11
+,Registered Voters,,,Clay,310 - Clay County Shrine Club,3093,,,
+,Ballots Cast,,,Clay,310 - Clay County Shrine Club,2451,552,1330,569
+,Ballots Cast Blank,,,Clay,310 - Clay County Shrine Club,60,12,37,11
 Donald J. Trump,President,,REP,Clay,310 - Clay County Shrine Club,1906,476,1081,349
 Joseph R. Biden,President,,DEM,Clay,310 - Clay County Shrine Club,497,62,230,205
 Jo Jorgensen,President,,LPF,Clay,310 - Clay County Shrine Club,24,11,8,5
@@ -597,9 +597,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,310 - Clay County Shrine Club,435,
 Ken Willey,State House,18,LPF,Clay,310 - Clay County Shrine Club,60,14,35,11
 Over Votes,State House,18,,Clay,310 - Clay County Shrine Club,0,0,0,0
 Under Votes,State House,18,,Clay,310 - Clay County Shrine Club,61,13,32,16
-Registered Voters,,,,Clay,400 - Orange Cove 7th Day Adv,2824,,,
-Ballots Cast,,,,Clay,400 - Orange Cove 7th Day Adv,2327,289,1328,710
-Ballots Cast Blank,,,,Clay,400 - Orange Cove 7th Day Adv,59,10,37,12
+,Registered Voters,,,Clay,400 - Orange Cove 7th Day Adv,2824,,,
+,Ballots Cast,,,Clay,400 - Orange Cove 7th Day Adv,2327,289,1328,710
+,Ballots Cast Blank,,,Clay,400 - Orange Cove 7th Day Adv,59,10,37,12
 Donald J. Trump,President,,REP,Clay,400 - Orange Cove 7th Day Adv,1700,242,1054,404
 Joseph R. Biden,President,,DEM,Clay,400 - Orange Cove 7th Day Adv,592,40,259,293
 Jo Jorgensen,President,,LPF,Clay,400 - Orange Cove 7th Day Adv,18,6,6,6
@@ -623,9 +623,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,400 - Orange Cove 7th Day Adv,472,
 Ken Willey,State House,18,LPF,Clay,400 - Orange Cove 7th Day Adv,44,12,22,10
 Over Votes,State House,18,,Clay,400 - Orange Cove 7th Day Adv,0,0,0,0
 Under Votes,State House,18,,Clay,400 - Orange Cove 7th Day Adv,78,11,41,26
-Registered Voters,,,,Clay,406 - Eagle Harbor Soccer Club,2640,,,
-Ballots Cast,,,,Clay,406 - Eagle Harbor Soccer Club,2187,295,1205,687
-Ballots Cast Blank,,,,Clay,406 - Eagle Harbor Soccer Club,59,12,27,20
+,Registered Voters,,,Clay,406 - Eagle Harbor Soccer Club,2640,,,
+,Ballots Cast,,,Clay,406 - Eagle Harbor Soccer Club,2187,295,1205,687
+,Ballots Cast Blank,,,Clay,406 - Eagle Harbor Soccer Club,59,12,27,20
 Donald J. Trump,President,,REP,Clay,406 - Eagle Harbor Soccer Club,1485,230,919,336
 Joseph R. Biden,President,,DEM,Clay,406 - Eagle Harbor Soccer Club,670,54,279,337
 Jo Jorgensen,President,,LPF,Clay,406 - Eagle Harbor Soccer Club,15,7,3,5
@@ -649,9 +649,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,406 - Eagle Harbor Soccer Club,530
 Ken Willey,State House,18,LPF,Clay,406 - Eagle Harbor Soccer Club,52,9,28,15
 Over Votes,State House,18,,Clay,406 - Eagle Harbor Soccer Club,0,0,0,0
 Under Votes,State House,18,,Clay,406 - Eagle Harbor Soccer Club,68,9,41,18
-Registered Voters,,,,Clay,408 - Crossroad Luth Chur,4606,,,
-Ballots Cast,,,,Clay,408 - Crossroad Luth Chur,3898,527,2227,1144
-Ballots Cast Blank,,,,Clay,408 - Crossroad Luth Chur,102,27,47,28
+,Registered Voters,,,Clay,408 - Crossroad Luth Chur,4606,,,
+,Ballots Cast,,,Clay,408 - Crossroad Luth Chur,3898,527,2227,1144
+,Ballots Cast Blank,,,Clay,408 - Crossroad Luth Chur,102,27,47,28
 Donald J. Trump,President,,REP,Clay,408 - Crossroad Luth Chur,2733,420,1738,575
 Joseph R. Biden,President,,DEM,Clay,408 - Crossroad Luth Chur,1112,94,465,553
 Jo Jorgensen,President,,LPF,Clay,408 - Crossroad Luth Chur,28,5,14,9
@@ -675,9 +675,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,408 - Crossroad Luth Chur,872,64,3
 Ken Willey,State House,18,LPF,Clay,408 - Crossroad Luth Chur,89,19,40,30
 Over Votes,State House,18,,Clay,408 - Crossroad Luth Chur,0,0,0,0
 Under Votes,State House,18,,Clay,408 - Crossroad Luth Chur,149,31,76,42
-Registered Voters,,,,Clay,410 - Fleming Island Splsh Pk,8059,,,
-Ballots Cast,,,,Clay,410 - Fleming Island Splsh Pk,6338,770,3790,1778
-Ballots Cast Blank,,,,Clay,410 - Fleming Island Splsh Pk,165,28,104,33
+,Registered Voters,,,Clay,410 - Fleming Island Splsh Pk,8059,,,
+,Ballots Cast,,,Clay,410 - Fleming Island Splsh Pk,6338,770,3790,1778
+,Ballots Cast Blank,,,Clay,410 - Fleming Island Splsh Pk,165,28,104,33
 Donald J. Trump,President,,REP,Clay,410 - Fleming Island Splsh Pk,4041,523,2685,833
 Joseph R. Biden,President,,DEM,Clay,410 - Fleming Island Splsh Pk,2185,219,1047,919
 Jo Jorgensen,President,,LPF,Clay,410 - Fleming Island Splsh Pk,68,17,35,16
@@ -701,9 +701,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,410 - Fleming Island Splsh Pk,1794
 Ken Willey,State House,18,LPF,Clay,410 - Fleming Island Splsh Pk,202,37,103,62
 Over Votes,State House,18,,Clay,410 - Fleming Island Splsh Pk,0,0,0,0
 Under Votes,State House,18,,Clay,410 - Fleming Island Splsh Pk,237,43,119,75
-Registered Voters,,,,Clay,412 - River Christian Church,3624,,,
-Ballots Cast,,,,Clay,412 - River Christian Church,3030,364,1768,898
-Ballots Cast Blank,,,,Clay,412 - River Christian Church,62,8,37,17
+,Registered Voters,,,Clay,412 - River Christian Church,3624,,,
+,Ballots Cast,,,Clay,412 - River Christian Church,3030,364,1768,898
+,Ballots Cast Blank,,,Clay,412 - River Christian Church,62,8,37,17
 Donald J. Trump,President,,REP,Clay,412 - River Christian Church,2330,314,1498,518
 Joseph R. Biden,President,,DEM,Clay,412 - River Christian Church,666,44,255,367
 Jo Jorgensen,President,,LPF,Clay,412 - River Christian Church,14,5,6,3
@@ -727,9 +727,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,412 - River Christian Church,542,3
 Ken Willey,State House,18,LPF,Clay,412 - River Christian Church,70,15,31,24
 Over Votes,State House,18,,Clay,412 - River Christian Church,0,0,0,0
 Under Votes,State House,18,,Clay,412 - River Christian Church,89,14,45,30
-Registered Voters,,,,Clay,414 - Hibernia Baptist Church,3159,,,
-Ballots Cast,,,,Clay,414 - Hibernia Baptist Church,2505,314,1493,698
-Ballots Cast Blank,,,,Clay,414 - Hibernia Baptist Church,47,12,31,4
+,Registered Voters,,,Clay,414 - Hibernia Baptist Church,3159,,,
+,Ballots Cast,,,Clay,414 - Hibernia Baptist Church,2505,314,1493,698
+,Ballots Cast Blank,,,Clay,414 - Hibernia Baptist Church,47,12,31,4
 Donald J. Trump,President,,REP,Clay,414 - Hibernia Baptist Church,1704,250,1129,325
 Joseph R. Biden,President,,DEM,Clay,414 - Hibernia Baptist Church,733,51,340,342
 Jo Jorgensen,President,,LPF,Clay,414 - Hibernia Baptist Church,38,10,13,15
@@ -753,9 +753,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,414 - Hibernia Baptist Church,626,
 Ken Willey,State House,18,LPF,Clay,414 - Hibernia Baptist Church,88,14,48,26
 Over Votes,State House,18,,Clay,414 - Hibernia Baptist Church,0,0,0,0
 Under Votes,State House,18,,Clay,414 - Hibernia Baptist Church,85,24,45,16
-Registered Voters,,,,Clay,500 - Pinewood Presb Chur,3824,,,
-Ballots Cast,,,,Clay,500 - Pinewood Presb Chur,2666,582,1400,684
-Ballots Cast Blank,,,,Clay,500 - Pinewood Presb Chur,49,16,26,7
+,Registered Voters,,,Clay,500 - Pinewood Presb Chur,3824,,,
+,Ballots Cast,,,Clay,500 - Pinewood Presb Chur,2666,582,1400,684
+,Ballots Cast Blank,,,Clay,500 - Pinewood Presb Chur,49,16,26,7
 Donald J. Trump,President,,REP,Clay,500 - Pinewood Presb Chur,1779,443,978,358
 Joseph R. Biden,President,,DEM,Clay,500 - Pinewood Presb Chur,817,118,399,300
 Jo Jorgensen,President,,LPF,Clay,500 - Pinewood Presb Chur,49,20,15,14
@@ -779,9 +779,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,500 - Pinewood Presb Chur,726,104,
 Ken Willey,State House,18,LPF,Clay,500 - Pinewood Presb Chur,113,38,42,33
 Over Votes,State House,18,,Clay,500 - Pinewood Presb Chur,1,0,0,1
 Under Votes,State House,18,,Clay,500 - Pinewood Presb Chur,71,23,24,24
-Registered Voters,,,,Clay,503 - American Legion,1613,,,
-Ballots Cast,,,,Clay,503 - American Legion,1300,274,717,309
-Ballots Cast Blank,,,,Clay,503 - American Legion,25,12,9,4
+,Registered Voters,,,Clay,503 - American Legion,1613,,,
+,Ballots Cast,,,Clay,503 - American Legion,1300,274,717,309
+,Ballots Cast Blank,,,Clay,503 - American Legion,25,12,9,4
 Donald J. Trump,President,,REP,Clay,503 - American Legion,997,228,575,194
 Joseph R. Biden,President,,DEM,Clay,503 - American Legion,282,41,130,111
 Jo Jorgensen,President,,LPF,Clay,503 - American Legion,13,3,7,3
@@ -805,9 +805,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,503 - American Legion,242,35,114,9
 Ken Willey,State House,18,LPF,Clay,503 - American Legion,40,7,21,12
 Over Votes,State House,18,,Clay,503 - American Legion,0,0,0,0
 Under Votes,State House,18,,Clay,503 - American Legion,33,13,14,6
-Registered Voters,,,,Clay,504 - Lake Asbury Comm Cntr,2621,,,
-Ballots Cast,,,,Clay,504 - Lake Asbury Comm Cntr,2222,681,1039,502
-Ballots Cast Blank,,,,Clay,504 - Lake Asbury Comm Cntr,38,10,16,12
+,Registered Voters,,,Clay,504 - Lake Asbury Comm Cntr,2621,,,
+,Ballots Cast,,,Clay,504 - Lake Asbury Comm Cntr,2222,681,1039,502
+,Ballots Cast Blank,,,Clay,504 - Lake Asbury Comm Cntr,38,10,16,12
 Donald J. Trump,President,,REP,Clay,504 - Lake Asbury Comm Cntr,1891,626,920,345
 Joseph R. Biden,President,,DEM,Clay,504 - Lake Asbury Comm Cntr,305,46,109,150
 Jo Jorgensen,President,,LPF,Clay,504 - Lake Asbury Comm Cntr,11,3,3,5
@@ -831,9 +831,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,504 - Lake Asbury Comm Cntr,232,25
 Ken Willey,State House,18,LPF,Clay,504 - Lake Asbury Comm Cntr,50,25,17,8
 Over Votes,State House,18,,Clay,504 - Lake Asbury Comm Cntr,0,0,0,0
 Under Votes,State House,18,,Clay,504 - Lake Asbury Comm Cntr,63,16,31,16
-Registered Voters,,,,Clay,506 - Black Creek Church,2303,,,
-Ballots Cast,,,,Clay,506 - Black Creek Church,1799,467,933,399
-Ballots Cast Blank,,,,Clay,506 - Black Creek Church,39,11,26,2
+,Registered Voters,,,Clay,506 - Black Creek Church,2303,,,
+,Ballots Cast,,,Clay,506 - Black Creek Church,1799,467,933,399
+,Ballots Cast Blank,,,Clay,506 - Black Creek Church,39,11,26,2
 Donald J. Trump,President,,REP,Clay,506 - Black Creek Church,1479,409,807,263
 Joseph R. Biden,President,,DEM,Clay,506 - Black Creek Church,294,50,118,126
 Jo Jorgensen,President,,LPF,Clay,506 - Black Creek Church,14,5,5,4
@@ -856,9 +856,9 @@ Bobby Payne,State House,19,REP,Clay,506 - Black Creek Church,1431,389,786,256
 Kimberly Dugger,State House,19,DEM,Clay,506 - Black Creek Church,315,61,124,130
 Over Votes,State House,19,,Clay,506 - Black Creek Church,0,0,0,0
 Under Votes,State House,19,,Clay,506 - Black Creek Church,53,17,23,13
-Registered Voters,,,,Clay,508 - South Middleburg Bapt Ch,3841,,,
-Ballots Cast,,,,Clay,508 - South Middleburg Bapt Ch,3045,750,1666,629
-Ballots Cast Blank,,,,Clay,508 - South Middleburg Bapt Ch,62,22,32,8
+,Registered Voters,,,Clay,508 - South Middleburg Bapt Ch,3841,,,
+,Ballots Cast,,,Clay,508 - South Middleburg Bapt Ch,3045,750,1666,629
+,Ballots Cast Blank,,,Clay,508 - South Middleburg Bapt Ch,62,22,32,8
 Donald J. Trump,President,,REP,Clay,508 - South Middleburg Bapt Ch,2588,670,1497,421
 Joseph R. Biden,President,,DEM,Clay,508 - South Middleburg Bapt Ch,409,62,153,194
 Jo Jorgensen,President,,LPF,Clay,508 - South Middleburg Bapt Ch,31,14,12,5
@@ -881,9 +881,9 @@ Bobby Payne,State House,19,REP,Clay,508 - South Middleburg Bapt Ch,2518,648,1447
 Kimberly Dugger,State House,19,DEM,Clay,508 - South Middleburg Bapt Ch,428,71,168,189
 Over Votes,State House,19,,Clay,508 - South Middleburg Bapt Ch,0,0,0,0
 Under Votes,State House,19,,Clay,508 - South Middleburg Bapt Ch,99,31,51,17
-Registered Voters,,,,Clay,600 - Russell Baptist Church,5525,,,
-Ballots Cast,,,,Clay,600 - Russell Baptist Church,4314,1081,2269,964
-Ballots Cast Blank,,,,Clay,600 - Russell Baptist Church,81,17,42,22
+,Registered Voters,,,Clay,600 - Russell Baptist Church,5525,,,
+,Ballots Cast,,,Clay,600 - Russell Baptist Church,4314,1081,2269,964
+,Ballots Cast Blank,,,Clay,600 - Russell Baptist Church,81,17,42,22
 Donald J. Trump,President,,REP,Clay,600 - Russell Baptist Church,3119,889,1731,499
 Joseph R. Biden,President,,DEM,Clay,600 - Russell Baptist Church,1103,164,508,431
 Jo Jorgensen,President,,LPF,Clay,600 - Russell Baptist Church,69,22,27,20
@@ -907,9 +907,9 @@ Leroy Anthony Edwards,State House,18,DEM,Clay,600 - Russell Baptist Church,986,1
 Ken Willey,State House,18,LPF,Clay,600 - Russell Baptist Church,146,48,67,31
 Over Votes,State House,18,,Clay,600 - Russell Baptist Church,0,0,0,0
 Under Votes,State House,18,,Clay,600 - Russell Baptist Church,139,41,63,35
-Registered Voters,,,,Clay,601 - Clay County Ag Cntr,897,,,
-Ballots Cast,,,,Clay,601 - Clay County Ag Cntr,657,146,335,176
-Ballots Cast Blank,,,,Clay,601 - Clay County Ag Cntr,13,3,8,2
+,Registered Voters,,,Clay,601 - Clay County Ag Cntr,897,,,
+,Ballots Cast,,,Clay,601 - Clay County Ag Cntr,657,146,335,176
+,Ballots Cast Blank,,,Clay,601 - Clay County Ag Cntr,13,3,8,2
 Donald J. Trump,President,,REP,Clay,601 - Clay County Ag Cntr,530,126,289,115
 Joseph R. Biden,President,,DEM,Clay,601 - Clay County Ag Cntr,118,17,45,56
 Jo Jorgensen,President,,LPF,Clay,601 - Clay County Ag Cntr,6,3,0,3
@@ -932,9 +932,9 @@ Bobby Payne,State House,19,REP,Clay,601 - Clay County Ag Cntr,509,123,276,110
 Kimberly Dugger,State House,19,DEM,Clay,601 - Clay County Ag Cntr,125,20,46,59
 Over Votes,State House,19,,Clay,601 - Clay County Ag Cntr,0,0,0,0
 Under Votes,State House,19,,Clay,601 - Clay County Ag Cntr,23,3,13,7
-Registered Voters,,,,Clay,602 - GCS City Hall,1191,,,
-Ballots Cast,,,,Clay,602 - GCS City Hall,911,128,516,267
-Ballots Cast Blank,,,,Clay,602 - GCS City Hall,23,9,10,4
+,Registered Voters,,,Clay,602 - GCS City Hall,1191,,,
+,Ballots Cast,,,Clay,602 - GCS City Hall,911,128,516,267
+,Ballots Cast Blank,,,Clay,602 - GCS City Hall,23,9,10,4
 Donald J. Trump,President,,REP,Clay,602 - GCS City Hall,659,98,415,146
 Joseph R. Biden,President,,DEM,Clay,602 - GCS City Hall,232,25,91,116
 Jo Jorgensen,President,,LPF,Clay,602 - GCS City Hall,11,3,6,2
@@ -957,9 +957,9 @@ Bobby Payne,State House,19,REP,Clay,602 - GCS City Hall,645,88,405,152
 Kimberly Dugger,State House,19,DEM,Clay,602 - GCS City Hall,235,30,100,105
 Over Votes,State House,19,,Clay,602 - GCS City Hall,0,0,0,0
 Under Votes,State House,19,,Clay,602 - GCS City Hall,31,10,11,10
-Registered Voters,,,,Clay,604 -GCS City Hall,3419,,,
-Ballots Cast,,,,Clay,604 -GCS City Hall,2937,414,1588,935
-Ballots Cast Blank,,,,Clay,604 -GCS City Hall,51,8,32,11
+,Registered Voters,,,Clay,604 -GCS City Hall,3419,,,
+,Ballots Cast,,,Clay,604 -GCS City Hall,2937,414,1588,935
+,Ballots Cast Blank,,,Clay,604 -GCS City Hall,51,8,32,11
 Donald J. Trump,President,,REP,Clay,604 -GCS City Hall,2162,325,1281,556
 Joseph R. Biden,President,,DEM,Clay,604 -GCS City Hall,727,67,295,365
 Jo Jorgensen,President,,LPF,Clay,604 -GCS City Hall,26,15,6,5
@@ -982,9 +982,9 @@ Bobby Payne,State House,19,REP,Clay,604 -GCS City Hall,2139,335,1263,541
 Kimberly Dugger,State House,19,DEM,Clay,604 -GCS City Hall,717,66,286,365
 Over Votes,State House,19,,Clay,604 -GCS City Hall,0,0,0,0
 Under Votes,State House,19,,Clay,604 -GCS City Hall,81,13,39,29
-Registered Voters,,,,Clay,606 - First Presbyterian Church,7006,,,
-Ballots Cast,,,,Clay,606 - First Presbyterian Church,5496,548,1365,3583
-Ballots Cast Blank,,,,Clay,606 - First Presbyterian Church,196,19,50,127
+,Registered Voters,,,Clay,606 - First Presbyterian Church,7006,,,
+,Ballots Cast,,,Clay,606 - First Presbyterian Church,5496,548,1365,3583
+,Ballots Cast Blank,,,Clay,606 - First Presbyterian Church,196,19,50,127
 Donald J. Trump,President,,REP,Clay,606 - First Presbyterian Church,3008,393,922,1693
 Joseph R. Biden,President,,DEM,Clay,606 - First Presbyterian Church,2387,147,427,1813
 Jo Jorgensen,President,,LPF,Clay,606 - First Presbyterian Church,51,5,9,37
@@ -1007,9 +1007,9 @@ Bobby Payne,State House,19,REP,Clay,606 - First Presbyterian Church,2977,364,895
 Kimberly Dugger,State House,19,DEM,Clay,606 - First Presbyterian Church,2288,161,433,1694
 Over Votes,State House,19,,Clay,606 - First Presbyterian Church,2,0,1,1
 Under Votes,State House,19,,Clay,606 - First Presbyterian Church,229,23,36,170
-Registered Voters,,,,Clay,610 - Shiloh Missionary Bapt Church,1167,,,
-Ballots Cast,,,,Clay,610 - Shiloh Missionary Bapt Church,904,290,413,201
-Ballots Cast Blank,,,,Clay,610 - Shiloh Missionary Bapt Church,27,9,12,6
+,Registered Voters,,,Clay,610 - Shiloh Missionary Bapt Church,1167,,,
+,Ballots Cast,,,Clay,610 - Shiloh Missionary Bapt Church,904,290,413,201
+,Ballots Cast Blank,,,Clay,610 - Shiloh Missionary Bapt Church,27,9,12,6
 Donald J. Trump,President,,REP,Clay,610 - Shiloh Missionary Bapt Church,794,274,369,151
 Joseph R. Biden,President,,DEM,Clay,610 - Shiloh Missionary Bapt Church,104,15,44,45
 Jo Jorgensen,President,,LPF,Clay,610 - Shiloh Missionary Bapt Church,2,0,0,2
@@ -1032,9 +1032,9 @@ Bobby Payne,State House,19,REP,Clay,610 - Shiloh Missionary Bapt Church,774,259,
 Kimberly Dugger,State House,19,DEM,Clay,610 - Shiloh Missionary Bapt Church,106,21,40,45
 Over Votes,State House,19,,Clay,610 - Shiloh Missionary Bapt Church,1,1,0,0
 Under Votes,State House,19,,Clay,610 - Shiloh Missionary Bapt Church,23,9,8,6
-Registered Voters,,,,Clay,612 -Shiloh Missionary Bapt Church,865,,,
-Ballots Cast,,,,Clay,612 -Shiloh Missionary Bapt Church,585,184,266,135
-Ballots Cast Blank,,,,Clay,612 -Shiloh Missionary Bapt Church,15,9,6,0
+,Registered Voters,,,Clay,612 -Shiloh Missionary Bapt Church,865,,,
+,Ballots Cast,,,Clay,612 -Shiloh Missionary Bapt Church,585,184,266,135
+,Ballots Cast Blank,,,Clay,612 -Shiloh Missionary Bapt Church,15,9,6,0
 Donald J. Trump,President,,REP,Clay,612 -Shiloh Missionary Bapt Church,511,170,239,102
 Joseph R. Biden,President,,DEM,Clay,612 -Shiloh Missionary Bapt Church,72,14,25,33
 Jo Jorgensen,President,,LPF,Clay,612 -Shiloh Missionary Bapt Church,1,0,1,0
@@ -1057,9 +1057,9 @@ Bobby Payne,State House,19,REP,Clay,612 -Shiloh Missionary Bapt Church,481,159,2
 Kimberly Dugger,State House,19,DEM,Clay,612 -Shiloh Missionary Bapt Church,88,19,34,35
 Over Votes,State House,19,,Clay,612 -Shiloh Missionary Bapt Church,0,0,0,0
 Under Votes,State House,19,,Clay,612 -Shiloh Missionary Bapt Church,16,6,6,4
-Registered Voters,,,,Clay,700 - Kingsley Lake Civic Cent,342,,,
-Ballots Cast,,,,Clay,700 - Kingsley Lake Civic Cent,305,169,65,71
-Ballots Cast Blank,,,,Clay,700 - Kingsley Lake Civic Cent,17,9,1,7
+,Registered Voters,,,Clay,700 - Kingsley Lake Civic Cent,342,,,
+,Ballots Cast,,,Clay,700 - Kingsley Lake Civic Cent,305,169,65,71
+,Ballots Cast Blank,,,Clay,700 - Kingsley Lake Civic Cent,17,9,1,7
 Donald J. Trump,President,,REP,Clay,700 - Kingsley Lake Civic Cent,276,158,62,56
 Joseph R. Biden,President,,DEM,Clay,700 - Kingsley Lake Civic Cent,25,9,3,13
 Jo Jorgensen,President,,LPF,Clay,700 - Kingsley Lake Civic Cent,0,0,0,0
@@ -1082,9 +1082,9 @@ Bobby Payne,State House,19,REP,Clay,700 - Kingsley Lake Civic Cent,270,157,61,52
 Kimberly Dugger,State House,19,DEM,Clay,700 - Kingsley Lake Civic Cent,26,9,2,15
 Over Votes,State House,19,,Clay,700 - Kingsley Lake Civic Cent,0,0,0,0
 Under Votes,State House,19,,Clay,700 - Kingsley Lake Civic Cent,9,3,2,4
-Registered Voters,,,,Clay,702 - Keystone Heights City Ha,2870,,,
-Ballots Cast,,,,Clay,702 - Keystone Heights City Ha,2268,428,1320,520
-Ballots Cast Blank,,,,Clay,702 - Keystone Heights City Ha,52,16,19,17
+,Registered Voters,,,Clay,702 - Keystone Heights City Ha,2870,,,
+,Ballots Cast,,,Clay,702 - Keystone Heights City Ha,2268,428,1320,520
+,Ballots Cast Blank,,,Clay,702 - Keystone Heights City Ha,52,16,19,17
 Donald J. Trump,President,,REP,Clay,702 - Keystone Heights City Ha,1780,370,1095,315
 Joseph R. Biden,President,,DEM,Clay,702 - Keystone Heights City Ha,449,48,208,193
 Jo Jorgensen,President,,LPF,Clay,702 - Keystone Heights City Ha,23,8,11,4
@@ -1107,9 +1107,9 @@ Bobby Payne,State House,19,REP,Clay,702 - Keystone Heights City Ha,1723,347,1065
 Kimberly Dugger,State House,19,DEM,Clay,702 - Keystone Heights City Ha,472,56,226,190
 Over Votes,State House,19,,Clay,702 - Keystone Heights City Ha,0,0,0,0
 Under Votes,State House,19,,Clay,702 - Keystone Heights City Ha,73,25,29,19
-Registered Voters,,,,Clay,704 - First Bapt Church of KH,1881,,,
-Ballots Cast,,,,Clay,704 - First Bapt Church of KH,1465,370,786,309
-Ballots Cast Blank,,,,Clay,704 - First Bapt Church of KH,28,11,16,1
+,Registered Voters,,,Clay,704 - First Bapt Church of KH,1881,,,
+,Ballots Cast,,,Clay,704 - First Bapt Church of KH,1465,370,786,309
+,Ballots Cast Blank,,,Clay,704 - First Bapt Church of KH,28,11,16,1
 Donald J. Trump,President,,REP,Clay,704 - First Bapt Church of KH,1156,316,663,176
 Joseph R. Biden,President,,DEM,Clay,704 - First Bapt Church of KH,288,43,118,127
 Jo Jorgensen,President,,LPF,Clay,704 - First Bapt Church of KH,14,9,4,1
@@ -1132,9 +1132,9 @@ Bobby Payne,State House,19,REP,Clay,704 - First Bapt Church of KH,1090,287,632,1
 Kimberly Dugger,State House,19,DEM,Clay,704 - First Bapt Church of KH,324,60,135,129
 Over Votes,State House,19,,Clay,704 - First Bapt Church of KH,1,1,0,0
 Under Votes,State House,19,,Clay,704 - First Bapt Church of KH,50,22,19,9
-Registered Voters,,,,Clay,706 - Freedom Baptist Church,3686,,,
-Ballots Cast,,,,Clay,706 - Freedom Baptist Church,2720,735,1403,582
-Ballots Cast Blank,,,,Clay,706 - Freedom Baptist Church,60,20,34,6
+,Registered Voters,,,Clay,706 - Freedom Baptist Church,3686,,,
+,Ballots Cast,,,Clay,706 - Freedom Baptist Church,2720,735,1403,582
+,Ballots Cast Blank,,,Clay,706 - Freedom Baptist Church,60,20,34,6
 Donald J. Trump,President,,REP,Clay,706 - Freedom Baptist Church,2229,642,1187,400
 Joseph R. Biden,President,,DEM,Clay,706 - Freedom Baptist Church,454,84,197,173
 Jo Jorgensen,President,,LPF,Clay,706 - Freedom Baptist Church,17,4,8,5
@@ -1157,9 +1157,9 @@ Bobby Payne,State House,19,REP,Clay,706 - Freedom Baptist Church,2131,602,1145,3
 Kimberly Dugger,State House,19,DEM,Clay,706 - Freedom Baptist Church,507,111,216,180
 Over Votes,State House,19,,Clay,706 - Freedom Baptist Church,0,0,0,0
 Under Votes,State House,19,,Clay,706 - Freedom Baptist Church,82,22,42,18
-Registered Voters,,,,Clay,708 - Gadara Baptist Church,2271,,,
-Ballots Cast,,,,Clay,708 - Gadara Baptist Church,1730,576,834,320
-Ballots Cast Blank,,,,Clay,708 - Gadara Baptist Church,34,8,19,7
+,Registered Voters,,,Clay,708 - Gadara Baptist Church,2271,,,
+,Ballots Cast,,,Clay,708 - Gadara Baptist Church,1730,576,834,320
+,Ballots Cast Blank,,,Clay,708 - Gadara Baptist Church,34,8,19,7
 Donald J. Trump,President,,REP,Clay,708 - Gadara Baptist Church,1496,538,730,228
 Joseph R. Biden,President,,DEM,Clay,708 - Gadara Baptist Church,205,29,96,80
 Jo Jorgensen,President,,LPF,Clay,708 - Gadara Baptist Church,16,7,4,5
@@ -1182,9 +1182,9 @@ Bobby Payne,State House,19,REP,Clay,708 - Gadara Baptist Church,1448,510,713,225
 Kimberly Dugger,State House,19,DEM,Clay,708 - Gadara Baptist Church,237,47,105,85
 Over Votes,State House,19,,Clay,708 - Gadara Baptist Church,1,0,1,0
 Under Votes,State House,19,,Clay,708 - Gadara Baptist Church,44,19,15,10
-Registered Voters,,,,Clay,710 - Penney Farms Town Hall,1119,,,
-Ballots Cast,,,,Clay,710 - Penney Farms Town Hall,903,260,261,382
-Ballots Cast Blank,,,,Clay,710 - Penney Farms Town Hall,34,14,3,17
+,Registered Voters,,,Clay,710 - Penney Farms Town Hall,1119,,,
+,Ballots Cast,,,Clay,710 - Penney Farms Town Hall,903,260,261,382
+,Ballots Cast Blank,,,Clay,710 - Penney Farms Town Hall,34,14,3,17
 Donald J. Trump,President,,REP,Clay,710 - Penney Farms Town Hall,577,168,195,214
 Joseph R. Biden,President,,DEM,Clay,710 - Penney Farms Town Hall,319,92,64,163
 Jo Jorgensen,President,,LPF,Clay,710 - Penney Farms Town Hall,0,0,0,0
