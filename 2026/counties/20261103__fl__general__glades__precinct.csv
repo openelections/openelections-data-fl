@@ -1,0 +1,484 @@
+county,precinct,office,district,party,candidate,votes
+Glades,1 Doyle Conner Bldg,U.S. Senate,,REP,Ashley Moody,168
+Glades,6 Muse Community Center,U.S. Senate,,REP,Ashley Moody,170
+Glades,7 Lakeport Community Center,U.S. Senate,,REP,Ashley Moody,312
+Glades,8 BHR Community Center,U.S. Senate,,REP,Ashley Moody,521
+Glades,9 Lakeport Community Center,U.S. Senate,,REP,Ashley Moody,59
+Glades,10 Lakeport Community Center,U.S. Senate,,REP,Ashley Moody,38
+Glades,11 Doyle Conner Bldg,U.S. Senate,,REP,Ashley Moody,128
+Glades,12 Washington Park Comm Center,U.S. Senate,,REP,Ashley Moody,2
+Glades,13 Indian Hills Fire Dept,U.S. Senate,,REP,Ashley Moody,430
+Glades,2 Ortona Community Center,U.S. Senate,,REP,Ashley Moody,204
+Glades,3 Doyle Conner Bldg,U.S. Senate,,REP,Ashley Moody,172
+Glades,4 Palmdale Community Center,U.S. Senate,,REP,Ashley Moody,115
+Glades,5 Muse Community Center,U.S. Senate,,REP,Ashley Moody,369
+Glades,1 Doyle Conner Bldg,U.S. Senate,,DEM,Angie Nixon,44
+Glades,6 Muse Community Center,U.S. Senate,,DEM,Angie Nixon,28
+Glades,7 Lakeport Community Center,U.S. Senate,,DEM,Angie Nixon,64
+Glades,8 BHR Community Center,U.S. Senate,,DEM,Angie Nixon,159
+Glades,9 Lakeport Community Center,U.S. Senate,,DEM,Angie Nixon,14
+Glades,10 Lakeport Community Center,U.S. Senate,,DEM,Angie Nixon,60
+Glades,11 Doyle Conner Bldg,U.S. Senate,,DEM,Angie Nixon,35
+Glades,12 Washington Park Comm Center,U.S. Senate,,DEM,Angie Nixon,56
+Glades,13 Indian Hills Fire Dept,U.S. Senate,,DEM,Angie Nixon,182
+Glades,2 Ortona Community Center,U.S. Senate,,DEM,Angie Nixon,59
+Glades,3 Doyle Conner Bldg,U.S. Senate,,DEM,Angie Nixon,232
+Glades,4 Palmdale Community Center,U.S. Senate,,DEM,Angie Nixon,25
+Glades,5 Muse Community Center,U.S. Senate,,DEM,Angie Nixon,124
+Glades,1 Doyle Conner Bldg,U.S. Senate,,NPA,Neil J. Gillespie,6
+Glades,6 Muse Community Center,U.S. Senate,,NPA,Neil J. Gillespie,0
+Glades,7 Lakeport Community Center,U.S. Senate,,NPA,Neil J. Gillespie,3
+Glades,8 BHR Community Center,U.S. Senate,,NPA,Neil J. Gillespie,8
+Glades,9 Lakeport Community Center,U.S. Senate,,NPA,Neil J. Gillespie,2
+Glades,10 Lakeport Community Center,U.S. Senate,,NPA,Neil J. Gillespie,0
+Glades,11 Doyle Conner Bldg,U.S. Senate,,NPA,Neil J. Gillespie,3
+Glades,12 Washington Park Comm Center,U.S. Senate,,NPA,Neil J. Gillespie,1
+Glades,13 Indian Hills Fire Dept,U.S. Senate,,NPA,Neil J. Gillespie,4
+Glades,2 Ortona Community Center,U.S. Senate,,NPA,Neil J. Gillespie,6
+Glades,3 Doyle Conner Bldg,U.S. Senate,,NPA,Neil J. Gillespie,4
+Glades,4 Palmdale Community Center,U.S. Senate,,NPA,Neil J. Gillespie,3
+Glades,5 Muse Community Center,U.S. Senate,,NPA,Neil J. Gillespie,3
+Glades,1 Doyle Conner Bldg,U.S. House,9,REP,Dan Green,167
+Glades,6 Muse Community Center,U.S. House,9,REP,Dan Green,163
+Glades,7 Lakeport Community Center,U.S. House,9,REP,Dan Green,305
+Glades,8 BHR Community Center,U.S. House,9,REP,Dan Green,521
+Glades,9 Lakeport Community Center,U.S. House,9,REP,Dan Green,58
+Glades,10 Lakeport Community Center,U.S. House,9,REP,Dan Green,34
+Glades,11 Doyle Conner Bldg,U.S. House,9,REP,Dan Green,123
+Glades,12 Washington Park Comm Center,U.S. House,9,REP,Dan Green,1
+Glades,13 Indian Hills Fire Dept,U.S. House,9,REP,Dan Green,421
+Glades,2 Ortona Community Center,U.S. House,9,REP,Dan Green,199
+Glades,3 Doyle Conner Bldg,U.S. House,9,REP,Dan Green,172
+Glades,4 Palmdale Community Center,U.S. House,9,REP,Dan Green,116
+Glades,5 Muse Community Center,U.S. House,9,REP,Dan Green,365
+Glades,1 Doyle Conner Bldg,U.S. House,9,DEM,Darren Soto,51
+Glades,6 Muse Community Center,U.S. House,9,DEM,Darren Soto,33
+Glades,7 Lakeport Community Center,U.S. House,9,DEM,Darren Soto,71
+Glades,8 BHR Community Center,U.S. House,9,DEM,Darren Soto,163
+Glades,9 Lakeport Community Center,U.S. House,9,DEM,Darren Soto,17
+Glades,10 Lakeport Community Center,U.S. House,9,DEM,Darren Soto,63
+Glades,11 Doyle Conner Bldg,U.S. House,9,DEM,Darren Soto,43
+Glades,12 Washington Park Comm Center,U.S. House,9,DEM,Darren Soto,58
+Glades,13 Indian Hills Fire Dept,U.S. House,9,DEM,Darren Soto,196
+Glades,2 Ortona Community Center,U.S. House,9,DEM,Darren Soto,70
+Glades,3 Doyle Conner Bldg,U.S. House,9,DEM,Darren Soto,236
+Glades,4 Palmdale Community Center,U.S. House,9,DEM,Darren Soto,24
+Glades,5 Muse Community Center,U.S. House,9,DEM,Darren Soto,129
+Glades,1 Doyle Conner Bldg,Governor,,REP,Donalds / Avila,164
+Glades,6 Muse Community Center,Governor,,REP,Donalds / Avila,165
+Glades,7 Lakeport Community Center,Governor,,REP,Donalds / Avila,306
+Glades,8 BHR Community Center,Governor,,REP,Donalds / Avila,521
+Glades,9 Lakeport Community Center,Governor,,REP,Donalds / Avila,56
+Glades,10 Lakeport Community Center,Governor,,REP,Donalds / Avila,41
+Glades,11 Doyle Conner Bldg,Governor,,REP,Donalds / Avila,122
+Glades,12 Washington Park Comm Center,Governor,,REP,Donalds / Avila,2
+Glades,13 Indian Hills Fire Dept,Governor,,REP,Donalds / Avila,425
+Glades,2 Ortona Community Center,Governor,,REP,Donalds / Avila,186
+Glades,3 Doyle Conner Bldg,Governor,,REP,Donalds / Avila,174
+Glades,4 Palmdale Community Center,Governor,,REP,Donalds / Avila,113
+Glades,5 Muse Community Center,Governor,,REP,Donalds / Avila,355
+Glades,1 Doyle Conner Bldg,Governor,,DEM,Jolly / Graham,50
+Glades,6 Muse Community Center,Governor,,DEM,Jolly / Graham,28
+Glades,7 Lakeport Community Center,Governor,,DEM,Jolly / Graham,67
+Glades,8 BHR Community Center,Governor,,DEM,Jolly / Graham,154
+Glades,9 Lakeport Community Center,Governor,,DEM,Jolly / Graham,13
+Glades,10 Lakeport Community Center,Governor,,DEM,Jolly / Graham,53
+Glades,11 Doyle Conner Bldg,Governor,,DEM,Jolly / Graham,43
+Glades,12 Washington Park Comm Center,Governor,,DEM,Jolly / Graham,55
+Glades,13 Indian Hills Fire Dept,Governor,,DEM,Jolly / Graham,188
+Glades,2 Ortona Community Center,Governor,,DEM,Jolly / Graham,69
+Glades,3 Doyle Conner Bldg,Governor,,DEM,Jolly / Graham,220
+Glades,4 Palmdale Community Center,Governor,,DEM,Jolly / Graham,24
+Glades,5 Muse Community Center,Governor,,DEM,Jolly / Graham,131
+Glades,1 Doyle Conner Bldg,Governor,,LPF,Jewett / Skelly,0
+Glades,6 Muse Community Center,Governor,,LPF,Jewett / Skelly,0
+Glades,7 Lakeport Community Center,Governor,,LPF,Jewett / Skelly,1
+Glades,8 BHR Community Center,Governor,,LPF,Jewett / Skelly,4
+Glades,9 Lakeport Community Center,Governor,,LPF,Jewett / Skelly,1
+Glades,10 Lakeport Community Center,Governor,,LPF,Jewett / Skelly,1
+Glades,11 Doyle Conner Bldg,Governor,,LPF,Jewett / Skelly,0
+Glades,12 Washington Park Comm Center,Governor,,LPF,Jewett / Skelly,0
+Glades,13 Indian Hills Fire Dept,Governor,,LPF,Jewett / Skelly,1
+Glades,2 Ortona Community Center,Governor,,LPF,Jewett / Skelly,4
+Glades,3 Doyle Conner Bldg,Governor,,LPF,Jewett / Skelly,0
+Glades,4 Palmdale Community Center,Governor,,LPF,Jewett / Skelly,1
+Glades,5 Muse Community Center,Governor,,LPF,Jewett / Skelly,3
+Glades,1 Doyle Conner Bldg,Governor,,NPA,Burkett / Coto,2
+Glades,6 Muse Community Center,Governor,,NPA,Burkett / Coto,1
+Glades,7 Lakeport Community Center,Governor,,NPA,Burkett / Coto,1
+Glades,8 BHR Community Center,Governor,,NPA,Burkett / Coto,1
+Glades,9 Lakeport Community Center,Governor,,NPA,Burkett / Coto,0
+Glades,10 Lakeport Community Center,Governor,,NPA,Burkett / Coto,1
+Glades,11 Doyle Conner Bldg,Governor,,NPA,Burkett / Coto,0
+Glades,12 Washington Park Comm Center,Governor,,NPA,Burkett / Coto,0
+Glades,13 Indian Hills Fire Dept,Governor,,NPA,Burkett / Coto,4
+Glades,2 Ortona Community Center,Governor,,NPA,Burkett / Coto,3
+Glades,3 Doyle Conner Bldg,Governor,,NPA,Burkett / Coto,2
+Glades,4 Palmdale Community Center,Governor,,NPA,Burkett / Coto,0
+Glades,5 Muse Community Center,Governor,,NPA,Burkett / Coto,2
+Glades,1 Doyle Conner Bldg,Governor,,NPA,Russo / Rodriguez,0
+Glades,6 Muse Community Center,Governor,,NPA,Russo / Rodriguez,0
+Glades,7 Lakeport Community Center,Governor,,NPA,Russo / Rodriguez,0
+Glades,8 BHR Community Center,Governor,,NPA,Russo / Rodriguez,0
+Glades,9 Lakeport Community Center,Governor,,NPA,Russo / Rodriguez,3
+Glades,10 Lakeport Community Center,Governor,,NPA,Russo / Rodriguez,2
+Glades,11 Doyle Conner Bldg,Governor,,NPA,Russo / Rodriguez,1
+Glades,12 Washington Park Comm Center,Governor,,NPA,Russo / Rodriguez,0
+Glades,13 Indian Hills Fire Dept,Governor,,NPA,Russo / Rodriguez,1
+Glades,2 Ortona Community Center,Governor,,NPA,Russo / Rodriguez,2
+Glades,3 Doyle Conner Bldg,Governor,,NPA,Russo / Rodriguez,6
+Glades,4 Palmdale Community Center,Governor,,NPA,Russo / Rodriguez,1
+Glades,5 Muse Community Center,Governor,,NPA,Russo / Rodriguez,0
+Glades,1 Doyle Conner Bldg,Governor,,NPA,Dimanche / Rojas,0
+Glades,6 Muse Community Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,7 Lakeport Community Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,8 BHR Community Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,9 Lakeport Community Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,10 Lakeport Community Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,11 Doyle Conner Bldg,Governor,,NPA,Dimanche / Rojas,0
+Glades,12 Washington Park Comm Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,13 Indian Hills Fire Dept,Governor,,NPA,Dimanche / Rojas,2
+Glades,2 Ortona Community Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,3 Doyle Conner Bldg,Governor,,NPA,Dimanche / Rojas,0
+Glades,4 Palmdale Community Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,5 Muse Community Center,Governor,,NPA,Dimanche / Rojas,0
+Glades,1 Doyle Conner Bldg,Governor,,NPA,Abrams / Van Vactor,0
+Glades,6 Muse Community Center,Governor,,NPA,Abrams / Van Vactor,0
+Glades,7 Lakeport Community Center,Governor,,NPA,Abrams / Van Vactor,0
+Glades,8 BHR Community Center,Governor,,NPA,Abrams / Van Vactor,1
+Glades,9 Lakeport Community Center,Governor,,NPA,Abrams / Van Vactor,0
+Glades,10 Lakeport Community Center,Governor,,NPA,Abrams / Van Vactor,0
+Glades,11 Doyle Conner Bldg,Governor,,NPA,Abrams / Van Vactor,1
+Glades,12 Washington Park Comm Center,Governor,,NPA,Abrams / Van Vactor,0
+Glades,13 Indian Hills Fire Dept,Governor,,NPA,Abrams / Van Vactor,0
+Glades,2 Ortona Community Center,Governor,,NPA,Abrams / Van Vactor,1
+Glades,3 Doyle Conner Bldg,Governor,,NPA,Abrams / Van Vactor,2
+Glades,4 Palmdale Community Center,Governor,,NPA,Abrams / Van Vactor,0
+Glades,5 Muse Community Center,Governor,,NPA,Abrams / Van Vactor,3
+Glades,1 Doyle Conner Bldg,Governor,,NPA,Datto / Santana,0
+Glades,6 Muse Community Center,Governor,,NPA,Datto / Santana,0
+Glades,7 Lakeport Community Center,Governor,,NPA,Datto / Santana,0
+Glades,8 BHR Community Center,Governor,,NPA,Datto / Santana,0
+Glades,9 Lakeport Community Center,Governor,,NPA,Datto / Santana,0
+Glades,10 Lakeport Community Center,Governor,,NPA,Datto / Santana,0
+Glades,11 Doyle Conner Bldg,Governor,,NPA,Datto / Santana,0
+Glades,12 Washington Park Comm Center,Governor,,NPA,Datto / Santana,0
+Glades,13 Indian Hills Fire Dept,Governor,,NPA,Datto / Santana,0
+Glades,2 Ortona Community Center,Governor,,NPA,Datto / Santana,0
+Glades,3 Doyle Conner Bldg,Governor,,NPA,Datto / Santana,0
+Glades,4 Palmdale Community Center,Governor,,NPA,Datto / Santana,0
+Glades,5 Muse Community Center,Governor,,NPA,Datto / Santana,1
+Glades,1 Doyle Conner Bldg,Governor,,,Write-in,1
+Glades,6 Muse Community Center,Governor,,,Write-in,1
+Glades,7 Lakeport Community Center,Governor,,,Write-in,1
+Glades,8 BHR Community Center,Governor,,,Write-in,3
+Glades,9 Lakeport Community Center,Governor,,,Write-in,0
+Glades,10 Lakeport Community Center,Governor,,,Write-in,0
+Glades,11 Doyle Conner Bldg,Governor,,,Write-in,1
+Glades,12 Washington Park Comm Center,Governor,,,Write-in,1
+Glades,13 Indian Hills Fire Dept,Governor,,,Write-in,0
+Glades,2 Ortona Community Center,Governor,,,Write-in,2
+Glades,3 Doyle Conner Bldg,Governor,,,Write-in,3
+Glades,4 Palmdale Community Center,Governor,,,Write-in,3
+Glades,5 Muse Community Center,Governor,,,Write-in,1
+Glades,1 Doyle Conner Bldg,Attorney General,,REP,James Uthmeier,167
+Glades,6 Muse Community Center,Attorney General,,REP,James Uthmeier,168
+Glades,7 Lakeport Community Center,Attorney General,,REP,James Uthmeier,311
+Glades,8 BHR Community Center,Attorney General,,REP,James Uthmeier,515
+Glades,9 Lakeport Community Center,Attorney General,,REP,James Uthmeier,60
+Glades,10 Lakeport Community Center,Attorney General,,REP,James Uthmeier,41
+Glades,11 Doyle Conner Bldg,Attorney General,,REP,James Uthmeier,129
+Glades,12 Washington Park Comm Center,Attorney General,,REP,James Uthmeier,4
+Glades,13 Indian Hills Fire Dept,Attorney General,,REP,James Uthmeier,419
+Glades,2 Ortona Community Center,Attorney General,,REP,James Uthmeier,202
+Glades,3 Doyle Conner Bldg,Attorney General,,REP,James Uthmeier,173
+Glades,4 Palmdale Community Center,Attorney General,,REP,James Uthmeier,118
+Glades,5 Muse Community Center,Attorney General,,REP,James Uthmeier,356
+Glades,1 Doyle Conner Bldg,Attorney General,,DEM,Jose Javier Rodriguez,46
+Glades,6 Muse Community Center,Attorney General,,DEM,Jose Javier Rodriguez,28
+Glades,7 Lakeport Community Center,Attorney General,,DEM,Jose Javier Rodriguez,64
+Glades,8 BHR Community Center,Attorney General,,DEM,Jose Javier Rodriguez,147
+Glades,9 Lakeport Community Center,Attorney General,,DEM,Jose Javier Rodriguez,13
+Glades,10 Lakeport Community Center,Attorney General,,DEM,Jose Javier Rodriguez,55
+Glades,11 Doyle Conner Bldg,Attorney General,,DEM,Jose Javier Rodriguez,37
+Glades,12 Washington Park Comm Center,Attorney General,,DEM,Jose Javier Rodriguez,51
+Glades,13 Indian Hills Fire Dept,Attorney General,,DEM,Jose Javier Rodriguez,188
+Glades,2 Ortona Community Center,Attorney General,,DEM,Jose Javier Rodriguez,60
+Glades,3 Doyle Conner Bldg,Attorney General,,DEM,Jose Javier Rodriguez,228
+Glades,4 Palmdale Community Center,Attorney General,,DEM,Jose Javier Rodriguez,23
+Glades,5 Muse Community Center,Attorney General,,DEM,Jose Javier Rodriguez,129
+Glades,1 Doyle Conner Bldg,Chief Financial Officer,,REP,Blaise Ingoglia,164
+Glades,6 Muse Community Center,Chief Financial Officer,,REP,Blaise Ingoglia,167
+Glades,7 Lakeport Community Center,Chief Financial Officer,,REP,Blaise Ingoglia,304
+Glades,8 BHR Community Center,Chief Financial Officer,,REP,Blaise Ingoglia,517
+Glades,9 Lakeport Community Center,Chief Financial Officer,,REP,Blaise Ingoglia,57
+Glades,10 Lakeport Community Center,Chief Financial Officer,,REP,Blaise Ingoglia,38
+Glades,11 Doyle Conner Bldg,Chief Financial Officer,,REP,Blaise Ingoglia,125
+Glades,12 Washington Park Comm Center,Chief Financial Officer,,REP,Blaise Ingoglia,1
+Glades,13 Indian Hills Fire Dept,Chief Financial Officer,,REP,Blaise Ingoglia,426
+Glades,2 Ortona Community Center,Chief Financial Officer,,REP,Blaise Ingoglia,202
+Glades,3 Doyle Conner Bldg,Chief Financial Officer,,REP,Blaise Ingoglia,166
+Glades,4 Palmdale Community Center,Chief Financial Officer,,REP,Blaise Ingoglia,116
+Glades,5 Muse Community Center,Chief Financial Officer,,REP,Blaise Ingoglia,360
+Glades,1 Doyle Conner Bldg,Chief Financial Officer,,DEM,Annette Taddeo,49
+Glades,6 Muse Community Center,Chief Financial Officer,,DEM,Annette Taddeo,31
+Glades,7 Lakeport Community Center,Chief Financial Officer,,DEM,Annette Taddeo,70
+Glades,8 BHR Community Center,Chief Financial Officer,,DEM,Annette Taddeo,167
+Glades,9 Lakeport Community Center,Chief Financial Officer,,DEM,Annette Taddeo,18
+Glades,10 Lakeport Community Center,Chief Financial Officer,,DEM,Annette Taddeo,57
+Glades,11 Doyle Conner Bldg,Chief Financial Officer,,DEM,Annette Taddeo,43
+Glades,12 Washington Park Comm Center,Chief Financial Officer,,DEM,Annette Taddeo,55
+Glades,13 Indian Hills Fire Dept,Chief Financial Officer,,DEM,Annette Taddeo,191
+Glades,2 Ortona Community Center,Chief Financial Officer,,DEM,Annette Taddeo,65
+Glades,3 Doyle Conner Bldg,Chief Financial Officer,,DEM,Annette Taddeo,237
+Glades,4 Palmdale Community Center,Chief Financial Officer,,DEM,Annette Taddeo,25
+Glades,5 Muse Community Center,Chief Financial Officer,,DEM,Annette Taddeo,131
+Glades,1 Doyle Conner Bldg,Commissioner of Agriculture,,REP,Wilton Simpson,171
+Glades,6 Muse Community Center,Commissioner of Agriculture,,REP,Wilton Simpson,167
+Glades,7 Lakeport Community Center,Commissioner of Agriculture,,REP,Wilton Simpson,314
+Glades,8 BHR Community Center,Commissioner of Agriculture,,REP,Wilton Simpson,517
+Glades,9 Lakeport Community Center,Commissioner of Agriculture,,REP,Wilton Simpson,59
+Glades,10 Lakeport Community Center,Commissioner of Agriculture,,REP,Wilton Simpson,45
+Glades,11 Doyle Conner Bldg,Commissioner of Agriculture,,REP,Wilton Simpson,129
+Glades,12 Washington Park Comm Center,Commissioner of Agriculture,,REP,Wilton Simpson,4
+Glades,13 Indian Hills Fire Dept,Commissioner of Agriculture,,REP,Wilton Simpson,430
+Glades,2 Ortona Community Center,Commissioner of Agriculture,,REP,Wilton Simpson,203
+Glades,3 Doyle Conner Bldg,Commissioner of Agriculture,,REP,Wilton Simpson,173
+Glades,4 Palmdale Community Center,Commissioner of Agriculture,,REP,Wilton Simpson,124
+Glades,5 Muse Community Center,Commissioner of Agriculture,,REP,Wilton Simpson,362
+Glades,1 Doyle Conner Bldg,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,45
+Glades,6 Muse Community Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,31
+Glades,7 Lakeport Community Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,65
+Glades,8 BHR Community Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,158
+Glades,9 Lakeport Community Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,14
+Glades,10 Lakeport Community Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,51
+Glades,11 Doyle Conner Bldg,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,37
+Glades,12 Washington Park Comm Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,53
+Glades,13 Indian Hills Fire Dept,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,187
+Glades,2 Ortona Community Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,64
+Glades,3 Doyle Conner Bldg,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,229
+Glades,4 Palmdale Community Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,18
+Glades,5 Muse Community Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,128
+Glades,1 Doyle Conner Bldg,Commissioner of Agriculture,,,Write-in,1
+Glades,6 Muse Community Center,Commissioner of Agriculture,,,Write-in,1
+Glades,7 Lakeport Community Center,Commissioner of Agriculture,,,Write-in,1
+Glades,8 BHR Community Center,Commissioner of Agriculture,,,Write-in,6
+Glades,9 Lakeport Community Center,Commissioner of Agriculture,,,Write-in,1
+Glades,10 Lakeport Community Center,Commissioner of Agriculture,,,Write-in,1
+Glades,11 Doyle Conner Bldg,Commissioner of Agriculture,,,Write-in,1
+Glades,12 Washington Park Comm Center,Commissioner of Agriculture,,,Write-in,1
+Glades,13 Indian Hills Fire Dept,Commissioner of Agriculture,,,Write-in,3
+Glades,2 Ortona Community Center,Commissioner of Agriculture,,,Write-in,1
+Glades,3 Doyle Conner Bldg,Commissioner of Agriculture,,,Write-in,3
+Glades,4 Palmdale Community Center,Commissioner of Agriculture,,,Write-in,1
+Glades,5 Muse Community Center,Commissioner of Agriculture,,,Write-in,1
+Glades,1 Doyle Conner Bldg,State House,83,REP,Kaylee Tuck,173
+Glades,6 Muse Community Center,State House,83,REP,Kaylee Tuck,165
+Glades,7 Lakeport Community Center,State House,83,REP,Kaylee Tuck,309
+Glades,8 BHR Community Center,State House,83,REP,Kaylee Tuck,521
+Glades,9 Lakeport Community Center,State House,83,REP,Kaylee Tuck,61
+Glades,10 Lakeport Community Center,State House,83,REP,Kaylee Tuck,42
+Glades,11 Doyle Conner Bldg,State House,83,REP,Kaylee Tuck,132
+Glades,12 Washington Park Comm Center,State House,83,REP,Kaylee Tuck,3
+Glades,13 Indian Hills Fire Dept,State House,83,REP,Kaylee Tuck,435
+Glades,2 Ortona Community Center,State House,83,REP,Kaylee Tuck,201
+Glades,3 Doyle Conner Bldg,State House,83,REP,Kaylee Tuck,186
+Glades,4 Palmdale Community Center,State House,83,REP,Kaylee Tuck,120
+Glades,5 Muse Community Center,State House,83,REP,Kaylee Tuck,361
+Glades,1 Doyle Conner Bldg,State House,83,DEM,Leigh Estes,41
+Glades,6 Muse Community Center,State House,83,DEM,Leigh Estes,32
+Glades,7 Lakeport Community Center,State House,83,DEM,Leigh Estes,71
+Glades,8 BHR Community Center,State House,83,DEM,Leigh Estes,158
+Glades,9 Lakeport Community Center,State House,83,DEM,Leigh Estes,13
+Glades,10 Lakeport Community Center,State House,83,DEM,Leigh Estes,56
+Glades,11 Doyle Conner Bldg,State House,83,DEM,Leigh Estes,34
+Glades,12 Washington Park Comm Center,State House,83,DEM,Leigh Estes,55
+Glades,13 Indian Hills Fire Dept,State House,83,DEM,Leigh Estes,179
+Glades,2 Ortona Community Center,State House,83,DEM,Leigh Estes,63
+Glades,3 Doyle Conner Bldg,State House,83,DEM,Leigh Estes,220
+Glades,4 Palmdale Community Center,State House,83,DEM,Leigh Estes,23
+Glades,5 Muse Community Center,State House,83,DEM,Leigh Estes,125
+Glades,1 Doyle Conner Bldg,Justice of the Supreme Court,,,Yes,142
+Glades,6 Muse Community Center,Justice of the Supreme Court,,,Yes,136
+Glades,7 Lakeport Community Center,Justice of the Supreme Court,,,Yes,229
+Glades,8 BHR Community Center,Justice of the Supreme Court,,,Yes,421
+Glades,9 Lakeport Community Center,Justice of the Supreme Court,,,Yes,38
+Glades,10 Lakeport Community Center,Justice of the Supreme Court,,,Yes,51
+Glades,11 Doyle Conner Bldg,Justice of the Supreme Court,,,Yes,103
+Glades,12 Washington Park Comm Center,Justice of the Supreme Court,,,Yes,19
+Glades,13 Indian Hills Fire Dept,Justice of the Supreme Court,,,Yes,388
+Glades,2 Ortona Community Center,Justice of the Supreme Court,,,Yes,156
+Glades,3 Doyle Conner Bldg,Justice of the Supreme Court,,,Yes,213
+Glades,4 Palmdale Community Center,Justice of the Supreme Court,,,Yes,85
+Glades,5 Muse Community Center,Justice of the Supreme Court,,,Yes,308
+Glades,1 Doyle Conner Bldg,Justice of the Supreme Court,,,No,53
+Glades,6 Muse Community Center,Justice of the Supreme Court,,,No,40
+Glades,7 Lakeport Community Center,Justice of the Supreme Court,,,No,114
+Glades,8 BHR Community Center,Justice of the Supreme Court,,,No,206
+Glades,9 Lakeport Community Center,Justice of the Supreme Court,,,No,29
+Glades,10 Lakeport Community Center,Justice of the Supreme Court,,,No,38
+Glades,11 Doyle Conner Bldg,Justice of the Supreme Court,,,No,45
+Glades,12 Washington Park Comm Center,Justice of the Supreme Court,,,No,34
+Glades,13 Indian Hills Fire Dept,Justice of the Supreme Court,,,No,185
+Glades,2 Ortona Community Center,Justice of the Supreme Court,,,No,81
+Glades,3 Doyle Conner Bldg,Justice of the Supreme Court,,,No,162
+Glades,4 Palmdale Community Center,Justice of the Supreme Court,,,No,39
+Glades,5 Muse Community Center,Justice of the Supreme Court,,,No,141
+Glades,13 Indian Hills Fire Dept,"Port LaBelle Community Development District, Seat 5",,,Rebekah Lewis,225
+Glades,13 Indian Hills Fire Dept,"Port LaBelle Community Development District, Seat 5",,,Alexandra Platonova,107
+Glades,1 Doyle Conner Bldg,No. 1 Constitutional Amendment,,,Yes,93
+Glades,6 Muse Community Center,No. 1 Constitutional Amendment,,,Yes,98
+Glades,7 Lakeport Community Center,No. 1 Constitutional Amendment,,,Yes,179
+Glades,8 BHR Community Center,No. 1 Constitutional Amendment,,,Yes,320
+Glades,9 Lakeport Community Center,No. 1 Constitutional Amendment,,,Yes,40
+Glades,10 Lakeport Community Center,No. 1 Constitutional Amendment,,,Yes,48
+Glades,11 Doyle Conner Bldg,No. 1 Constitutional Amendment,,,Yes,61
+Glades,12 Washington Park Comm Center,No. 1 Constitutional Amendment,,,Yes,23
+Glades,13 Indian Hills Fire Dept,No. 1 Constitutional Amendment,,,Yes,249
+Glades,2 Ortona Community Center,No. 1 Constitutional Amendment,,,Yes,104
+Glades,3 Doyle Conner Bldg,No. 1 Constitutional Amendment,,,Yes,139
+Glades,4 Palmdale Community Center,No. 1 Constitutional Amendment,,,Yes,54
+Glades,5 Muse Community Center,No. 1 Constitutional Amendment,,,Yes,194
+Glades,1 Doyle Conner Bldg,No. 1 Constitutional Amendment,,,No,114
+Glades,6 Muse Community Center,No. 1 Constitutional Amendment,,,No,90
+Glades,7 Lakeport Community Center,No. 1 Constitutional Amendment,,,No,182
+Glades,8 BHR Community Center,No. 1 Constitutional Amendment,,,No,331
+Glades,9 Lakeport Community Center,No. 1 Constitutional Amendment,,,No,34
+Glades,10 Lakeport Community Center,No. 1 Constitutional Amendment,,,No,49
+Glades,11 Doyle Conner Bldg,No. 1 Constitutional Amendment,,,No,101
+Glades,12 Washington Park Comm Center,No. 1 Constitutional Amendment,,,No,33
+Glades,13 Indian Hills Fire Dept,No. 1 Constitutional Amendment,,,No,352
+Glades,2 Ortona Community Center,No. 1 Constitutional Amendment,,,No,151
+Glades,3 Doyle Conner Bldg,No. 1 Constitutional Amendment,,,No,260
+Glades,4 Palmdale Community Center,No. 1 Constitutional Amendment,,,No,76
+Glades,5 Muse Community Center,No. 1 Constitutional Amendment,,,No,274
+Glades,1 Doyle Conner Bldg,No. 2 Constitutional Amendment,,,Yes,153
+Glades,6 Muse Community Center,No. 2 Constitutional Amendment,,,Yes,152
+Glades,7 Lakeport Community Center,No. 2 Constitutional Amendment,,,Yes,276
+Glades,8 BHR Community Center,No. 2 Constitutional Amendment,,,Yes,445
+Glades,9 Lakeport Community Center,No. 2 Constitutional Amendment,,,Yes,54
+Glades,10 Lakeport Community Center,No. 2 Constitutional Amendment,,,Yes,63
+Glades,11 Doyle Conner Bldg,No. 2 Constitutional Amendment,,,Yes,115
+Glades,12 Washington Park Comm Center,No. 2 Constitutional Amendment,,,Yes,18
+Glades,13 Indian Hills Fire Dept,No. 2 Constitutional Amendment,,,Yes,445
+Glades,2 Ortona Community Center,No. 2 Constitutional Amendment,,,Yes,183
+Glades,3 Doyle Conner Bldg,No. 2 Constitutional Amendment,,,Yes,220
+Glades,4 Palmdale Community Center,No. 2 Constitutional Amendment,,,Yes,99
+Glades,5 Muse Community Center,No. 2 Constitutional Amendment,,,Yes,341
+Glades,1 Doyle Conner Bldg,No. 2 Constitutional Amendment,,,No,61
+Glades,6 Muse Community Center,No. 2 Constitutional Amendment,,,No,46
+Glades,7 Lakeport Community Center,No. 2 Constitutional Amendment,,,No,96
+Glades,8 BHR Community Center,No. 2 Constitutional Amendment,,,No,221
+Glades,9 Lakeport Community Center,No. 2 Constitutional Amendment,,,No,21
+Glades,10 Lakeport Community Center,No. 2 Constitutional Amendment,,,No,33
+Glades,11 Doyle Conner Bldg,No. 2 Constitutional Amendment,,,No,48
+Glades,12 Washington Park Comm Center,No. 2 Constitutional Amendment,,,No,37
+Glades,13 Indian Hills Fire Dept,No. 2 Constitutional Amendment,,,No,167
+Glades,2 Ortona Community Center,No. 2 Constitutional Amendment,,,No,78
+Glades,3 Doyle Conner Bldg,No. 2 Constitutional Amendment,,,No,184
+Glades,4 Palmdale Community Center,No. 2 Constitutional Amendment,,,No,40
+Glades,5 Muse Community Center,No. 2 Constitutional Amendment,,,No,141
+Glades,1 Doyle Conner Bldg,No. 3 Constitutional Amendment,,,Yes,116
+Glades,6 Muse Community Center,No. 3 Constitutional Amendment,,,Yes,142
+Glades,7 Lakeport Community Center,No. 3 Constitutional Amendment,,,Yes,247
+Glades,8 BHR Community Center,No. 3 Constitutional Amendment,,,Yes,480
+Glades,9 Lakeport Community Center,No. 3 Constitutional Amendment,,,Yes,51
+Glades,10 Lakeport Community Center,No. 3 Constitutional Amendment,,,Yes,42
+Glades,11 Doyle Conner Bldg,No. 3 Constitutional Amendment,,,Yes,85
+Glades,12 Washington Park Comm Center,No. 3 Constitutional Amendment,,,Yes,14
+Glades,13 Indian Hills Fire Dept,No. 3 Constitutional Amendment,,,Yes,446
+Glades,2 Ortona Community Center,No. 3 Constitutional Amendment,,,Yes,173
+Glades,3 Doyle Conner Bldg,No. 3 Constitutional Amendment,,,Yes,209
+Glades,4 Palmdale Community Center,No. 3 Constitutional Amendment,,,Yes,95
+Glades,5 Muse Community Center,No. 3 Constitutional Amendment,,,Yes,341
+Glades,1 Doyle Conner Bldg,No. 3 Constitutional Amendment,,,No,97
+Glades,6 Muse Community Center,No. 3 Constitutional Amendment,,,No,50
+Glades,7 Lakeport Community Center,No. 3 Constitutional Amendment,,,No,128
+Glades,8 BHR Community Center,No. 3 Constitutional Amendment,,,No,192
+Glades,9 Lakeport Community Center,No. 3 Constitutional Amendment,,,No,22
+Glades,10 Lakeport Community Center,No. 3 Constitutional Amendment,,,No,53
+Glades,11 Doyle Conner Bldg,No. 3 Constitutional Amendment,,,No,78
+Glades,12 Washington Park Comm Center,No. 3 Constitutional Amendment,,,No,42
+Glades,13 Indian Hills Fire Dept,No. 3 Constitutional Amendment,,,No,158
+Glades,2 Ortona Community Center,No. 3 Constitutional Amendment,,,No,88
+Glades,3 Doyle Conner Bldg,No. 3 Constitutional Amendment,,,No,193
+Glades,4 Palmdale Community Center,No. 3 Constitutional Amendment,,,No,43
+Glades,5 Muse Community Center,No. 3 Constitutional Amendment,,,No,141
+Glades,1 Doyle Conner Bldg,Single Member Districts for County Commissioners,,,Yes,143
+Glades,6 Muse Community Center,Single Member Districts for County Commissioners,,,Yes,135
+Glades,7 Lakeport Community Center,Single Member Districts for County Commissioners,,,Yes,259
+Glades,8 BHR Community Center,Single Member Districts for County Commissioners,,,Yes,472
+Glades,9 Lakeport Community Center,Single Member Districts for County Commissioners,,,Yes,53
+Glades,10 Lakeport Community Center,Single Member Districts for County Commissioners,,,Yes,46
+Glades,11 Doyle Conner Bldg,Single Member Districts for County Commissioners,,,Yes,116
+Glades,12 Washington Park Comm Center,Single Member Districts for County Commissioners,,,Yes,35
+Glades,13 Indian Hills Fire Dept,Single Member Districts for County Commissioners,,,Yes,429
+Glades,2 Ortona Community Center,Single Member Districts for County Commissioners,,,Yes,188
+Glades,3 Doyle Conner Bldg,Single Member Districts for County Commissioners,,,Yes,232
+Glades,4 Palmdale Community Center,Single Member Districts for County Commissioners,,,Yes,99
+Glades,5 Muse Community Center,Single Member Districts for County Commissioners,,,Yes,318
+Glades,1 Doyle Conner Bldg,Single Member Districts for County Commissioners,,,No,70
+Glades,6 Muse Community Center,Single Member Districts for County Commissioners,,,No,52
+Glades,7 Lakeport Community Center,Single Member Districts for County Commissioners,,,No,114
+Glades,8 BHR Community Center,Single Member Districts for County Commissioners,,,No,189
+Glades,9 Lakeport Community Center,Single Member Districts for County Commissioners,,,No,22
+Glades,10 Lakeport Community Center,Single Member Districts for County Commissioners,,,No,49
+Glades,11 Doyle Conner Bldg,Single Member Districts for County Commissioners,,,No,50
+Glades,12 Washington Park Comm Center,Single Member Districts for County Commissioners,,,No,23
+Glades,13 Indian Hills Fire Dept,Single Member Districts for County Commissioners,,,No,157
+Glades,2 Ortona Community Center,Single Member Districts for County Commissioners,,,No,71
+Glades,3 Doyle Conner Bldg,Single Member Districts for County Commissioners,,,No,167
+Glades,4 Palmdale Community Center,Single Member Districts for County Commissioners,,,No,32
+Glades,5 Muse Community Center,Single Member Districts for County Commissioners,,,No,144
+Glades,1 Doyle Conner Bldg,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,126
+Glades,6 Muse Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,137
+Glades,7 Lakeport Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,246
+Glades,8 BHR Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,406
+Glades,9 Lakeport Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,51
+Glades,10 Lakeport Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,71
+Glades,11 Doyle Conner Bldg,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,96
+Glades,12 Washington Park Comm Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,27
+Glades,13 Indian Hills Fire Dept,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,369
+Glades,2 Ortona Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,147
+Glades,3 Doyle Conner Bldg,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,255
+Glades,4 Palmdale Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,86
+Glades,5 Muse Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,Yes,287
+Glades,1 Doyle Conner Bldg,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,86
+Glades,6 Muse Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,49
+Glades,7 Lakeport Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,126
+Glades,8 BHR Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,253
+Glades,9 Lakeport Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,24
+Glades,10 Lakeport Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,21
+Glades,11 Doyle Conner Bldg,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,70
+Glades,12 Washington Park Comm Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,28
+Glades,13 Indian Hills Fire Dept,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,229
+Glades,2 Ortona Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,109
+Glades,3 Doyle Conner Bldg,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,147
+Glades,4 Palmdale Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,45
+Glades,5 Muse Community Center,"Non-Binding Referendum on Funding Glades County, Florida's Fire and Emergen",,,No,181
+Glades,1 Doyle Conner Bldg,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),126
+Glades,6 Muse Community Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),115
+Glades,7 Lakeport Community Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),195
+Glades,8 BHR Community Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),306
+Glades,9 Lakeport Community Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),44
+Glades,10 Lakeport Community Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),52
+Glades,11 Doyle Conner Bldg,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),85
+Glades,12 Washington Park Comm Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),37
+Glades,13 Indian Hills Fire Dept,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),330
+Glades,2 Ortona Community Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),136
+Glades,3 Doyle Conner Bldg,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),219
+Glades,4 Palmdale Community Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),68
+Glades,5 Muse Community Center,Flexible Funding for Glades County Schools,,,Yes (for funding flexibility),262
+Glades,1 Doyle Conner Bldg,Flexible Funding for Glades County Schools,,,No (against funding flexibility),85
+Glades,6 Muse Community Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),72
+Glades,7 Lakeport Community Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),173
+Glades,8 BHR Community Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),346
+Glades,9 Lakeport Community Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),31
+Glades,10 Lakeport Community Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),41
+Glades,11 Doyle Conner Bldg,Flexible Funding for Glades County Schools,,,No (against funding flexibility),80
+Glades,12 Washington Park Comm Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),17
+Glades,13 Indian Hills Fire Dept,Flexible Funding for Glades County Schools,,,No (against funding flexibility),263
+Glades,2 Ortona Community Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),118
+Glades,3 Doyle Conner Bldg,Flexible Funding for Glades County Schools,,,No (against funding flexibility),180
+Glades,4 Palmdale Community Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),64
+Glades,5 Muse Community Center,Flexible Funding for Glades County Schools,,,No (against funding flexibility),196

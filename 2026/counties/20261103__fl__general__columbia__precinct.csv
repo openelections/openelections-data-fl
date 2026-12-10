@@ -1,0 +1,1372 @@
+county,precinct,office,district,party,candidate,votes
+Columbia,15.0 Deep Creek,U.S. Senate,,REP,Ashley Moody,273
+Columbia,23.0 Columbia City,U.S. Senate,,REP,Ashley Moody,896
+Columbia,31.0 Westside,U.S. Senate,,REP,Ashley Moody,1547
+Columbia,33.0 Southside,U.S. Senate,,REP,Ashley Moody,2301
+Columbia,41.0 Watertown,U.S. Senate,,REP,Ashley Moody,752
+Columbia,42.0 Lulu,U.S. Senate,,REP,Ashley Moody,196
+Columbia,43.0 Mason City,U.S. Senate,,REP,Ashley Moody,1168
+Columbia,45.0 Mason City,U.S. Senate,,REP,Ashley Moody,22
+Columbia,46.0 Columbia City,U.S. Senate,,REP,Ashley Moody,231
+Columbia,47.0 Fort White,U.S. Senate,,REP,Ashley Moody,362
+Columbia,16.0 Winfield,U.S. Senate,,REP,Ashley Moody,816
+Columbia,48.0 Bethlehem,U.S. Senate,,REP,Ashley Moody,894
+Columbia,50.0 Watertown,U.S. Senate,,REP,Ashley Moody,69
+Columbia,51.0 Southside,U.S. Senate,,REP,Ashley Moody,1032
+Columbia,52.0 Columbia City,U.S. Senate,,REP,Ashley Moody,1185
+Columbia,110.0 Richardson,U.S. Senate,,REP,Ashley Moody,198
+Columbia,112.0 SOE Office,U.S. Senate,,REP,Ashley Moody,38
+Columbia,132.0 SOE Office,U.S. Senate,,REP,Ashley Moody,0
+Columbia,444.0 Watertown,U.S. Senate,,REP,Ashley Moody,0
+Columbia,513.0 SOE Office,U.S. Senate,,REP,Ashley Moody,25
+Columbia,533.0 SOE Office,U.S. Senate,,REP,Ashley Moody,12
+Columbia,17.0 Richardson,U.S. Senate,,REP,Ashley Moody,329
+Columbia,553.0 SOE Office,U.S. Senate,,REP,Ashley Moody,265
+Columbia,554.0 SOE Office,U.S. Senate,,REP,Ashley Moody,467
+Columbia,18.0 Winfield,U.S. Senate,,REP,Ashley Moody,104
+Columbia,19.0 Watertown,U.S. Senate,,REP,Ashley Moody,37
+Columbia,21.0 Westside,U.S. Senate,,REP,Ashley Moody,746
+Columbia,22.0 Fort White,U.S. Senate,,REP,Ashley Moody,2266
+Columbia,15.0 Deep Creek,U.S. Senate,,DEM,Angie Nixon,91
+Columbia,23.0 Columbia City,U.S. Senate,,DEM,Angie Nixon,242
+Columbia,31.0 Westside,U.S. Senate,,DEM,Angie Nixon,469
+Columbia,33.0 Southside,U.S. Senate,,DEM,Angie Nixon,899
+Columbia,41.0 Watertown,U.S. Senate,,DEM,Angie Nixon,263
+Columbia,42.0 Lulu,U.S. Senate,,DEM,Angie Nixon,15
+Columbia,43.0 Mason City,U.S. Senate,,DEM,Angie Nixon,308
+Columbia,45.0 Mason City,U.S. Senate,,DEM,Angie Nixon,13
+Columbia,46.0 Columbia City,U.S. Senate,,DEM,Angie Nixon,52
+Columbia,47.0 Fort White,U.S. Senate,,DEM,Angie Nixon,105
+Columbia,16.0 Winfield,U.S. Senate,,DEM,Angie Nixon,392
+Columbia,48.0 Bethlehem,U.S. Senate,,DEM,Angie Nixon,282
+Columbia,50.0 Watertown,U.S. Senate,,DEM,Angie Nixon,31
+Columbia,51.0 Southside,U.S. Senate,,DEM,Angie Nixon,345
+Columbia,52.0 Columbia City,U.S. Senate,,DEM,Angie Nixon,296
+Columbia,110.0 Richardson,U.S. Senate,,DEM,Angie Nixon,552
+Columbia,112.0 SOE Office,U.S. Senate,,DEM,Angie Nixon,234
+Columbia,132.0 SOE Office,U.S. Senate,,DEM,Angie Nixon,0
+Columbia,444.0 Watertown,U.S. Senate,,DEM,Angie Nixon,0
+Columbia,513.0 SOE Office,U.S. Senate,,DEM,Angie Nixon,15
+Columbia,533.0 SOE Office,U.S. Senate,,DEM,Angie Nixon,7
+Columbia,17.0 Richardson,U.S. Senate,,DEM,Angie Nixon,248
+Columbia,553.0 SOE Office,U.S. Senate,,DEM,Angie Nixon,234
+Columbia,554.0 SOE Office,U.S. Senate,,DEM,Angie Nixon,340
+Columbia,18.0 Winfield,U.S. Senate,,DEM,Angie Nixon,47
+Columbia,19.0 Watertown,U.S. Senate,,DEM,Angie Nixon,49
+Columbia,21.0 Westside,U.S. Senate,,DEM,Angie Nixon,218
+Columbia,22.0 Fort White,U.S. Senate,,DEM,Angie Nixon,763
+Columbia,15.0 Deep Creek,U.S. Senate,,NPA,Neil J. Gillespie,2
+Columbia,23.0 Columbia City,U.S. Senate,,NPA,Neil J. Gillespie,15
+Columbia,31.0 Westside,U.S. Senate,,NPA,Neil J. Gillespie,15
+Columbia,33.0 Southside,U.S. Senate,,NPA,Neil J. Gillespie,46
+Columbia,41.0 Watertown,U.S. Senate,,NPA,Neil J. Gillespie,16
+Columbia,42.0 Lulu,U.S. Senate,,NPA,Neil J. Gillespie,0
+Columbia,43.0 Mason City,U.S. Senate,,NPA,Neil J. Gillespie,10
+Columbia,45.0 Mason City,U.S. Senate,,NPA,Neil J. Gillespie,0
+Columbia,46.0 Columbia City,U.S. Senate,,NPA,Neil J. Gillespie,8
+Columbia,47.0 Fort White,U.S. Senate,,NPA,Neil J. Gillespie,12
+Columbia,16.0 Winfield,U.S. Senate,,NPA,Neil J. Gillespie,13
+Columbia,48.0 Bethlehem,U.S. Senate,,NPA,Neil J. Gillespie,10
+Columbia,50.0 Watertown,U.S. Senate,,NPA,Neil J. Gillespie,2
+Columbia,51.0 Southside,U.S. Senate,,NPA,Neil J. Gillespie,11
+Columbia,52.0 Columbia City,U.S. Senate,,NPA,Neil J. Gillespie,15
+Columbia,110.0 Richardson,U.S. Senate,,NPA,Neil J. Gillespie,6
+Columbia,112.0 SOE Office,U.S. Senate,,NPA,Neil J. Gillespie,2
+Columbia,132.0 SOE Office,U.S. Senate,,NPA,Neil J. Gillespie,0
+Columbia,444.0 Watertown,U.S. Senate,,NPA,Neil J. Gillespie,0
+Columbia,513.0 SOE Office,U.S. Senate,,NPA,Neil J. Gillespie,1
+Columbia,533.0 SOE Office,U.S. Senate,,NPA,Neil J. Gillespie,0
+Columbia,17.0 Richardson,U.S. Senate,,NPA,Neil J. Gillespie,7
+Columbia,553.0 SOE Office,U.S. Senate,,NPA,Neil J. Gillespie,7
+Columbia,554.0 SOE Office,U.S. Senate,,NPA,Neil J. Gillespie,13
+Columbia,18.0 Winfield,U.S. Senate,,NPA,Neil J. Gillespie,0
+Columbia,19.0 Watertown,U.S. Senate,,NPA,Neil J. Gillespie,2
+Columbia,21.0 Westside,U.S. Senate,,NPA,Neil J. Gillespie,17
+Columbia,22.0 Fort White,U.S. Senate,,NPA,Neil J. Gillespie,52
+Columbia,15.0 Deep Creek,U.S. House,3,REP,Kat Cammack,278
+Columbia,23.0 Columbia City,U.S. House,3,REP,Kat Cammack,889
+Columbia,31.0 Westside,U.S. House,3,REP,Kat Cammack,1544
+Columbia,33.0 Southside,U.S. House,3,REP,Kat Cammack,2281
+Columbia,41.0 Watertown,U.S. House,3,REP,Kat Cammack,766
+Columbia,42.0 Lulu,U.S. House,3,REP,Kat Cammack,195
+Columbia,43.0 Mason City,U.S. House,3,REP,Kat Cammack,1169
+Columbia,45.0 Mason City,U.S. House,3,REP,Kat Cammack,21
+Columbia,46.0 Columbia City,U.S. House,3,REP,Kat Cammack,228
+Columbia,47.0 Fort White,U.S. House,3,REP,Kat Cammack,370
+Columbia,16.0 Winfield,U.S. House,3,REP,Kat Cammack,808
+Columbia,48.0 Bethlehem,U.S. House,3,REP,Kat Cammack,904
+Columbia,50.0 Watertown,U.S. House,3,REP,Kat Cammack,68
+Columbia,51.0 Southside,U.S. House,3,REP,Kat Cammack,1018
+Columbia,52.0 Columbia City,U.S. House,3,REP,Kat Cammack,1178
+Columbia,110.0 Richardson,U.S. House,3,REP,Kat Cammack,196
+Columbia,112.0 SOE Office,U.S. House,3,REP,Kat Cammack,41
+Columbia,132.0 SOE Office,U.S. House,3,REP,Kat Cammack,0
+Columbia,444.0 Watertown,U.S. House,3,REP,Kat Cammack,0
+Columbia,513.0 SOE Office,U.S. House,3,REP,Kat Cammack,25
+Columbia,533.0 SOE Office,U.S. House,3,REP,Kat Cammack,12
+Columbia,17.0 Richardson,U.S. House,3,REP,Kat Cammack,325
+Columbia,553.0 SOE Office,U.S. House,3,REP,Kat Cammack,267
+Columbia,554.0 SOE Office,U.S. House,3,REP,Kat Cammack,475
+Columbia,18.0 Winfield,U.S. House,3,REP,Kat Cammack,105
+Columbia,19.0 Watertown,U.S. House,3,REP,Kat Cammack,35
+Columbia,21.0 Westside,U.S. House,3,REP,Kat Cammack,745
+Columbia,22.0 Fort White,U.S. House,3,REP,Kat Cammack,2272
+Columbia,15.0 Deep Creek,U.S. House,3,DEM,Seth Harp,85
+Columbia,23.0 Columbia City,U.S. House,3,DEM,Seth Harp,241
+Columbia,31.0 Westside,U.S. House,3,DEM,Seth Harp,455
+Columbia,33.0 Southside,U.S. House,3,DEM,Seth Harp,898
+Columbia,41.0 Watertown,U.S. House,3,DEM,Seth Harp,242
+Columbia,42.0 Lulu,U.S. House,3,DEM,Seth Harp,16
+Columbia,43.0 Mason City,U.S. House,3,DEM,Seth Harp,303
+Columbia,45.0 Mason City,U.S. House,3,DEM,Seth Harp,13
+Columbia,46.0 Columbia City,U.S. House,3,DEM,Seth Harp,56
+Columbia,47.0 Fort White,U.S. House,3,DEM,Seth Harp,100
+Columbia,16.0 Winfield,U.S. House,3,DEM,Seth Harp,393
+Columbia,48.0 Bethlehem,U.S. House,3,DEM,Seth Harp,270
+Columbia,50.0 Watertown,U.S. House,3,DEM,Seth Harp,32
+Columbia,51.0 Southside,U.S. House,3,DEM,Seth Harp,345
+Columbia,52.0 Columbia City,U.S. House,3,DEM,Seth Harp,294
+Columbia,110.0 Richardson,U.S. House,3,DEM,Seth Harp,535
+Columbia,112.0 SOE Office,U.S. House,3,DEM,Seth Harp,224
+Columbia,132.0 SOE Office,U.S. House,3,DEM,Seth Harp,0
+Columbia,444.0 Watertown,U.S. House,3,DEM,Seth Harp,0
+Columbia,513.0 SOE Office,U.S. House,3,DEM,Seth Harp,14
+Columbia,533.0 SOE Office,U.S. House,3,DEM,Seth Harp,7
+Columbia,17.0 Richardson,U.S. House,3,DEM,Seth Harp,238
+Columbia,553.0 SOE Office,U.S. House,3,DEM,Seth Harp,223
+Columbia,554.0 SOE Office,U.S. House,3,DEM,Seth Harp,328
+Columbia,18.0 Winfield,U.S. House,3,DEM,Seth Harp,46
+Columbia,19.0 Watertown,U.S. House,3,DEM,Seth Harp,46
+Columbia,21.0 Westside,U.S. House,3,DEM,Seth Harp,215
+Columbia,22.0 Fort White,U.S. House,3,DEM,Seth Harp,736
+Columbia,15.0 Deep Creek,U.S. House,3,NPA,Mike Klein,3
+Columbia,23.0 Columbia City,U.S. House,3,NPA,Mike Klein,15
+Columbia,31.0 Westside,U.S. House,3,NPA,Mike Klein,30
+Columbia,33.0 Southside,U.S. House,3,NPA,Mike Klein,53
+Columbia,41.0 Watertown,U.S. House,3,NPA,Mike Klein,20
+Columbia,42.0 Lulu,U.S. House,3,NPA,Mike Klein,0
+Columbia,43.0 Mason City,U.S. House,3,NPA,Mike Klein,14
+Columbia,45.0 Mason City,U.S. House,3,NPA,Mike Klein,1
+Columbia,46.0 Columbia City,U.S. House,3,NPA,Mike Klein,6
+Columbia,47.0 Fort White,U.S. House,3,NPA,Mike Klein,9
+Columbia,16.0 Winfield,U.S. House,3,NPA,Mike Klein,15
+Columbia,48.0 Bethlehem,U.S. House,3,NPA,Mike Klein,15
+Columbia,50.0 Watertown,U.S. House,3,NPA,Mike Klein,2
+Columbia,51.0 Southside,U.S. House,3,NPA,Mike Klein,22
+Columbia,52.0 Columbia City,U.S. House,3,NPA,Mike Klein,20
+Columbia,110.0 Richardson,U.S. House,3,NPA,Mike Klein,16
+Columbia,112.0 SOE Office,U.S. House,3,NPA,Mike Klein,3
+Columbia,132.0 SOE Office,U.S. House,3,NPA,Mike Klein,0
+Columbia,444.0 Watertown,U.S. House,3,NPA,Mike Klein,0
+Columbia,513.0 SOE Office,U.S. House,3,NPA,Mike Klein,2
+Columbia,533.0 SOE Office,U.S. House,3,NPA,Mike Klein,0
+Columbia,17.0 Richardson,U.S. House,3,NPA,Mike Klein,17
+Columbia,553.0 SOE Office,U.S. House,3,NPA,Mike Klein,13
+Columbia,554.0 SOE Office,U.S. House,3,NPA,Mike Klein,13
+Columbia,18.0 Winfield,U.S. House,3,NPA,Mike Klein,0
+Columbia,19.0 Watertown,U.S. House,3,NPA,Mike Klein,5
+Columbia,21.0 Westside,U.S. House,3,NPA,Mike Klein,20
+Columbia,22.0 Fort White,U.S. House,3,NPA,Mike Klein,62
+Columbia,15.0 Deep Creek,Governor,,REP,Donalds / Avila,269
+Columbia,23.0 Columbia City,Governor,,REP,Donalds / Avila,869
+Columbia,31.0 Westside,Governor,,REP,Donalds / Avila,1502
+Columbia,33.0 Southside,Governor,,REP,Donalds / Avila,2233
+Columbia,41.0 Watertown,Governor,,REP,Donalds / Avila,739
+Columbia,42.0 Lulu,Governor,,REP,Donalds / Avila,188
+Columbia,43.0 Mason City,Governor,,REP,Donalds / Avila,1147
+Columbia,45.0 Mason City,Governor,,REP,Donalds / Avila,21
+Columbia,46.0 Columbia City,Governor,,REP,Donalds / Avila,217
+Columbia,47.0 Fort White,Governor,,REP,Donalds / Avila,358
+Columbia,16.0 Winfield,Governor,,REP,Donalds / Avila,813
+Columbia,48.0 Bethlehem,Governor,,REP,Donalds / Avila,865
+Columbia,50.0 Watertown,Governor,,REP,Donalds / Avila,67
+Columbia,51.0 Southside,Governor,,REP,Donalds / Avila,1010
+Columbia,52.0 Columbia City,Governor,,REP,Donalds / Avila,1146
+Columbia,110.0 Richardson,Governor,,REP,Donalds / Avila,198
+Columbia,112.0 SOE Office,Governor,,REP,Donalds / Avila,54
+Columbia,132.0 SOE Office,Governor,,REP,Donalds / Avila,0
+Columbia,444.0 Watertown,Governor,,REP,Donalds / Avila,0
+Columbia,513.0 SOE Office,Governor,,REP,Donalds / Avila,23
+Columbia,533.0 SOE Office,Governor,,REP,Donalds / Avila,12
+Columbia,17.0 Richardson,Governor,,REP,Donalds / Avila,311
+Columbia,553.0 SOE Office,Governor,,REP,Donalds / Avila,259
+Columbia,554.0 SOE Office,Governor,,REP,Donalds / Avila,460
+Columbia,18.0 Winfield,Governor,,REP,Donalds / Avila,106
+Columbia,19.0 Watertown,Governor,,REP,Donalds / Avila,37
+Columbia,21.0 Westside,Governor,,REP,Donalds / Avila,735
+Columbia,22.0 Fort White,Governor,,REP,Donalds / Avila,2250
+Columbia,15.0 Deep Creek,Governor,,DEM,Jolly / Graham,87
+Columbia,23.0 Columbia City,Governor,,DEM,Jolly / Graham,261
+Columbia,31.0 Westside,Governor,,DEM,Jolly / Graham,503
+Columbia,33.0 Southside,Governor,,DEM,Jolly / Graham,958
+Columbia,41.0 Watertown,Governor,,DEM,Jolly / Graham,265
+Columbia,42.0 Lulu,Governor,,DEM,Jolly / Graham,16
+Columbia,43.0 Mason City,Governor,,DEM,Jolly / Graham,311
+Columbia,45.0 Mason City,Governor,,DEM,Jolly / Graham,14
+Columbia,46.0 Columbia City,Governor,,DEM,Jolly / Graham,63
+Columbia,47.0 Fort White,Governor,,DEM,Jolly / Graham,111
+Columbia,16.0 Winfield,Governor,,DEM,Jolly / Graham,386
+Columbia,48.0 Bethlehem,Governor,,DEM,Jolly / Graham,285
+Columbia,50.0 Watertown,Governor,,DEM,Jolly / Graham,32
+Columbia,51.0 Southside,Governor,,DEM,Jolly / Graham,354
+Columbia,52.0 Columbia City,Governor,,DEM,Jolly / Graham,316
+Columbia,110.0 Richardson,Governor,,DEM,Jolly / Graham,546
+Columbia,112.0 SOE Office,Governor,,DEM,Jolly / Graham,214
+Columbia,132.0 SOE Office,Governor,,DEM,Jolly / Graham,0
+Columbia,444.0 Watertown,Governor,,DEM,Jolly / Graham,0
+Columbia,513.0 SOE Office,Governor,,DEM,Jolly / Graham,15
+Columbia,533.0 SOE Office,Governor,,DEM,Jolly / Graham,7
+Columbia,17.0 Richardson,Governor,,DEM,Jolly / Graham,248
+Columbia,553.0 SOE Office,Governor,,DEM,Jolly / Graham,230
+Columbia,554.0 SOE Office,Governor,,DEM,Jolly / Graham,338
+Columbia,18.0 Winfield,Governor,,DEM,Jolly / Graham,45
+Columbia,19.0 Watertown,Governor,,DEM,Jolly / Graham,47
+Columbia,21.0 Westside,Governor,,DEM,Jolly / Graham,220
+Columbia,22.0 Fort White,Governor,,DEM,Jolly / Graham,770
+Columbia,15.0 Deep Creek,Governor,,LPF,Jewett / Skelly,1
+Columbia,23.0 Columbia City,Governor,,LPF,Jewett / Skelly,2
+Columbia,31.0 Westside,Governor,,LPF,Jewett / Skelly,8
+Columbia,33.0 Southside,Governor,,LPF,Jewett / Skelly,9
+Columbia,41.0 Watertown,Governor,,LPF,Jewett / Skelly,9
+Columbia,42.0 Lulu,Governor,,LPF,Jewett / Skelly,3
+Columbia,43.0 Mason City,Governor,,LPF,Jewett / Skelly,6
+Columbia,45.0 Mason City,Governor,,LPF,Jewett / Skelly,0
+Columbia,46.0 Columbia City,Governor,,LPF,Jewett / Skelly,5
+Columbia,47.0 Fort White,Governor,,LPF,Jewett / Skelly,2
+Columbia,16.0 Winfield,Governor,,LPF,Jewett / Skelly,1
+Columbia,48.0 Bethlehem,Governor,,LPF,Jewett / Skelly,9
+Columbia,50.0 Watertown,Governor,,LPF,Jewett / Skelly,1
+Columbia,51.0 Southside,Governor,,LPF,Jewett / Skelly,9
+Columbia,52.0 Columbia City,Governor,,LPF,Jewett / Skelly,7
+Columbia,110.0 Richardson,Governor,,LPF,Jewett / Skelly,2
+Columbia,112.0 SOE Office,Governor,,LPF,Jewett / Skelly,1
+Columbia,132.0 SOE Office,Governor,,LPF,Jewett / Skelly,0
+Columbia,444.0 Watertown,Governor,,LPF,Jewett / Skelly,0
+Columbia,513.0 SOE Office,Governor,,LPF,Jewett / Skelly,2
+Columbia,533.0 SOE Office,Governor,,LPF,Jewett / Skelly,0
+Columbia,17.0 Richardson,Governor,,LPF,Jewett / Skelly,6
+Columbia,553.0 SOE Office,Governor,,LPF,Jewett / Skelly,2
+Columbia,554.0 SOE Office,Governor,,LPF,Jewett / Skelly,5
+Columbia,18.0 Winfield,Governor,,LPF,Jewett / Skelly,0
+Columbia,19.0 Watertown,Governor,,LPF,Jewett / Skelly,1
+Columbia,21.0 Westside,Governor,,LPF,Jewett / Skelly,2
+Columbia,22.0 Fort White,Governor,,LPF,Jewett / Skelly,24
+Columbia,15.0 Deep Creek,Governor,,NPA,Burkett / Coto,2
+Columbia,23.0 Columbia City,Governor,,NPA,Burkett / Coto,1
+Columbia,31.0 Westside,Governor,,NPA,Burkett / Coto,1
+Columbia,33.0 Southside,Governor,,NPA,Burkett / Coto,9
+Columbia,41.0 Watertown,Governor,,NPA,Burkett / Coto,5
+Columbia,42.0 Lulu,Governor,,NPA,Burkett / Coto,0
+Columbia,43.0 Mason City,Governor,,NPA,Burkett / Coto,3
+Columbia,45.0 Mason City,Governor,,NPA,Burkett / Coto,0
+Columbia,46.0 Columbia City,Governor,,NPA,Burkett / Coto,2
+Columbia,47.0 Fort White,Governor,,NPA,Burkett / Coto,2
+Columbia,16.0 Winfield,Governor,,NPA,Burkett / Coto,6
+Columbia,48.0 Bethlehem,Governor,,NPA,Burkett / Coto,5
+Columbia,50.0 Watertown,Governor,,NPA,Burkett / Coto,1
+Columbia,51.0 Southside,Governor,,NPA,Burkett / Coto,1
+Columbia,52.0 Columbia City,Governor,,NPA,Burkett / Coto,5
+Columbia,110.0 Richardson,Governor,,NPA,Burkett / Coto,2
+Columbia,112.0 SOE Office,Governor,,NPA,Burkett / Coto,0
+Columbia,132.0 SOE Office,Governor,,NPA,Burkett / Coto,0
+Columbia,444.0 Watertown,Governor,,NPA,Burkett / Coto,0
+Columbia,513.0 SOE Office,Governor,,NPA,Burkett / Coto,1
+Columbia,533.0 SOE Office,Governor,,NPA,Burkett / Coto,0
+Columbia,17.0 Richardson,Governor,,NPA,Burkett / Coto,4
+Columbia,553.0 SOE Office,Governor,,NPA,Burkett / Coto,2
+Columbia,554.0 SOE Office,Governor,,NPA,Burkett / Coto,3
+Columbia,18.0 Winfield,Governor,,NPA,Burkett / Coto,0
+Columbia,19.0 Watertown,Governor,,NPA,Burkett / Coto,0
+Columbia,21.0 Westside,Governor,,NPA,Burkett / Coto,3
+Columbia,22.0 Fort White,Governor,,NPA,Burkett / Coto,10
+Columbia,15.0 Deep Creek,Governor,,NPA,Russo / Rodriguez,3
+Columbia,23.0 Columbia City,Governor,,NPA,Russo / Rodriguez,2
+Columbia,31.0 Westside,Governor,,NPA,Russo / Rodriguez,3
+Columbia,33.0 Southside,Governor,,NPA,Russo / Rodriguez,15
+Columbia,41.0 Watertown,Governor,,NPA,Russo / Rodriguez,1
+Columbia,42.0 Lulu,Governor,,NPA,Russo / Rodriguez,1
+Columbia,43.0 Mason City,Governor,,NPA,Russo / Rodriguez,3
+Columbia,45.0 Mason City,Governor,,NPA,Russo / Rodriguez,0
+Columbia,46.0 Columbia City,Governor,,NPA,Russo / Rodriguez,0
+Columbia,47.0 Fort White,Governor,,NPA,Russo / Rodriguez,0
+Columbia,16.0 Winfield,Governor,,NPA,Russo / Rodriguez,8
+Columbia,48.0 Bethlehem,Governor,,NPA,Russo / Rodriguez,6
+Columbia,50.0 Watertown,Governor,,NPA,Russo / Rodriguez,0
+Columbia,51.0 Southside,Governor,,NPA,Russo / Rodriguez,5
+Columbia,52.0 Columbia City,Governor,,NPA,Russo / Rodriguez,6
+Columbia,110.0 Richardson,Governor,,NPA,Russo / Rodriguez,2
+Columbia,112.0 SOE Office,Governor,,NPA,Russo / Rodriguez,1
+Columbia,132.0 SOE Office,Governor,,NPA,Russo / Rodriguez,0
+Columbia,444.0 Watertown,Governor,,NPA,Russo / Rodriguez,0
+Columbia,513.0 SOE Office,Governor,,NPA,Russo / Rodriguez,0
+Columbia,533.0 SOE Office,Governor,,NPA,Russo / Rodriguez,0
+Columbia,17.0 Richardson,Governor,,NPA,Russo / Rodriguez,3
+Columbia,553.0 SOE Office,Governor,,NPA,Russo / Rodriguez,6
+Columbia,554.0 SOE Office,Governor,,NPA,Russo / Rodriguez,3
+Columbia,18.0 Winfield,Governor,,NPA,Russo / Rodriguez,0
+Columbia,19.0 Watertown,Governor,,NPA,Russo / Rodriguez,1
+Columbia,21.0 Westside,Governor,,NPA,Russo / Rodriguez,5
+Columbia,22.0 Fort White,Governor,,NPA,Russo / Rodriguez,16
+Columbia,15.0 Deep Creek,Governor,,NPA,Dimanche / Rojas,0
+Columbia,23.0 Columbia City,Governor,,NPA,Dimanche / Rojas,0
+Columbia,31.0 Westside,Governor,,NPA,Dimanche / Rojas,0
+Columbia,33.0 Southside,Governor,,NPA,Dimanche / Rojas,0
+Columbia,41.0 Watertown,Governor,,NPA,Dimanche / Rojas,3
+Columbia,42.0 Lulu,Governor,,NPA,Dimanche / Rojas,0
+Columbia,43.0 Mason City,Governor,,NPA,Dimanche / Rojas,1
+Columbia,45.0 Mason City,Governor,,NPA,Dimanche / Rojas,0
+Columbia,46.0 Columbia City,Governor,,NPA,Dimanche / Rojas,1
+Columbia,47.0 Fort White,Governor,,NPA,Dimanche / Rojas,1
+Columbia,16.0 Winfield,Governor,,NPA,Dimanche / Rojas,0
+Columbia,48.0 Bethlehem,Governor,,NPA,Dimanche / Rojas,1
+Columbia,50.0 Watertown,Governor,,NPA,Dimanche / Rojas,0
+Columbia,51.0 Southside,Governor,,NPA,Dimanche / Rojas,0
+Columbia,52.0 Columbia City,Governor,,NPA,Dimanche / Rojas,0
+Columbia,110.0 Richardson,Governor,,NPA,Dimanche / Rojas,1
+Columbia,112.0 SOE Office,Governor,,NPA,Dimanche / Rojas,1
+Columbia,132.0 SOE Office,Governor,,NPA,Dimanche / Rojas,0
+Columbia,444.0 Watertown,Governor,,NPA,Dimanche / Rojas,0
+Columbia,513.0 SOE Office,Governor,,NPA,Dimanche / Rojas,0
+Columbia,533.0 SOE Office,Governor,,NPA,Dimanche / Rojas,0
+Columbia,17.0 Richardson,Governor,,NPA,Dimanche / Rojas,1
+Columbia,553.0 SOE Office,Governor,,NPA,Dimanche / Rojas,0
+Columbia,554.0 SOE Office,Governor,,NPA,Dimanche / Rojas,1
+Columbia,18.0 Winfield,Governor,,NPA,Dimanche / Rojas,0
+Columbia,19.0 Watertown,Governor,,NPA,Dimanche / Rojas,0
+Columbia,21.0 Westside,Governor,,NPA,Dimanche / Rojas,0
+Columbia,22.0 Fort White,Governor,,NPA,Dimanche / Rojas,1
+Columbia,15.0 Deep Creek,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,23.0 Columbia City,Governor,,NPA,Abrams / Van Vactor,3
+Columbia,31.0 Westside,Governor,,NPA,Abrams / Van Vactor,6
+Columbia,33.0 Southside,Governor,,NPA,Abrams / Van Vactor,7
+Columbia,41.0 Watertown,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,42.0 Lulu,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,43.0 Mason City,Governor,,NPA,Abrams / Van Vactor,5
+Columbia,45.0 Mason City,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,46.0 Columbia City,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,47.0 Fort White,Governor,,NPA,Abrams / Van Vactor,6
+Columbia,16.0 Winfield,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,48.0 Bethlehem,Governor,,NPA,Abrams / Van Vactor,6
+Columbia,50.0 Watertown,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,51.0 Southside,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,52.0 Columbia City,Governor,,NPA,Abrams / Van Vactor,2
+Columbia,110.0 Richardson,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,112.0 SOE Office,Governor,,NPA,Abrams / Van Vactor,1
+Columbia,132.0 SOE Office,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,444.0 Watertown,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,513.0 SOE Office,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,533.0 SOE Office,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,17.0 Richardson,Governor,,NPA,Abrams / Van Vactor,2
+Columbia,553.0 SOE Office,Governor,,NPA,Abrams / Van Vactor,4
+Columbia,554.0 SOE Office,Governor,,NPA,Abrams / Van Vactor,3
+Columbia,18.0 Winfield,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,19.0 Watertown,Governor,,NPA,Abrams / Van Vactor,1
+Columbia,21.0 Westside,Governor,,NPA,Abrams / Van Vactor,0
+Columbia,22.0 Fort White,Governor,,NPA,Abrams / Van Vactor,4
+Columbia,15.0 Deep Creek,Governor,,NPA,Datto / Santana,2
+Columbia,23.0 Columbia City,Governor,,NPA,Datto / Santana,0
+Columbia,31.0 Westside,Governor,,NPA,Datto / Santana,0
+Columbia,33.0 Southside,Governor,,NPA,Datto / Santana,3
+Columbia,41.0 Watertown,Governor,,NPA,Datto / Santana,1
+Columbia,42.0 Lulu,Governor,,NPA,Datto / Santana,0
+Columbia,43.0 Mason City,Governor,,NPA,Datto / Santana,0
+Columbia,45.0 Mason City,Governor,,NPA,Datto / Santana,0
+Columbia,46.0 Columbia City,Governor,,NPA,Datto / Santana,0
+Columbia,47.0 Fort White,Governor,,NPA,Datto / Santana,0
+Columbia,16.0 Winfield,Governor,,NPA,Datto / Santana,2
+Columbia,48.0 Bethlehem,Governor,,NPA,Datto / Santana,0
+Columbia,50.0 Watertown,Governor,,NPA,Datto / Santana,0
+Columbia,51.0 Southside,Governor,,NPA,Datto / Santana,1
+Columbia,52.0 Columbia City,Governor,,NPA,Datto / Santana,1
+Columbia,110.0 Richardson,Governor,,NPA,Datto / Santana,1
+Columbia,112.0 SOE Office,Governor,,NPA,Datto / Santana,0
+Columbia,132.0 SOE Office,Governor,,NPA,Datto / Santana,0
+Columbia,444.0 Watertown,Governor,,NPA,Datto / Santana,0
+Columbia,513.0 SOE Office,Governor,,NPA,Datto / Santana,1
+Columbia,533.0 SOE Office,Governor,,NPA,Datto / Santana,0
+Columbia,17.0 Richardson,Governor,,NPA,Datto / Santana,1
+Columbia,553.0 SOE Office,Governor,,NPA,Datto / Santana,1
+Columbia,554.0 SOE Office,Governor,,NPA,Datto / Santana,3
+Columbia,18.0 Winfield,Governor,,NPA,Datto / Santana,0
+Columbia,19.0 Watertown,Governor,,NPA,Datto / Santana,0
+Columbia,21.0 Westside,Governor,,NPA,Datto / Santana,0
+Columbia,22.0 Fort White,Governor,,NPA,Datto / Santana,1
+Columbia,15.0 Deep Creek,Governor,,,Write-in,0
+Columbia,23.0 Columbia City,Governor,,,Write-in,6
+Columbia,31.0 Westside,Governor,,,Write-in,7
+Columbia,33.0 Southside,Governor,,,Write-in,4
+Columbia,41.0 Watertown,Governor,,,Write-in,1
+Columbia,42.0 Lulu,Governor,,,Write-in,0
+Columbia,43.0 Mason City,Governor,,,Write-in,6
+Columbia,45.0 Mason City,Governor,,,Write-in,0
+Columbia,46.0 Columbia City,Governor,,,Write-in,1
+Columbia,47.0 Fort White,Governor,,,Write-in,1
+Columbia,16.0 Winfield,Governor,,,Write-in,2
+Columbia,48.0 Bethlehem,Governor,,,Write-in,13
+Columbia,50.0 Watertown,Governor,,,Write-in,0
+Columbia,51.0 Southside,Governor,,,Write-in,3
+Columbia,52.0 Columbia City,Governor,,,Write-in,7
+Columbia,110.0 Richardson,Governor,,,Write-in,2
+Columbia,112.0 SOE Office,Governor,,,Write-in,1
+Columbia,132.0 SOE Office,Governor,,,Write-in,0
+Columbia,444.0 Watertown,Governor,,,Write-in,0
+Columbia,513.0 SOE Office,Governor,,,Write-in,0
+Columbia,533.0 SOE Office,Governor,,,Write-in,0
+Columbia,17.0 Richardson,Governor,,,Write-in,4
+Columbia,553.0 SOE Office,Governor,,,Write-in,2
+Columbia,554.0 SOE Office,Governor,,,Write-in,3
+Columbia,18.0 Winfield,Governor,,,Write-in,0
+Columbia,19.0 Watertown,Governor,,,Write-in,0
+Columbia,21.0 Westside,Governor,,,Write-in,8
+Columbia,22.0 Fort White,Governor,,,Write-in,9
+Columbia,15.0 Deep Creek,Attorney General,,REP,James Uthmeier,274
+Columbia,23.0 Columbia City,Attorney General,,REP,James Uthmeier,890
+Columbia,31.0 Westside,Attorney General,,REP,James Uthmeier,1538
+Columbia,33.0 Southside,Attorney General,,REP,James Uthmeier,2297
+Columbia,41.0 Watertown,Attorney General,,REP,James Uthmeier,752
+Columbia,42.0 Lulu,Attorney General,,REP,James Uthmeier,197
+Columbia,43.0 Mason City,Attorney General,,REP,James Uthmeier,1165
+Columbia,45.0 Mason City,Attorney General,,REP,James Uthmeier,21
+Columbia,46.0 Columbia City,Attorney General,,REP,James Uthmeier,234
+Columbia,47.0 Fort White,Attorney General,,REP,James Uthmeier,373
+Columbia,16.0 Winfield,Attorney General,,REP,James Uthmeier,815
+Columbia,48.0 Bethlehem,Attorney General,,REP,James Uthmeier,892
+Columbia,50.0 Watertown,Attorney General,,REP,James Uthmeier,68
+Columbia,51.0 Southside,Attorney General,,REP,James Uthmeier,1034
+Columbia,52.0 Columbia City,Attorney General,,REP,James Uthmeier,1179
+Columbia,110.0 Richardson,Attorney General,,REP,James Uthmeier,191
+Columbia,112.0 SOE Office,Attorney General,,REP,James Uthmeier,43
+Columbia,132.0 SOE Office,Attorney General,,REP,James Uthmeier,0
+Columbia,444.0 Watertown,Attorney General,,REP,James Uthmeier,0
+Columbia,513.0 SOE Office,Attorney General,,REP,James Uthmeier,25
+Columbia,533.0 SOE Office,Attorney General,,REP,James Uthmeier,12
+Columbia,17.0 Richardson,Attorney General,,REP,James Uthmeier,336
+Columbia,553.0 SOE Office,Attorney General,,REP,James Uthmeier,273
+Columbia,554.0 SOE Office,Attorney General,,REP,James Uthmeier,476
+Columbia,18.0 Winfield,Attorney General,,REP,James Uthmeier,104
+Columbia,19.0 Watertown,Attorney General,,REP,James Uthmeier,33
+Columbia,21.0 Westside,Attorney General,,REP,James Uthmeier,747
+Columbia,22.0 Fort White,Attorney General,,REP,James Uthmeier,2261
+Columbia,15.0 Deep Creek,Attorney General,,DEM,Jose Javier Rodriguez,91
+Columbia,23.0 Columbia City,Attorney General,,DEM,Jose Javier Rodriguez,246
+Columbia,31.0 Westside,Attorney General,,DEM,Jose Javier Rodriguez,475
+Columbia,33.0 Southside,Attorney General,,DEM,Jose Javier Rodriguez,905
+Columbia,41.0 Watertown,Attorney General,,DEM,Jose Javier Rodriguez,265
+Columbia,42.0 Lulu,Attorney General,,DEM,Jose Javier Rodriguez,13
+Columbia,43.0 Mason City,Attorney General,,DEM,Jose Javier Rodriguez,310
+Columbia,45.0 Mason City,Attorney General,,DEM,Jose Javier Rodriguez,14
+Columbia,46.0 Columbia City,Attorney General,,DEM,Jose Javier Rodriguez,54
+Columbia,47.0 Fort White,Attorney General,,DEM,Jose Javier Rodriguez,102
+Columbia,16.0 Winfield,Attorney General,,DEM,Jose Javier Rodriguez,390
+Columbia,48.0 Bethlehem,Attorney General,,DEM,Jose Javier Rodriguez,283
+Columbia,50.0 Watertown,Attorney General,,DEM,Jose Javier Rodriguez,32
+Columbia,51.0 Southside,Attorney General,,DEM,Jose Javier Rodriguez,343
+Columbia,52.0 Columbia City,Attorney General,,DEM,Jose Javier Rodriguez,301
+Columbia,110.0 Richardson,Attorney General,,DEM,Jose Javier Rodriguez,552
+Columbia,112.0 SOE Office,Attorney General,,DEM,Jose Javier Rodriguez,228
+Columbia,132.0 SOE Office,Attorney General,,DEM,Jose Javier Rodriguez,0
+Columbia,444.0 Watertown,Attorney General,,DEM,Jose Javier Rodriguez,0
+Columbia,513.0 SOE Office,Attorney General,,DEM,Jose Javier Rodriguez,16
+Columbia,533.0 SOE Office,Attorney General,,DEM,Jose Javier Rodriguez,7
+Columbia,17.0 Richardson,Attorney General,,DEM,Jose Javier Rodriguez,241
+Columbia,553.0 SOE Office,Attorney General,,DEM,Jose Javier Rodriguez,224
+Columbia,554.0 SOE Office,Attorney General,,DEM,Jose Javier Rodriguez,336
+Columbia,18.0 Winfield,Attorney General,,DEM,Jose Javier Rodriguez,47
+Columbia,19.0 Watertown,Attorney General,,DEM,Jose Javier Rodriguez,47
+Columbia,21.0 Westside,Attorney General,,DEM,Jose Javier Rodriguez,217
+Columbia,22.0 Fort White,Attorney General,,DEM,Jose Javier Rodriguez,790
+Columbia,15.0 Deep Creek,Chief Financial Officer,,REP,Blaise Ingoglia,270
+Columbia,23.0 Columbia City,Chief Financial Officer,,REP,Blaise Ingoglia,881
+Columbia,31.0 Westside,Chief Financial Officer,,REP,Blaise Ingoglia,1531
+Columbia,33.0 Southside,Chief Financial Officer,,REP,Blaise Ingoglia,2256
+Columbia,41.0 Watertown,Chief Financial Officer,,REP,Blaise Ingoglia,749
+Columbia,42.0 Lulu,Chief Financial Officer,,REP,Blaise Ingoglia,195
+Columbia,43.0 Mason City,Chief Financial Officer,,REP,Blaise Ingoglia,1161
+Columbia,45.0 Mason City,Chief Financial Officer,,REP,Blaise Ingoglia,21
+Columbia,46.0 Columbia City,Chief Financial Officer,,REP,Blaise Ingoglia,224
+Columbia,47.0 Fort White,Chief Financial Officer,,REP,Blaise Ingoglia,370
+Columbia,16.0 Winfield,Chief Financial Officer,,REP,Blaise Ingoglia,805
+Columbia,48.0 Bethlehem,Chief Financial Officer,,REP,Blaise Ingoglia,886
+Columbia,50.0 Watertown,Chief Financial Officer,,REP,Blaise Ingoglia,67
+Columbia,51.0 Southside,Chief Financial Officer,,REP,Blaise Ingoglia,1011
+Columbia,52.0 Columbia City,Chief Financial Officer,,REP,Blaise Ingoglia,1178
+Columbia,110.0 Richardson,Chief Financial Officer,,REP,Blaise Ingoglia,195
+Columbia,112.0 SOE Office,Chief Financial Officer,,REP,Blaise Ingoglia,39
+Columbia,132.0 SOE Office,Chief Financial Officer,,REP,Blaise Ingoglia,0
+Columbia,444.0 Watertown,Chief Financial Officer,,REP,Blaise Ingoglia,0
+Columbia,513.0 SOE Office,Chief Financial Officer,,REP,Blaise Ingoglia,26
+Columbia,533.0 SOE Office,Chief Financial Officer,,REP,Blaise Ingoglia,12
+Columbia,17.0 Richardson,Chief Financial Officer,,REP,Blaise Ingoglia,322
+Columbia,553.0 SOE Office,Chief Financial Officer,,REP,Blaise Ingoglia,262
+Columbia,554.0 SOE Office,Chief Financial Officer,,REP,Blaise Ingoglia,469
+Columbia,18.0 Winfield,Chief Financial Officer,,REP,Blaise Ingoglia,103
+Columbia,19.0 Watertown,Chief Financial Officer,,REP,Blaise Ingoglia,33
+Columbia,21.0 Westside,Chief Financial Officer,,REP,Blaise Ingoglia,743
+Columbia,22.0 Fort White,Chief Financial Officer,,REP,Blaise Ingoglia,2228
+Columbia,15.0 Deep Creek,Chief Financial Officer,,DEM,Annette Taddeo,90
+Columbia,23.0 Columbia City,Chief Financial Officer,,DEM,Annette Taddeo,246
+Columbia,31.0 Westside,Chief Financial Officer,,DEM,Annette Taddeo,467
+Columbia,33.0 Southside,Chief Financial Officer,,DEM,Annette Taddeo,922
+Columbia,41.0 Watertown,Chief Financial Officer,,DEM,Annette Taddeo,262
+Columbia,42.0 Lulu,Chief Financial Officer,,DEM,Annette Taddeo,14
+Columbia,43.0 Mason City,Chief Financial Officer,,DEM,Annette Taddeo,314
+Columbia,45.0 Mason City,Chief Financial Officer,,DEM,Annette Taddeo,14
+Columbia,46.0 Columbia City,Chief Financial Officer,,DEM,Annette Taddeo,57
+Columbia,47.0 Fort White,Chief Financial Officer,,DEM,Annette Taddeo,98
+Columbia,16.0 Winfield,Chief Financial Officer,,DEM,Annette Taddeo,398
+Columbia,48.0 Bethlehem,Chief Financial Officer,,DEM,Annette Taddeo,278
+Columbia,50.0 Watertown,Chief Financial Officer,,DEM,Annette Taddeo,32
+Columbia,51.0 Southside,Chief Financial Officer,,DEM,Annette Taddeo,356
+Columbia,52.0 Columbia City,Chief Financial Officer,,DEM,Annette Taddeo,295
+Columbia,110.0 Richardson,Chief Financial Officer,,DEM,Annette Taddeo,546
+Columbia,112.0 SOE Office,Chief Financial Officer,,DEM,Annette Taddeo,230
+Columbia,132.0 SOE Office,Chief Financial Officer,,DEM,Annette Taddeo,0
+Columbia,444.0 Watertown,Chief Financial Officer,,DEM,Annette Taddeo,0
+Columbia,513.0 SOE Office,Chief Financial Officer,,DEM,Annette Taddeo,15
+Columbia,533.0 SOE Office,Chief Financial Officer,,DEM,Annette Taddeo,7
+Columbia,17.0 Richardson,Chief Financial Officer,,DEM,Annette Taddeo,250
+Columbia,553.0 SOE Office,Chief Financial Officer,,DEM,Annette Taddeo,230
+Columbia,554.0 SOE Office,Chief Financial Officer,,DEM,Annette Taddeo,338
+Columbia,18.0 Winfield,Chief Financial Officer,,DEM,Annette Taddeo,47
+Columbia,19.0 Watertown,Chief Financial Officer,,DEM,Annette Taddeo,48
+Columbia,21.0 Westside,Chief Financial Officer,,DEM,Annette Taddeo,220
+Columbia,22.0 Fort White,Chief Financial Officer,,DEM,Annette Taddeo,802
+Columbia,15.0 Deep Creek,Commissioner of Agriculture,,REP,Wilton Simpson,270
+Columbia,23.0 Columbia City,Commissioner of Agriculture,,REP,Wilton Simpson,881
+Columbia,31.0 Westside,Commissioner of Agriculture,,REP,Wilton Simpson,1530
+Columbia,33.0 Southside,Commissioner of Agriculture,,REP,Wilton Simpson,2300
+Columbia,41.0 Watertown,Commissioner of Agriculture,,REP,Wilton Simpson,758
+Columbia,42.0 Lulu,Commissioner of Agriculture,,REP,Wilton Simpson,194
+Columbia,43.0 Mason City,Commissioner of Agriculture,,REP,Wilton Simpson,1163
+Columbia,45.0 Mason City,Commissioner of Agriculture,,REP,Wilton Simpson,22
+Columbia,46.0 Columbia City,Commissioner of Agriculture,,REP,Wilton Simpson,230
+Columbia,47.0 Fort White,Commissioner of Agriculture,,REP,Wilton Simpson,360
+Columbia,16.0 Winfield,Commissioner of Agriculture,,REP,Wilton Simpson,806
+Columbia,48.0 Bethlehem,Commissioner of Agriculture,,REP,Wilton Simpson,892
+Columbia,50.0 Watertown,Commissioner of Agriculture,,REP,Wilton Simpson,69
+Columbia,51.0 Southside,Commissioner of Agriculture,,REP,Wilton Simpson,1019
+Columbia,52.0 Columbia City,Commissioner of Agriculture,,REP,Wilton Simpson,1182
+Columbia,110.0 Richardson,Commissioner of Agriculture,,REP,Wilton Simpson,193
+Columbia,112.0 SOE Office,Commissioner of Agriculture,,REP,Wilton Simpson,39
+Columbia,132.0 SOE Office,Commissioner of Agriculture,,REP,Wilton Simpson,0
+Columbia,444.0 Watertown,Commissioner of Agriculture,,REP,Wilton Simpson,0
+Columbia,513.0 SOE Office,Commissioner of Agriculture,,REP,Wilton Simpson,25
+Columbia,533.0 SOE Office,Commissioner of Agriculture,,REP,Wilton Simpson,11
+Columbia,17.0 Richardson,Commissioner of Agriculture,,REP,Wilton Simpson,331
+Columbia,553.0 SOE Office,Commissioner of Agriculture,,REP,Wilton Simpson,266
+Columbia,554.0 SOE Office,Commissioner of Agriculture,,REP,Wilton Simpson,471
+Columbia,18.0 Winfield,Commissioner of Agriculture,,REP,Wilton Simpson,104
+Columbia,19.0 Watertown,Commissioner of Agriculture,,REP,Wilton Simpson,35
+Columbia,21.0 Westside,Commissioner of Agriculture,,REP,Wilton Simpson,742
+Columbia,22.0 Fort White,Commissioner of Agriculture,,REP,Wilton Simpson,2264
+Columbia,15.0 Deep Creek,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,92
+Columbia,23.0 Columbia City,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,256
+Columbia,31.0 Westside,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,481
+Columbia,33.0 Southside,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,900
+Columbia,41.0 Watertown,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,262
+Columbia,42.0 Lulu,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,15
+Columbia,43.0 Mason City,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,307
+Columbia,45.0 Mason City,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,13
+Columbia,46.0 Columbia City,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,53
+Columbia,47.0 Fort White,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,110
+Columbia,16.0 Winfield,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,395
+Columbia,48.0 Bethlehem,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,280
+Columbia,50.0 Watertown,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,33
+Columbia,51.0 Southside,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,356
+Columbia,52.0 Columbia City,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,294
+Columbia,110.0 Richardson,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,550
+Columbia,112.0 SOE Office,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,226
+Columbia,132.0 SOE Office,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,0
+Columbia,444.0 Watertown,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,0
+Columbia,513.0 SOE Office,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,16
+Columbia,533.0 SOE Office,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,7
+Columbia,17.0 Richardson,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,246
+Columbia,553.0 SOE Office,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,228
+Columbia,554.0 SOE Office,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,343
+Columbia,18.0 Winfield,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,46
+Columbia,19.0 Watertown,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,49
+Columbia,21.0 Westside,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,215
+Columbia,22.0 Fort White,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,777
+Columbia,15.0 Deep Creek,Commissioner of Agriculture,,,Write-in,2
+Columbia,23.0 Columbia City,Commissioner of Agriculture,,,Write-in,0
+Columbia,31.0 Westside,Commissioner of Agriculture,,,Write-in,4
+Columbia,33.0 Southside,Commissioner of Agriculture,,,Write-in,10
+Columbia,41.0 Watertown,Commissioner of Agriculture,,,Write-in,0
+Columbia,42.0 Lulu,Commissioner of Agriculture,,,Write-in,0
+Columbia,43.0 Mason City,Commissioner of Agriculture,,,Write-in,4
+Columbia,45.0 Mason City,Commissioner of Agriculture,,,Write-in,0
+Columbia,46.0 Columbia City,Commissioner of Agriculture,,,Write-in,3
+Columbia,47.0 Fort White,Commissioner of Agriculture,,,Write-in,6
+Columbia,16.0 Winfield,Commissioner of Agriculture,,,Write-in,5
+Columbia,48.0 Bethlehem,Commissioner of Agriculture,,,Write-in,10
+Columbia,50.0 Watertown,Commissioner of Agriculture,,,Write-in,0
+Columbia,51.0 Southside,Commissioner of Agriculture,,,Write-in,3
+Columbia,52.0 Columbia City,Commissioner of Agriculture,,,Write-in,3
+Columbia,110.0 Richardson,Commissioner of Agriculture,,,Write-in,2
+Columbia,112.0 SOE Office,Commissioner of Agriculture,,,Write-in,1
+Columbia,132.0 SOE Office,Commissioner of Agriculture,,,Write-in,0
+Columbia,444.0 Watertown,Commissioner of Agriculture,,,Write-in,0
+Columbia,513.0 SOE Office,Commissioner of Agriculture,,,Write-in,0
+Columbia,533.0 SOE Office,Commissioner of Agriculture,,,Write-in,0
+Columbia,17.0 Richardson,Commissioner of Agriculture,,,Write-in,3
+Columbia,553.0 SOE Office,Commissioner of Agriculture,,,Write-in,2
+Columbia,554.0 SOE Office,Commissioner of Agriculture,,,Write-in,1
+Columbia,18.0 Winfield,Commissioner of Agriculture,,,Write-in,0
+Columbia,19.0 Watertown,Commissioner of Agriculture,,,Write-in,0
+Columbia,21.0 Westside,Commissioner of Agriculture,,,Write-in,7
+Columbia,22.0 Fort White,Commissioner of Agriculture,,,Write-in,13
+Columbia,15.0 Deep Creek,State Senate,6,REP,Jennifer Bradley,274
+Columbia,23.0 Columbia City,State Senate,6,REP,Jennifer Bradley,885
+Columbia,31.0 Westside,State Senate,6,REP,Jennifer Bradley,1543
+Columbia,33.0 Southside,State Senate,6,REP,Jennifer Bradley,2282
+Columbia,41.0 Watertown,State Senate,6,REP,Jennifer Bradley,754
+Columbia,42.0 Lulu,State Senate,6,REP,Jennifer Bradley,191
+Columbia,43.0 Mason City,State Senate,6,REP,Jennifer Bradley,1171
+Columbia,45.0 Mason City,State Senate,6,REP,Jennifer Bradley,21
+Columbia,46.0 Columbia City,State Senate,6,REP,Jennifer Bradley,226
+Columbia,47.0 Fort White,State Senate,6,REP,Jennifer Bradley,368
+Columbia,16.0 Winfield,State Senate,6,REP,Jennifer Bradley,801
+Columbia,48.0 Bethlehem,State Senate,6,REP,Jennifer Bradley,883
+Columbia,50.0 Watertown,State Senate,6,REP,Jennifer Bradley,69
+Columbia,51.0 Southside,State Senate,6,REP,Jennifer Bradley,1027
+Columbia,52.0 Columbia City,State Senate,6,REP,Jennifer Bradley,1178
+Columbia,110.0 Richardson,State Senate,6,REP,Jennifer Bradley,191
+Columbia,112.0 SOE Office,State Senate,6,REP,Jennifer Bradley,43
+Columbia,132.0 SOE Office,State Senate,6,REP,Jennifer Bradley,0
+Columbia,444.0 Watertown,State Senate,6,REP,Jennifer Bradley,0
+Columbia,513.0 SOE Office,State Senate,6,REP,Jennifer Bradley,26
+Columbia,533.0 SOE Office,State Senate,6,REP,Jennifer Bradley,12
+Columbia,17.0 Richardson,State Senate,6,REP,Jennifer Bradley,324
+Columbia,553.0 SOE Office,State Senate,6,REP,Jennifer Bradley,273
+Columbia,554.0 SOE Office,State Senate,6,REP,Jennifer Bradley,472
+Columbia,18.0 Winfield,State Senate,6,REP,Jennifer Bradley,101
+Columbia,19.0 Watertown,State Senate,6,REP,Jennifer Bradley,34
+Columbia,21.0 Westside,State Senate,6,REP,Jennifer Bradley,743
+Columbia,22.0 Fort White,State Senate,6,REP,Jennifer Bradley,2253
+Columbia,15.0 Deep Creek,State Senate,6,DEM,Jason Bellamy-Fults,84
+Columbia,23.0 Columbia City,State Senate,6,DEM,Jason Bellamy-Fults,245
+Columbia,31.0 Westside,State Senate,6,DEM,Jason Bellamy-Fults,447
+Columbia,33.0 Southside,State Senate,6,DEM,Jason Bellamy-Fults,903
+Columbia,41.0 Watertown,State Senate,6,DEM,Jason Bellamy-Fults,254
+Columbia,42.0 Lulu,State Senate,6,DEM,Jason Bellamy-Fults,19
+Columbia,43.0 Mason City,State Senate,6,DEM,Jason Bellamy-Fults,284
+Columbia,45.0 Mason City,State Senate,6,DEM,Jason Bellamy-Fults,14
+Columbia,46.0 Columbia City,State Senate,6,DEM,Jason Bellamy-Fults,56
+Columbia,47.0 Fort White,State Senate,6,DEM,Jason Bellamy-Fults,103
+Columbia,16.0 Winfield,State Senate,6,DEM,Jason Bellamy-Fults,393
+Columbia,48.0 Bethlehem,State Senate,6,DEM,Jason Bellamy-Fults,281
+Columbia,50.0 Watertown,State Senate,6,DEM,Jason Bellamy-Fults,31
+Columbia,51.0 Southside,State Senate,6,DEM,Jason Bellamy-Fults,335
+Columbia,52.0 Columbia City,State Senate,6,DEM,Jason Bellamy-Fults,286
+Columbia,110.0 Richardson,State Senate,6,DEM,Jason Bellamy-Fults,535
+Columbia,112.0 SOE Office,State Senate,6,DEM,Jason Bellamy-Fults,219
+Columbia,132.0 SOE Office,State Senate,6,DEM,Jason Bellamy-Fults,0
+Columbia,444.0 Watertown,State Senate,6,DEM,Jason Bellamy-Fults,0
+Columbia,513.0 SOE Office,State Senate,6,DEM,Jason Bellamy-Fults,14
+Columbia,533.0 SOE Office,State Senate,6,DEM,Jason Bellamy-Fults,7
+Columbia,17.0 Richardson,State Senate,6,DEM,Jason Bellamy-Fults,244
+Columbia,553.0 SOE Office,State Senate,6,DEM,Jason Bellamy-Fults,221
+Columbia,554.0 SOE Office,State Senate,6,DEM,Jason Bellamy-Fults,334
+Columbia,18.0 Winfield,State Senate,6,DEM,Jason Bellamy-Fults,46
+Columbia,19.0 Watertown,State Senate,6,DEM,Jason Bellamy-Fults,49
+Columbia,21.0 Westside,State Senate,6,DEM,Jason Bellamy-Fults,216
+Columbia,22.0 Fort White,State Senate,6,DEM,Jason Bellamy-Fults,764
+Columbia,15.0 Deep Creek,State Senate,6,ASP,Joseph Thornton,4
+Columbia,23.0 Columbia City,State Senate,6,ASP,Joseph Thornton,6
+Columbia,31.0 Westside,State Senate,6,ASP,Joseph Thornton,12
+Columbia,33.0 Southside,State Senate,6,ASP,Joseph Thornton,25
+Columbia,41.0 Watertown,State Senate,6,ASP,Joseph Thornton,7
+Columbia,42.0 Lulu,State Senate,6,ASP,Joseph Thornton,0
+Columbia,43.0 Mason City,State Senate,6,ASP,Joseph Thornton,13
+Columbia,45.0 Mason City,State Senate,6,ASP,Joseph Thornton,0
+Columbia,46.0 Columbia City,State Senate,6,ASP,Joseph Thornton,4
+Columbia,47.0 Fort White,State Senate,6,ASP,Joseph Thornton,6
+Columbia,16.0 Winfield,State Senate,6,ASP,Joseph Thornton,10
+Columbia,48.0 Bethlehem,State Senate,6,ASP,Joseph Thornton,8
+Columbia,50.0 Watertown,State Senate,6,ASP,Joseph Thornton,1
+Columbia,51.0 Southside,State Senate,6,ASP,Joseph Thornton,11
+Columbia,52.0 Columbia City,State Senate,6,ASP,Joseph Thornton,11
+Columbia,110.0 Richardson,State Senate,6,ASP,Joseph Thornton,13
+Columbia,112.0 SOE Office,State Senate,6,ASP,Joseph Thornton,2
+Columbia,132.0 SOE Office,State Senate,6,ASP,Joseph Thornton,0
+Columbia,444.0 Watertown,State Senate,6,ASP,Joseph Thornton,0
+Columbia,513.0 SOE Office,State Senate,6,ASP,Joseph Thornton,2
+Columbia,533.0 SOE Office,State Senate,6,ASP,Joseph Thornton,0
+Columbia,17.0 Richardson,State Senate,6,ASP,Joseph Thornton,13
+Columbia,553.0 SOE Office,State Senate,6,ASP,Joseph Thornton,4
+Columbia,554.0 SOE Office,State Senate,6,ASP,Joseph Thornton,8
+Columbia,18.0 Winfield,State Senate,6,ASP,Joseph Thornton,1
+Columbia,19.0 Watertown,State Senate,6,ASP,Joseph Thornton,1
+Columbia,21.0 Westside,State Senate,6,ASP,Joseph Thornton,7
+Columbia,22.0 Fort White,State Senate,6,ASP,Joseph Thornton,29
+Columbia,15.0 Deep Creek,State House,10,REP,Marshall Rawson,272
+Columbia,23.0 Columbia City,State House,10,REP,Marshall Rawson,870
+Columbia,31.0 Westside,State House,10,REP,Marshall Rawson,1522
+Columbia,33.0 Southside,State House,10,REP,Marshall Rawson,2247
+Columbia,41.0 Watertown,State House,10,REP,Marshall Rawson,746
+Columbia,42.0 Lulu,State House,10,REP,Marshall Rawson,192
+Columbia,43.0 Mason City,State House,10,REP,Marshall Rawson,1152
+Columbia,45.0 Mason City,State House,10,REP,Marshall Rawson,20
+Columbia,46.0 Columbia City,State House,10,REP,Marshall Rawson,221
+Columbia,47.0 Fort White,State House,10,REP,Marshall Rawson,363
+Columbia,16.0 Winfield,State House,10,REP,Marshall Rawson,799
+Columbia,48.0 Bethlehem,State House,10,REP,Marshall Rawson,866
+Columbia,50.0 Watertown,State House,10,REP,Marshall Rawson,66
+Columbia,51.0 Southside,State House,10,REP,Marshall Rawson,1016
+Columbia,52.0 Columbia City,State House,10,REP,Marshall Rawson,1170
+Columbia,110.0 Richardson,State House,10,REP,Marshall Rawson,192
+Columbia,112.0 SOE Office,State House,10,REP,Marshall Rawson,35
+Columbia,132.0 SOE Office,State House,10,REP,Marshall Rawson,0
+Columbia,444.0 Watertown,State House,10,REP,Marshall Rawson,0
+Columbia,513.0 SOE Office,State House,10,REP,Marshall Rawson,25
+Columbia,533.0 SOE Office,State House,10,REP,Marshall Rawson,12
+Columbia,17.0 Richardson,State House,10,REP,Marshall Rawson,325
+Columbia,553.0 SOE Office,State House,10,REP,Marshall Rawson,263
+Columbia,554.0 SOE Office,State House,10,REP,Marshall Rawson,465
+Columbia,18.0 Winfield,State House,10,REP,Marshall Rawson,102
+Columbia,19.0 Watertown,State House,10,REP,Marshall Rawson,36
+Columbia,21.0 Westside,State House,10,REP,Marshall Rawson,744
+Columbia,22.0 Fort White,State House,10,REP,Marshall Rawson,2184
+Columbia,15.0 Deep Creek,State House,10,DEM,Merrillee Malwitz Jipson,89
+Columbia,23.0 Columbia City,State House,10,DEM,Merrillee Malwitz Jipson,251
+Columbia,31.0 Westside,State House,10,DEM,Merrillee Malwitz Jipson,470
+Columbia,33.0 Southside,State House,10,DEM,Merrillee Malwitz Jipson,933
+Columbia,41.0 Watertown,State House,10,DEM,Merrillee Malwitz Jipson,264
+Columbia,42.0 Lulu,State House,10,DEM,Merrillee Malwitz Jipson,16
+Columbia,43.0 Mason City,State House,10,DEM,Merrillee Malwitz Jipson,316
+Columbia,45.0 Mason City,State House,10,DEM,Merrillee Malwitz Jipson,15
+Columbia,46.0 Columbia City,State House,10,DEM,Merrillee Malwitz Jipson,61
+Columbia,47.0 Fort White,State House,10,DEM,Merrillee Malwitz Jipson,107
+Columbia,16.0 Winfield,State House,10,DEM,Merrillee Malwitz Jipson,393
+Columbia,48.0 Bethlehem,State House,10,DEM,Merrillee Malwitz Jipson,300
+Columbia,50.0 Watertown,State House,10,DEM,Merrillee Malwitz Jipson,36
+Columbia,51.0 Southside,State House,10,DEM,Merrillee Malwitz Jipson,354
+Columbia,52.0 Columbia City,State House,10,DEM,Merrillee Malwitz Jipson,297
+Columbia,110.0 Richardson,State House,10,DEM,Merrillee Malwitz Jipson,545
+Columbia,112.0 SOE Office,State House,10,DEM,Merrillee Malwitz Jipson,228
+Columbia,132.0 SOE Office,State House,10,DEM,Merrillee Malwitz Jipson,0
+Columbia,444.0 Watertown,State House,10,DEM,Merrillee Malwitz Jipson,0
+Columbia,513.0 SOE Office,State House,10,DEM,Merrillee Malwitz Jipson,17
+Columbia,533.0 SOE Office,State House,10,DEM,Merrillee Malwitz Jipson,7
+Columbia,17.0 Richardson,State House,10,DEM,Merrillee Malwitz Jipson,244
+Columbia,553.0 SOE Office,State House,10,DEM,Merrillee Malwitz Jipson,230
+Columbia,554.0 SOE Office,State House,10,DEM,Merrillee Malwitz Jipson,341
+Columbia,18.0 Winfield,State House,10,DEM,Merrillee Malwitz Jipson,46
+Columbia,19.0 Watertown,State House,10,DEM,Merrillee Malwitz Jipson,48
+Columbia,21.0 Westside,State House,10,DEM,Merrillee Malwitz Jipson,215
+Columbia,22.0 Fort White,State House,10,DEM,Merrillee Malwitz Jipson,866
+Columbia,15.0 Deep Creek,State House,10,,Write-in,1
+Columbia,23.0 Columbia City,State House,10,,Write-in,1
+Columbia,31.0 Westside,State House,10,,Write-in,9
+Columbia,33.0 Southside,State House,10,,Write-in,9
+Columbia,41.0 Watertown,State House,10,,Write-in,2
+Columbia,42.0 Lulu,State House,10,,Write-in,1
+Columbia,43.0 Mason City,State House,10,,Write-in,1
+Columbia,45.0 Mason City,State House,10,,Write-in,0
+Columbia,46.0 Columbia City,State House,10,,Write-in,2
+Columbia,47.0 Fort White,State House,10,,Write-in,0
+Columbia,16.0 Winfield,State House,10,,Write-in,1
+Columbia,48.0 Bethlehem,State House,10,,Write-in,4
+Columbia,50.0 Watertown,State House,10,,Write-in,0
+Columbia,51.0 Southside,State House,10,,Write-in,4
+Columbia,52.0 Columbia City,State House,10,,Write-in,3
+Columbia,110.0 Richardson,State House,10,,Write-in,2
+Columbia,112.0 SOE Office,State House,10,,Write-in,2
+Columbia,132.0 SOE Office,State House,10,,Write-in,0
+Columbia,444.0 Watertown,State House,10,,Write-in,0
+Columbia,513.0 SOE Office,State House,10,,Write-in,0
+Columbia,533.0 SOE Office,State House,10,,Write-in,0
+Columbia,17.0 Richardson,State House,10,,Write-in,4
+Columbia,553.0 SOE Office,State House,10,,Write-in,3
+Columbia,554.0 SOE Office,State House,10,,Write-in,1
+Columbia,18.0 Winfield,State House,10,,Write-in,1
+Columbia,19.0 Watertown,State House,10,,Write-in,0
+Columbia,21.0 Westside,State House,10,,Write-in,0
+Columbia,22.0 Fort White,State House,10,,Write-in,5
+Columbia,15.0 Deep Creek,Justice of the Supreme Court - Muñiz,,,Yes,183
+Columbia,23.0 Columbia City,Justice of the Supreme Court - Muñiz,,,Yes,636
+Columbia,31.0 Westside,Justice of the Supreme Court - Muñiz,,,Yes,1232
+Columbia,33.0 Southside,Justice of the Supreme Court - Muñiz,,,Yes,1771
+Columbia,41.0 Watertown,Justice of the Supreme Court - Muñiz,,,Yes,573
+Columbia,42.0 Lulu,Justice of the Supreme Court - Muñiz,,,Yes,114
+Columbia,43.0 Mason City,Justice of the Supreme Court - Muñiz,,,Yes,814
+Columbia,45.0 Mason City,Justice of the Supreme Court - Muñiz,,,Yes,14
+Columbia,46.0 Columbia City,Justice of the Supreme Court - Muñiz,,,Yes,181
+Columbia,47.0 Fort White,Justice of the Supreme Court - Muñiz,,,Yes,275
+Columbia,16.0 Winfield,Justice of the Supreme Court - Muñiz,,,Yes,646
+Columbia,48.0 Bethlehem,Justice of the Supreme Court - Muñiz,,,Yes,698
+Columbia,50.0 Watertown,Justice of the Supreme Court - Muñiz,,,Yes,60
+Columbia,51.0 Southside,Justice of the Supreme Court - Muñiz,,,Yes,807
+Columbia,52.0 Columbia City,Justice of the Supreme Court - Muñiz,,,Yes,838
+Columbia,110.0 Richardson,Justice of the Supreme Court - Muñiz,,,Yes,325
+Columbia,112.0 SOE Office,Justice of the Supreme Court - Muñiz,,,Yes,101
+Columbia,132.0 SOE Office,Justice of the Supreme Court - Muñiz,,,Yes,0
+Columbia,444.0 Watertown,Justice of the Supreme Court - Muñiz,,,Yes,0
+Columbia,513.0 SOE Office,Justice of the Supreme Court - Muñiz,,,Yes,17
+Columbia,533.0 SOE Office,Justice of the Supreme Court - Muñiz,,,Yes,11
+Columbia,17.0 Richardson,Justice of the Supreme Court - Muñiz,,,Yes,292
+Columbia,553.0 SOE Office,Justice of the Supreme Court - Muñiz,,,Yes,242
+Columbia,554.0 SOE Office,Justice of the Supreme Court - Muñiz,,,Yes,412
+Columbia,18.0 Winfield,Justice of the Supreme Court - Muñiz,,,Yes,85
+Columbia,19.0 Watertown,Justice of the Supreme Court - Muñiz,,,Yes,24
+Columbia,21.0 Westside,Justice of the Supreme Court - Muñiz,,,Yes,539
+Columbia,22.0 Fort White,Justice of the Supreme Court - Muñiz,,,Yes,1757
+Columbia,15.0 Deep Creek,Justice of the Supreme Court - Muñiz,,,No,154
+Columbia,23.0 Columbia City,Justice of the Supreme Court - Muñiz,,,No,408
+Columbia,31.0 Westside,Justice of the Supreme Court - Muñiz,,,No,605
+Columbia,33.0 Southside,Justice of the Supreme Court - Muñiz,,,No,1127
+Columbia,41.0 Watertown,Justice of the Supreme Court - Muñiz,,,No,342
+Columbia,42.0 Lulu,Justice of the Supreme Court - Muñiz,,,No,72
+Columbia,43.0 Mason City,Justice of the Supreme Court - Muñiz,,,No,503
+Columbia,45.0 Mason City,Justice of the Supreme Court - Muñiz,,,No,15
+Columbia,46.0 Columbia City,Justice of the Supreme Court - Muñiz,,,No,77
+Columbia,47.0 Fort White,Justice of the Supreme Court - Muñiz,,,No,157
+Columbia,16.0 Winfield,Justice of the Supreme Court - Muñiz,,,No,461
+Columbia,48.0 Bethlehem,Justice of the Supreme Court - Muñiz,,,No,353
+Columbia,50.0 Watertown,Justice of the Supreme Court - Muñiz,,,No,37
+Columbia,51.0 Southside,Justice of the Supreme Court - Muñiz,,,No,450
+Columbia,52.0 Columbia City,Justice of the Supreme Court - Muñiz,,,No,458
+Columbia,110.0 Richardson,Justice of the Supreme Court - Muñiz,,,No,375
+Columbia,112.0 SOE Office,Justice of the Supreme Court - Muñiz,,,No,155
+Columbia,132.0 SOE Office,Justice of the Supreme Court - Muñiz,,,No,0
+Columbia,444.0 Watertown,Justice of the Supreme Court - Muñiz,,,No,0
+Columbia,513.0 SOE Office,Justice of the Supreme Court - Muñiz,,,No,18
+Columbia,533.0 SOE Office,Justice of the Supreme Court - Muñiz,,,No,6
+Columbia,17.0 Richardson,Justice of the Supreme Court - Muñiz,,,No,248
+Columbia,553.0 SOE Office,Justice of the Supreme Court - Muñiz,,,No,216
+Columbia,554.0 SOE Office,Justice of the Supreme Court - Muñiz,,,No,336
+Columbia,18.0 Winfield,Justice of the Supreme Court - Muñiz,,,No,56
+Columbia,19.0 Watertown,Justice of the Supreme Court - Muñiz,,,No,54
+Columbia,21.0 Westside,Justice of the Supreme Court - Muñiz,,,No,353
+Columbia,22.0 Fort White,Justice of the Supreme Court - Muñiz,,,No,1041
+Columbia,15.0 Deep Creek,District Court of Appeal - Lewis,,,Yes,189
+Columbia,23.0 Columbia City,District Court of Appeal - Lewis,,,Yes,641
+Columbia,31.0 Westside,District Court of Appeal - Lewis,,,Yes,1183
+Columbia,33.0 Southside,District Court of Appeal - Lewis,,,Yes,1828
+Columbia,41.0 Watertown,District Court of Appeal - Lewis,,,Yes,588
+Columbia,42.0 Lulu,District Court of Appeal - Lewis,,,Yes,117
+Columbia,43.0 Mason City,District Court of Appeal - Lewis,,,Yes,813
+Columbia,45.0 Mason City,District Court of Appeal - Lewis,,,Yes,14
+Columbia,46.0 Columbia City,District Court of Appeal - Lewis,,,Yes,180
+Columbia,47.0 Fort White,District Court of Appeal - Lewis,,,Yes,298
+Columbia,16.0 Winfield,District Court of Appeal - Lewis,,,Yes,701
+Columbia,48.0 Bethlehem,District Court of Appeal - Lewis,,,Yes,675
+Columbia,50.0 Watertown,District Court of Appeal - Lewis,,,Yes,58
+Columbia,51.0 Southside,District Court of Appeal - Lewis,,,Yes,783
+Columbia,52.0 Columbia City,District Court of Appeal - Lewis,,,Yes,808
+Columbia,110.0 Richardson,District Court of Appeal - Lewis,,,Yes,406
+Columbia,112.0 SOE Office,District Court of Appeal - Lewis,,,Yes,134
+Columbia,132.0 SOE Office,District Court of Appeal - Lewis,,,Yes,0
+Columbia,444.0 Watertown,District Court of Appeal - Lewis,,,Yes,0
+Columbia,513.0 SOE Office,District Court of Appeal - Lewis,,,Yes,17
+Columbia,533.0 SOE Office,District Court of Appeal - Lewis,,,Yes,10
+Columbia,17.0 Richardson,District Court of Appeal - Lewis,,,Yes,316
+Columbia,553.0 SOE Office,District Court of Appeal - Lewis,,,Yes,257
+Columbia,554.0 SOE Office,District Court of Appeal - Lewis,,,Yes,426
+Columbia,18.0 Winfield,District Court of Appeal - Lewis,,,Yes,99
+Columbia,19.0 Watertown,District Court of Appeal - Lewis,,,Yes,34
+Columbia,21.0 Westside,District Court of Appeal - Lewis,,,Yes,539
+Columbia,22.0 Fort White,District Court of Appeal - Lewis,,,Yes,1744
+Columbia,15.0 Deep Creek,District Court of Appeal - Lewis,,,No,146
+Columbia,23.0 Columbia City,District Court of Appeal - Lewis,,,No,409
+Columbia,31.0 Westside,District Court of Appeal - Lewis,,,No,663
+Columbia,33.0 Southside,District Court of Appeal - Lewis,,,No,1082
+Columbia,41.0 Watertown,District Court of Appeal - Lewis,,,No,336
+Columbia,42.0 Lulu,District Court of Appeal - Lewis,,,No,72
+Columbia,43.0 Mason City,District Court of Appeal - Lewis,,,No,506
+Columbia,45.0 Mason City,District Court of Appeal - Lewis,,,No,14
+Columbia,46.0 Columbia City,District Court of Appeal - Lewis,,,No,83
+Columbia,47.0 Fort White,District Court of Appeal - Lewis,,,No,136
+Columbia,16.0 Winfield,District Court of Appeal - Lewis,,,No,421
+Columbia,48.0 Bethlehem,District Court of Appeal - Lewis,,,No,382
+Columbia,50.0 Watertown,District Court of Appeal - Lewis,,,No,41
+Columbia,51.0 Southside,District Court of Appeal - Lewis,,,No,483
+Columbia,52.0 Columbia City,District Court of Appeal - Lewis,,,No,481
+Columbia,110.0 Richardson,District Court of Appeal - Lewis,,,No,295
+Columbia,112.0 SOE Office,District Court of Appeal - Lewis,,,No,123
+Columbia,132.0 SOE Office,District Court of Appeal - Lewis,,,No,0
+Columbia,444.0 Watertown,District Court of Appeal - Lewis,,,No,0
+Columbia,513.0 SOE Office,District Court of Appeal - Lewis,,,No,16
+Columbia,533.0 SOE Office,District Court of Appeal - Lewis,,,No,8
+Columbia,17.0 Richardson,District Court of Appeal - Lewis,,,No,227
+Columbia,553.0 SOE Office,District Court of Appeal - Lewis,,,No,198
+Columbia,554.0 SOE Office,District Court of Appeal - Lewis,,,No,321
+Columbia,18.0 Winfield,District Court of Appeal - Lewis,,,No,42
+Columbia,19.0 Watertown,District Court of Appeal - Lewis,,,No,43
+Columbia,21.0 Westside,District Court of Appeal - Lewis,,,No,359
+Columbia,22.0 Fort White,District Court of Appeal - Lewis,,,No,1062
+Columbia,15.0 Deep Creek,District Court of Appeal - Nordby,,,Yes,196
+Columbia,23.0 Columbia City,District Court of Appeal - Nordby,,,Yes,684
+Columbia,31.0 Westside,District Court of Appeal - Nordby,,,Yes,1249
+Columbia,33.0 Southside,District Court of Appeal - Nordby,,,Yes,1834
+Columbia,41.0 Watertown,District Court of Appeal - Nordby,,,Yes,605
+Columbia,42.0 Lulu,District Court of Appeal - Nordby,,,Yes,120
+Columbia,43.0 Mason City,District Court of Appeal - Nordby,,,Yes,839
+Columbia,45.0 Mason City,District Court of Appeal - Nordby,,,Yes,13
+Columbia,46.0 Columbia City,District Court of Appeal - Nordby,,,Yes,188
+Columbia,47.0 Fort White,District Court of Appeal - Nordby,,,Yes,287
+Columbia,16.0 Winfield,District Court of Appeal - Nordby,,,Yes,699
+Columbia,48.0 Bethlehem,District Court of Appeal - Nordby,,,Yes,722
+Columbia,50.0 Watertown,District Court of Appeal - Nordby,,,Yes,57
+Columbia,51.0 Southside,District Court of Appeal - Nordby,,,Yes,818
+Columbia,52.0 Columbia City,District Court of Appeal - Nordby,,,Yes,865
+Columbia,110.0 Richardson,District Court of Appeal - Nordby,,,Yes,344
+Columbia,112.0 SOE Office,District Court of Appeal - Nordby,,,Yes,109
+Columbia,132.0 SOE Office,District Court of Appeal - Nordby,,,Yes,0
+Columbia,444.0 Watertown,District Court of Appeal - Nordby,,,Yes,0
+Columbia,513.0 SOE Office,District Court of Appeal - Nordby,,,Yes,17
+Columbia,533.0 SOE Office,District Court of Appeal - Nordby,,,Yes,10
+Columbia,17.0 Richardson,District Court of Appeal - Nordby,,,Yes,301
+Columbia,553.0 SOE Office,District Court of Appeal - Nordby,,,Yes,248
+Columbia,554.0 SOE Office,District Court of Appeal - Nordby,,,Yes,431
+Columbia,18.0 Winfield,District Court of Appeal - Nordby,,,Yes,93
+Columbia,19.0 Watertown,District Court of Appeal - Nordby,,,Yes,32
+Columbia,21.0 Westside,District Court of Appeal - Nordby,,,Yes,579
+Columbia,22.0 Fort White,District Court of Appeal - Nordby,,,Yes,1825
+Columbia,15.0 Deep Creek,District Court of Appeal - Nordby,,,No,142
+Columbia,23.0 Columbia City,District Court of Appeal - Nordby,,,No,365
+Columbia,31.0 Westside,District Court of Appeal - Nordby,,,No,575
+Columbia,33.0 Southside,District Court of Appeal - Nordby,,,No,1062
+Columbia,41.0 Watertown,District Court of Appeal - Nordby,,,No,317
+Columbia,42.0 Lulu,District Court of Appeal - Nordby,,,No,70
+Columbia,43.0 Mason City,District Court of Appeal - Nordby,,,No,473
+Columbia,45.0 Mason City,District Court of Appeal - Nordby,,,No,16
+Columbia,46.0 Columbia City,District Court of Appeal - Nordby,,,No,75
+Columbia,47.0 Fort White,District Court of Appeal - Nordby,,,No,142
+Columbia,16.0 Winfield,District Court of Appeal - Nordby,,,No,422
+Columbia,48.0 Bethlehem,District Court of Appeal - Nordby,,,No,331
+Columbia,50.0 Watertown,District Court of Appeal - Nordby,,,No,41
+Columbia,51.0 Southside,District Court of Appeal - Nordby,,,No,448
+Columbia,52.0 Columbia City,District Court of Appeal - Nordby,,,No,420
+Columbia,110.0 Richardson,District Court of Appeal - Nordby,,,No,364
+Columbia,112.0 SOE Office,District Court of Appeal - Nordby,,,No,149
+Columbia,132.0 SOE Office,District Court of Appeal - Nordby,,,No,0
+Columbia,444.0 Watertown,District Court of Appeal - Nordby,,,No,0
+Columbia,513.0 SOE Office,District Court of Appeal - Nordby,,,No,15
+Columbia,533.0 SOE Office,District Court of Appeal - Nordby,,,No,8
+Columbia,17.0 Richardson,District Court of Appeal - Nordby,,,No,238
+Columbia,553.0 SOE Office,District Court of Appeal - Nordby,,,No,206
+Columbia,554.0 SOE Office,District Court of Appeal - Nordby,,,No,315
+Columbia,18.0 Winfield,District Court of Appeal - Nordby,,,No,48
+Columbia,19.0 Watertown,District Court of Appeal - Nordby,,,No,44
+Columbia,21.0 Westside,District Court of Appeal - Nordby,,,No,311
+Columbia,22.0 Fort White,District Court of Appeal - Nordby,,,No,972
+Columbia,15.0 Deep Creek,District Court of Appeal - Osterhaus,,,Yes,188
+Columbia,23.0 Columbia City,District Court of Appeal - Osterhaus,,,Yes,657
+Columbia,31.0 Westside,District Court of Appeal - Osterhaus,,,Yes,1239
+Columbia,33.0 Southside,District Court of Appeal - Osterhaus,,,Yes,1839
+Columbia,41.0 Watertown,District Court of Appeal - Osterhaus,,,Yes,588
+Columbia,42.0 Lulu,District Court of Appeal - Osterhaus,,,Yes,125
+Columbia,43.0 Mason City,District Court of Appeal - Osterhaus,,,Yes,813
+Columbia,45.0 Mason City,District Court of Appeal - Osterhaus,,,Yes,15
+Columbia,46.0 Columbia City,District Court of Appeal - Osterhaus,,,Yes,187
+Columbia,47.0 Fort White,District Court of Appeal - Osterhaus,,,Yes,290
+Columbia,16.0 Winfield,District Court of Appeal - Osterhaus,,,Yes,684
+Columbia,48.0 Bethlehem,District Court of Appeal - Osterhaus,,,Yes,705
+Columbia,50.0 Watertown,District Court of Appeal - Osterhaus,,,Yes,58
+Columbia,51.0 Southside,District Court of Appeal - Osterhaus,,,Yes,797
+Columbia,52.0 Columbia City,District Court of Appeal - Osterhaus,,,Yes,836
+Columbia,110.0 Richardson,District Court of Appeal - Osterhaus,,,Yes,348
+Columbia,112.0 SOE Office,District Court of Appeal - Osterhaus,,,Yes,96
+Columbia,132.0 SOE Office,District Court of Appeal - Osterhaus,,,Yes,0
+Columbia,444.0 Watertown,District Court of Appeal - Osterhaus,,,Yes,0
+Columbia,513.0 SOE Office,District Court of Appeal - Osterhaus,,,Yes,17
+Columbia,533.0 SOE Office,District Court of Appeal - Osterhaus,,,Yes,12
+Columbia,17.0 Richardson,District Court of Appeal - Osterhaus,,,Yes,293
+Columbia,553.0 SOE Office,District Court of Appeal - Osterhaus,,,Yes,238
+Columbia,554.0 SOE Office,District Court of Appeal - Osterhaus,,,Yes,431
+Columbia,18.0 Winfield,District Court of Appeal - Osterhaus,,,Yes,92
+Columbia,19.0 Watertown,District Court of Appeal - Osterhaus,,,Yes,30
+Columbia,21.0 Westside,District Court of Appeal - Osterhaus,,,Yes,560
+Columbia,22.0 Fort White,District Court of Appeal - Osterhaus,,,Yes,1782
+Columbia,15.0 Deep Creek,District Court of Appeal - Osterhaus,,,No,144
+Columbia,23.0 Columbia City,District Court of Appeal - Osterhaus,,,No,392
+Columbia,31.0 Westside,District Court of Appeal - Osterhaus,,,No,597
+Columbia,33.0 Southside,District Court of Appeal - Osterhaus,,,No,1048
+Columbia,41.0 Watertown,District Court of Appeal - Osterhaus,,,No,340
+Columbia,42.0 Lulu,District Court of Appeal - Osterhaus,,,No,64
+Columbia,43.0 Mason City,District Court of Appeal - Osterhaus,,,No,501
+Columbia,45.0 Mason City,District Court of Appeal - Osterhaus,,,No,14
+Columbia,46.0 Columbia City,District Court of Appeal - Osterhaus,,,No,77
+Columbia,47.0 Fort White,District Court of Appeal - Osterhaus,,,No,139
+Columbia,16.0 Winfield,District Court of Appeal - Osterhaus,,,No,433
+Columbia,48.0 Bethlehem,District Court of Appeal - Osterhaus,,,No,348
+Columbia,50.0 Watertown,District Court of Appeal - Osterhaus,,,No,41
+Columbia,51.0 Southside,District Court of Appeal - Osterhaus,,,No,459
+Columbia,52.0 Columbia City,District Court of Appeal - Osterhaus,,,No,441
+Columbia,110.0 Richardson,District Court of Appeal - Osterhaus,,,No,358
+Columbia,112.0 SOE Office,District Court of Appeal - Osterhaus,,,No,160
+Columbia,132.0 SOE Office,District Court of Appeal - Osterhaus,,,No,0
+Columbia,444.0 Watertown,District Court of Appeal - Osterhaus,,,No,0
+Columbia,513.0 SOE Office,District Court of Appeal - Osterhaus,,,No,16
+Columbia,533.0 SOE Office,District Court of Appeal - Osterhaus,,,No,5
+Columbia,17.0 Richardson,District Court of Appeal - Osterhaus,,,No,247
+Columbia,553.0 SOE Office,District Court of Appeal - Osterhaus,,,No,214
+Columbia,554.0 SOE Office,District Court of Appeal - Osterhaus,,,No,319
+Columbia,18.0 Winfield,District Court of Appeal - Osterhaus,,,No,49
+Columbia,19.0 Watertown,District Court of Appeal - Osterhaus,,,No,47
+Columbia,21.0 Westside,District Court of Appeal - Osterhaus,,,No,331
+Columbia,22.0 Fort White,District Court of Appeal - Osterhaus,,,No,1016
+Columbia,15.0 Deep Creek,District Court of Appeal - Roberts,,,Yes,185
+Columbia,23.0 Columbia City,District Court of Appeal - Roberts,,,Yes,632
+Columbia,31.0 Westside,District Court of Appeal - Roberts,,,Yes,1156
+Columbia,33.0 Southside,District Court of Appeal - Roberts,,,Yes,1777
+Columbia,41.0 Watertown,District Court of Appeal - Roberts,,,Yes,579
+Columbia,42.0 Lulu,District Court of Appeal - Roberts,,,Yes,115
+Columbia,43.0 Mason City,District Court of Appeal - Roberts,,,Yes,783
+Columbia,45.0 Mason City,District Court of Appeal - Roberts,,,Yes,14
+Columbia,46.0 Columbia City,District Court of Appeal - Roberts,,,Yes,181
+Columbia,47.0 Fort White,District Court of Appeal - Roberts,,,Yes,289
+Columbia,16.0 Winfield,District Court of Appeal - Roberts,,,Yes,679
+Columbia,48.0 Bethlehem,District Court of Appeal - Roberts,,,Yes,710
+Columbia,50.0 Watertown,District Court of Appeal - Roberts,,,Yes,60
+Columbia,51.0 Southside,District Court of Appeal - Roberts,,,Yes,755
+Columbia,52.0 Columbia City,District Court of Appeal - Roberts,,,Yes,809
+Columbia,110.0 Richardson,District Court of Appeal - Roberts,,,Yes,352
+Columbia,112.0 SOE Office,District Court of Appeal - Roberts,,,Yes,99
+Columbia,132.0 SOE Office,District Court of Appeal - Roberts,,,Yes,0
+Columbia,444.0 Watertown,District Court of Appeal - Roberts,,,Yes,0
+Columbia,513.0 SOE Office,District Court of Appeal - Roberts,,,Yes,20
+Columbia,533.0 SOE Office,District Court of Appeal - Roberts,,,Yes,8
+Columbia,17.0 Richardson,District Court of Appeal - Roberts,,,Yes,278
+Columbia,553.0 SOE Office,District Court of Appeal - Roberts,,,Yes,239
+Columbia,554.0 SOE Office,District Court of Appeal - Roberts,,,Yes,416
+Columbia,18.0 Winfield,District Court of Appeal - Roberts,,,Yes,94
+Columbia,19.0 Watertown,District Court of Appeal - Roberts,,,Yes,30
+Columbia,21.0 Westside,District Court of Appeal - Roberts,,,Yes,543
+Columbia,22.0 Fort White,District Court of Appeal - Roberts,,,Yes,1752
+Columbia,15.0 Deep Creek,District Court of Appeal - Roberts,,,No,146
+Columbia,23.0 Columbia City,District Court of Appeal - Roberts,,,No,414
+Columbia,31.0 Westside,District Court of Appeal - Roberts,,,No,661
+Columbia,33.0 Southside,District Court of Appeal - Roberts,,,No,1107
+Columbia,41.0 Watertown,District Court of Appeal - Roberts,,,No,345
+Columbia,42.0 Lulu,District Court of Appeal - Roberts,,,No,70
+Columbia,43.0 Mason City,District Court of Appeal - Roberts,,,No,521
+Columbia,45.0 Mason City,District Court of Appeal - Roberts,,,No,15
+Columbia,46.0 Columbia City,District Court of Appeal - Roberts,,,No,77
+Columbia,47.0 Fort White,District Court of Appeal - Roberts,,,No,138
+Columbia,16.0 Winfield,District Court of Appeal - Roberts,,,No,431
+Columbia,48.0 Bethlehem,District Court of Appeal - Roberts,,,No,337
+Columbia,50.0 Watertown,District Court of Appeal - Roberts,,,No,39
+Columbia,51.0 Southside,District Court of Appeal - Roberts,,,No,501
+Columbia,52.0 Columbia City,District Court of Appeal - Roberts,,,No,461
+Columbia,110.0 Richardson,District Court of Appeal - Roberts,,,No,354
+Columbia,112.0 SOE Office,District Court of Appeal - Roberts,,,No,157
+Columbia,132.0 SOE Office,District Court of Appeal - Roberts,,,No,0
+Columbia,444.0 Watertown,District Court of Appeal - Roberts,,,No,0
+Columbia,513.0 SOE Office,District Court of Appeal - Roberts,,,No,13
+Columbia,533.0 SOE Office,District Court of Appeal - Roberts,,,No,9
+Columbia,17.0 Richardson,District Court of Appeal - Roberts,,,No,254
+Columbia,553.0 SOE Office,District Court of Appeal - Roberts,,,No,209
+Columbia,554.0 SOE Office,District Court of Appeal - Roberts,,,No,329
+Columbia,18.0 Winfield,District Court of Appeal - Roberts,,,No,46
+Columbia,19.0 Watertown,District Court of Appeal - Roberts,,,No,48
+Columbia,21.0 Westside,District Court of Appeal - Roberts,,,No,351
+Columbia,22.0 Fort White,District Court of Appeal - Roberts,,,No,1027
+Columbia,15.0 Deep Creek,District Court of Appeal - Treadwell,,,Yes,194
+Columbia,23.0 Columbia City,District Court of Appeal - Treadwell,,,Yes,680
+Columbia,31.0 Westside,District Court of Appeal - Treadwell,,,Yes,1235
+Columbia,33.0 Southside,District Court of Appeal - Treadwell,,,Yes,1858
+Columbia,41.0 Watertown,District Court of Appeal - Treadwell,,,Yes,592
+Columbia,42.0 Lulu,District Court of Appeal - Treadwell,,,Yes,128
+Columbia,43.0 Mason City,District Court of Appeal - Treadwell,,,Yes,837
+Columbia,45.0 Mason City,District Court of Appeal - Treadwell,,,Yes,15
+Columbia,46.0 Columbia City,District Court of Appeal - Treadwell,,,Yes,183
+Columbia,47.0 Fort White,District Court of Appeal - Treadwell,,,Yes,292
+Columbia,16.0 Winfield,District Court of Appeal - Treadwell,,,Yes,696
+Columbia,48.0 Bethlehem,District Court of Appeal - Treadwell,,,Yes,729
+Columbia,50.0 Watertown,District Court of Appeal - Treadwell,,,Yes,57
+Columbia,51.0 Southside,District Court of Appeal - Treadwell,,,Yes,808
+Columbia,52.0 Columbia City,District Court of Appeal - Treadwell,,,Yes,854
+Columbia,110.0 Richardson,District Court of Appeal - Treadwell,,,Yes,349
+Columbia,112.0 SOE Office,District Court of Appeal - Treadwell,,,Yes,104
+Columbia,132.0 SOE Office,District Court of Appeal - Treadwell,,,Yes,0
+Columbia,444.0 Watertown,District Court of Appeal - Treadwell,,,Yes,0
+Columbia,513.0 SOE Office,District Court of Appeal - Treadwell,,,Yes,17
+Columbia,533.0 SOE Office,District Court of Appeal - Treadwell,,,Yes,10
+Columbia,17.0 Richardson,District Court of Appeal - Treadwell,,,Yes,303
+Columbia,553.0 SOE Office,District Court of Appeal - Treadwell,,,Yes,244
+Columbia,554.0 SOE Office,District Court of Appeal - Treadwell,,,Yes,413
+Columbia,18.0 Winfield,District Court of Appeal - Treadwell,,,Yes,93
+Columbia,19.0 Watertown,District Court of Appeal - Treadwell,,,Yes,33
+Columbia,21.0 Westside,District Court of Appeal - Treadwell,,,Yes,567
+Columbia,22.0 Fort White,District Court of Appeal - Treadwell,,,Yes,1802
+Columbia,15.0 Deep Creek,District Court of Appeal - Treadwell,,,No,138
+Columbia,23.0 Columbia City,District Court of Appeal - Treadwell,,,No,363
+Columbia,31.0 Westside,District Court of Appeal - Treadwell,,,No,594
+Columbia,33.0 Southside,District Court of Appeal - Treadwell,,,No,1022
+Columbia,41.0 Watertown,District Court of Appeal - Treadwell,,,No,324
+Columbia,42.0 Lulu,District Court of Appeal - Treadwell,,,No,61
+Columbia,43.0 Mason City,District Court of Appeal - Treadwell,,,No,471
+Columbia,45.0 Mason City,District Court of Appeal - Treadwell,,,No,13
+Columbia,46.0 Columbia City,District Court of Appeal - Treadwell,,,No,75
+Columbia,47.0 Fort White,District Court of Appeal - Treadwell,,,No,136
+Columbia,16.0 Winfield,District Court of Appeal - Treadwell,,,No,408
+Columbia,48.0 Bethlehem,District Court of Appeal - Treadwell,,,No,320
+Columbia,50.0 Watertown,District Court of Appeal - Treadwell,,,No,42
+Columbia,51.0 Southside,District Court of Appeal - Treadwell,,,No,448
+Columbia,52.0 Columbia City,District Court of Appeal - Treadwell,,,No,418
+Columbia,110.0 Richardson,District Court of Appeal - Treadwell,,,No,360
+Columbia,112.0 SOE Office,District Court of Appeal - Treadwell,,,No,151
+Columbia,132.0 SOE Office,District Court of Appeal - Treadwell,,,No,0
+Columbia,444.0 Watertown,District Court of Appeal - Treadwell,,,No,0
+Columbia,513.0 SOE Office,District Court of Appeal - Treadwell,,,No,15
+Columbia,533.0 SOE Office,District Court of Appeal - Treadwell,,,No,7
+Columbia,17.0 Richardson,District Court of Appeal - Treadwell,,,No,232
+Columbia,553.0 SOE Office,District Court of Appeal - Treadwell,,,No,206
+Columbia,554.0 SOE Office,District Court of Appeal - Treadwell,,,No,333
+Columbia,18.0 Winfield,District Court of Appeal - Treadwell,,,No,47
+Columbia,19.0 Watertown,District Court of Appeal - Treadwell,,,No,46
+Columbia,21.0 Westside,District Court of Appeal - Treadwell,,,No,321
+Columbia,22.0 Fort White,District Court of Appeal - Treadwell,,,No,978
+Columbia,23.0 Columbia City,County Commissioner District 2,,,Rocky Ford,480
+Columbia,21.0 Westside,County Commissioner District 2,,,Rocky Ford,474
+Columbia,22.0 Fort White,County Commissioner District 2,,,Rocky Ford,1263
+Columbia,23.0 Columbia City,County Commissioner District 2,,,Clint Pittman,619
+Columbia,21.0 Westside,County Commissioner District 2,,,Clint Pittman,458
+Columbia,22.0 Fort White,County Commissioner District 2,,,Clint Pittman,1688
+Columbia,41.0 Watertown,County Commissioner District 4,,,Chris Dicks,555
+Columbia,42.0 Lulu,County Commissioner District 4,,,Chris Dicks,156
+Columbia,43.0 Mason City,County Commissioner District 4,,,Chris Dicks,813
+Columbia,45.0 Mason City,County Commissioner District 4,,,Chris Dicks,15
+Columbia,46.0 Columbia City,County Commissioner District 4,,,Chris Dicks,153
+Columbia,47.0 Fort White,County Commissioner District 4,,,Chris Dicks,243
+Columbia,48.0 Bethlehem,County Commissioner District 4,,,Chris Dicks,497
+Columbia,444.0 Watertown,County Commissioner District 4,,,Chris Dicks,0
+Columbia,41.0 Watertown,County Commissioner District 4,,,Everett Phillips,413
+Columbia,42.0 Lulu,County Commissioner District 4,,,Everett Phillips,51
+Columbia,43.0 Mason City,County Commissioner District 4,,,Everett Phillips,589
+Columbia,45.0 Mason City,County Commissioner District 4,,,Everett Phillips,18
+Columbia,46.0 Columbia City,County Commissioner District 4,,,Everett Phillips,112
+Columbia,47.0 Fort White,County Commissioner District 4,,,Everett Phillips,206
+Columbia,48.0 Bethlehem,County Commissioner District 4,,,Everett Phillips,609
+Columbia,444.0 Watertown,County Commissioner District 4,,,Everett Phillips,0
+Columbia,22.0 Fort White,Fort White Town Council Member District 1,,,Dennis Rivera,42
+Columbia,22.0 Fort White,Fort White Town Council Member District 1,,,Kathryn Terry,20
+Columbia,22.0 Fort White,Fort White Town Council Member District 2,,,James F. Richardson,26
+Columbia,22.0 Fort White,Fort White Town Council Member District 2,,,Giorgio Joshua Thomas,27
+Columbia,22.0 Fort White,Fort White Town Council Member District 2,,,Alexander Veiga,45
+Columbia,15.0 Deep Creek,Constitutional Amendment No. 1,,,Yes,126
+Columbia,23.0 Columbia City,Constitutional Amendment No. 1,,,Yes,402
+Columbia,31.0 Westside,Constitutional Amendment No. 1,,,Yes,779
+Columbia,33.0 Southside,Constitutional Amendment No. 1,,,Yes,1257
+Columbia,41.0 Watertown,Constitutional Amendment No. 1,,,Yes,375
+Columbia,42.0 Lulu,Constitutional Amendment No. 1,,,Yes,78
+Columbia,43.0 Mason City,Constitutional Amendment No. 1,,,Yes,546
+Columbia,45.0 Mason City,Constitutional Amendment No. 1,,,Yes,10
+Columbia,46.0 Columbia City,Constitutional Amendment No. 1,,,Yes,115
+Columbia,47.0 Fort White,Constitutional Amendment No. 1,,,Yes,170
+Columbia,16.0 Winfield,Constitutional Amendment No. 1,,,Yes,437
+Columbia,48.0 Bethlehem,Constitutional Amendment No. 1,,,Yes,460
+Columbia,50.0 Watertown,Constitutional Amendment No. 1,,,Yes,35
+Columbia,51.0 Southside,Constitutional Amendment No. 1,,,Yes,526
+Columbia,52.0 Columbia City,Constitutional Amendment No. 1,,,Yes,551
+Columbia,110.0 Richardson,Constitutional Amendment No. 1,,,Yes,318
+Columbia,112.0 SOE Office,Constitutional Amendment No. 1,,,Yes,85
+Columbia,132.0 SOE Office,Constitutional Amendment No. 1,,,Yes,0
+Columbia,444.0 Watertown,Constitutional Amendment No. 1,,,Yes,0
+Columbia,513.0 SOE Office,Constitutional Amendment No. 1,,,Yes,16
+Columbia,533.0 SOE Office,Constitutional Amendment No. 1,,,Yes,8
+Columbia,17.0 Richardson,Constitutional Amendment No. 1,,,Yes,221
+Columbia,553.0 SOE Office,Constitutional Amendment No. 1,,,Yes,193
+Columbia,554.0 SOE Office,Constitutional Amendment No. 1,,,Yes,284
+Columbia,18.0 Winfield,Constitutional Amendment No. 1,,,Yes,61
+Columbia,19.0 Watertown,Constitutional Amendment No. 1,,,Yes,29
+Columbia,21.0 Westside,Constitutional Amendment No. 1,,,Yes,386
+Columbia,22.0 Fort White,Constitutional Amendment No. 1,,,Yes,1155
+Columbia,15.0 Deep Creek,Constitutional Amendment No. 1,,,No,221
+Columbia,23.0 Columbia City,Constitutional Amendment No. 1,,,No,678
+Columbia,31.0 Westside,Constitutional Amendment No. 1,,,No,1133
+Columbia,33.0 Southside,Constitutional Amendment No. 1,,,No,1758
+Columbia,41.0 Watertown,Constitutional Amendment No. 1,,,No,573
+Columbia,42.0 Lulu,Constitutional Amendment No. 1,,,No,116
+Columbia,43.0 Mason City,Constitutional Amendment No. 1,,,No,826
+Columbia,45.0 Mason City,Constitutional Amendment No. 1,,,No,22
+Columbia,46.0 Columbia City,Constitutional Amendment No. 1,,,No,156
+Columbia,47.0 Fort White,Constitutional Amendment No. 1,,,No,294
+Columbia,16.0 Winfield,Constitutional Amendment No. 1,,,No,728
+Columbia,48.0 Bethlehem,Constitutional Amendment No. 1,,,No,642
+Columbia,50.0 Watertown,Constitutional Amendment No. 1,,,No,62
+Columbia,51.0 Southside,Constitutional Amendment No. 1,,,No,788
+Columbia,52.0 Columbia City,Constitutional Amendment No. 1,,,No,832
+Columbia,110.0 Richardson,Constitutional Amendment No. 1,,,No,400
+Columbia,112.0 SOE Office,Constitutional Amendment No. 1,,,No,172
+Columbia,132.0 SOE Office,Constitutional Amendment No. 1,,,No,0
+Columbia,444.0 Watertown,Constitutional Amendment No. 1,,,No,0
+Columbia,513.0 SOE Office,Constitutional Amendment No. 1,,,No,22
+Columbia,533.0 SOE Office,Constitutional Amendment No. 1,,,No,10
+Columbia,17.0 Richardson,Constitutional Amendment No. 1,,,No,327
+Columbia,553.0 SOE Office,Constitutional Amendment No. 1,,,No,276
+Columbia,554.0 SOE Office,Constitutional Amendment No. 1,,,No,477
+Columbia,18.0 Winfield,Constitutional Amendment No. 1,,,No,84
+Columbia,19.0 Watertown,Constitutional Amendment No. 1,,,No,56
+Columbia,21.0 Westside,Constitutional Amendment No. 1,,,No,545
+Columbia,22.0 Fort White,Constitutional Amendment No. 1,,,No,1767
+Columbia,15.0 Deep Creek,Constitutional Amendment No. 2,,,Yes,287
+Columbia,23.0 Columbia City,Constitutional Amendment No. 2,,,Yes,822
+Columbia,31.0 Westside,Constitutional Amendment No. 2,,,Yes,1419
+Columbia,33.0 Southside,Constitutional Amendment No. 2,,,Yes,2159
+Columbia,41.0 Watertown,Constitutional Amendment No. 2,,,Yes,698
+Columbia,42.0 Lulu,Constitutional Amendment No. 2,,,Yes,161
+Columbia,43.0 Mason City,Constitutional Amendment No. 2,,,Yes,1102
+Columbia,45.0 Mason City,Constitutional Amendment No. 2,,,Yes,26
+Columbia,46.0 Columbia City,Constitutional Amendment No. 2,,,Yes,215
+Columbia,47.0 Fort White,Constitutional Amendment No. 2,,,Yes,361
+Columbia,16.0 Winfield,Constitutional Amendment No. 2,,,Yes,814
+Columbia,48.0 Bethlehem,Constitutional Amendment No. 2,,,Yes,886
+Columbia,50.0 Watertown,Constitutional Amendment No. 2,,,Yes,64
+Columbia,51.0 Southside,Constitutional Amendment No. 2,,,Yes,924
+Columbia,52.0 Columbia City,Constitutional Amendment No. 2,,,Yes,1080
+Columbia,110.0 Richardson,Constitutional Amendment No. 2,,,Yes,445
+Columbia,112.0 SOE Office,Constitutional Amendment No. 2,,,Yes,112
+Columbia,132.0 SOE Office,Constitutional Amendment No. 2,,,Yes,0
+Columbia,444.0 Watertown,Constitutional Amendment No. 2,,,Yes,0
+Columbia,513.0 SOE Office,Constitutional Amendment No. 2,,,Yes,15
+Columbia,533.0 SOE Office,Constitutional Amendment No. 2,,,Yes,12
+Columbia,17.0 Richardson,Constitutional Amendment No. 2,,,Yes,366
+Columbia,553.0 SOE Office,Constitutional Amendment No. 2,,,Yes,295
+Columbia,554.0 SOE Office,Constitutional Amendment No. 2,,,Yes,475
+Columbia,18.0 Winfield,Constitutional Amendment No. 2,,,Yes,106
+Columbia,19.0 Watertown,Constitutional Amendment No. 2,,,Yes,48
+Columbia,21.0 Westside,Constitutional Amendment No. 2,,,Yes,729
+Columbia,22.0 Fort White,Constitutional Amendment No. 2,,,Yes,2218
+Columbia,15.0 Deep Creek,Constitutional Amendment No. 2,,,No,64
+Columbia,23.0 Columbia City,Constitutional Amendment No. 2,,,No,268
+Columbia,31.0 Westside,Constitutional Amendment No. 2,,,No,514
+Columbia,33.0 Southside,Constitutional Amendment No. 2,,,No,893
+Columbia,41.0 Watertown,Constitutional Amendment No. 2,,,No,268
+Columbia,42.0 Lulu,Constitutional Amendment No. 2,,,No,37
+Columbia,43.0 Mason City,Constitutional Amendment No. 2,,,No,307
+Columbia,45.0 Mason City,Constitutional Amendment No. 2,,,No,7
+Columbia,46.0 Columbia City,Constitutional Amendment No. 2,,,No,64
+Columbia,47.0 Fort White,Constitutional Amendment No. 2,,,No,105
+Columbia,16.0 Winfield,Constitutional Amendment No. 2,,,No,356
+Columbia,48.0 Bethlehem,Constitutional Amendment No. 2,,,No,247
+Columbia,50.0 Watertown,Constitutional Amendment No. 2,,,No,32
+Columbia,51.0 Southside,Constitutional Amendment No. 2,,,No,395
+Columbia,52.0 Columbia City,Constitutional Amendment No. 2,,,No,330
+Columbia,110.0 Richardson,Constitutional Amendment No. 2,,,No,279
+Columbia,112.0 SOE Office,Constitutional Amendment No. 2,,,No,145
+Columbia,132.0 SOE Office,Constitutional Amendment No. 2,,,No,0
+Columbia,444.0 Watertown,Constitutional Amendment No. 2,,,No,0
+Columbia,513.0 SOE Office,Constitutional Amendment No. 2,,,No,23
+Columbia,533.0 SOE Office,Constitutional Amendment No. 2,,,No,6
+Columbia,17.0 Richardson,Constitutional Amendment No. 2,,,No,193
+Columbia,553.0 SOE Office,Constitutional Amendment No. 2,,,No,177
+Columbia,554.0 SOE Office,Constitutional Amendment No. 2,,,No,295
+Columbia,18.0 Winfield,Constitutional Amendment No. 2,,,No,41
+Columbia,19.0 Watertown,Constitutional Amendment No. 2,,,No,37
+Columbia,21.0 Westside,Constitutional Amendment No. 2,,,No,216
+Columbia,22.0 Fort White,Constitutional Amendment No. 2,,,No,729
+Columbia,15.0 Deep Creek,Constitutional Amendment No. 3,,,Yes,260
+Columbia,23.0 Columbia City,Constitutional Amendment No. 3,,,Yes,791
+Columbia,31.0 Westside,Constitutional Amendment No. 3,,,Yes,1405
+Columbia,33.0 Southside,Constitutional Amendment No. 3,,,Yes,2183
+Columbia,41.0 Watertown,Constitutional Amendment No. 3,,,Yes,686
+Columbia,42.0 Lulu,Constitutional Amendment No. 3,,,Yes,159
+Columbia,43.0 Mason City,Constitutional Amendment No. 3,,,Yes,1038
+Columbia,45.0 Mason City,Constitutional Amendment No. 3,,,Yes,24
+Columbia,46.0 Columbia City,Constitutional Amendment No. 3,,,Yes,221
+Columbia,47.0 Fort White,Constitutional Amendment No. 3,,,Yes,372
+Columbia,16.0 Winfield,Constitutional Amendment No. 3,,,Yes,826
+Columbia,48.0 Bethlehem,Constitutional Amendment No. 3,,,Yes,875
+Columbia,50.0 Watertown,Constitutional Amendment No. 3,,,Yes,66
+Columbia,51.0 Southside,Constitutional Amendment No. 3,,,Yes,920
+Columbia,52.0 Columbia City,Constitutional Amendment No. 3,,,Yes,1060
+Columbia,110.0 Richardson,Constitutional Amendment No. 3,,,Yes,399
+Columbia,112.0 SOE Office,Constitutional Amendment No. 3,,,Yes,102
+Columbia,132.0 SOE Office,Constitutional Amendment No. 3,,,Yes,0
+Columbia,444.0 Watertown,Constitutional Amendment No. 3,,,Yes,0
+Columbia,513.0 SOE Office,Constitutional Amendment No. 3,,,Yes,16
+Columbia,533.0 SOE Office,Constitutional Amendment No. 3,,,Yes,9
+Columbia,17.0 Richardson,Constitutional Amendment No. 3,,,Yes,358
+Columbia,553.0 SOE Office,Constitutional Amendment No. 3,,,Yes,267
+Columbia,554.0 SOE Office,Constitutional Amendment No. 3,,,Yes,503
+Columbia,18.0 Winfield,Constitutional Amendment No. 3,,,Yes,99
+Columbia,19.0 Watertown,Constitutional Amendment No. 3,,,Yes,49
+Columbia,21.0 Westside,Constitutional Amendment No. 3,,,Yes,691
+Columbia,22.0 Fort White,Constitutional Amendment No. 3,,,Yes,2193
+Columbia,15.0 Deep Creek,Constitutional Amendment No. 3,,,No,97
+Columbia,23.0 Columbia City,Constitutional Amendment No. 3,,,No,313
+Columbia,31.0 Westside,Constitutional Amendment No. 3,,,No,556
+Columbia,33.0 Southside,Constitutional Amendment No. 3,,,No,923
+Columbia,41.0 Watertown,Constitutional Amendment No. 3,,,No,294
+Columbia,42.0 Lulu,Constitutional Amendment No. 3,,,No,44
+Columbia,43.0 Mason City,Constitutional Amendment No. 3,,,No,390
+Columbia,45.0 Mason City,Constitutional Amendment No. 3,,,No,8
+Columbia,46.0 Columbia City,Constitutional Amendment No. 3,,,No,57
+Columbia,47.0 Fort White,Constitutional Amendment No. 3,,,No,99
+Columbia,16.0 Winfield,Constitutional Amendment No. 3,,,No,362
+Columbia,48.0 Bethlehem,Constitutional Amendment No. 3,,,No,274
+Columbia,50.0 Watertown,Constitutional Amendment No. 3,,,No,31
+Columbia,51.0 Southside,Constitutional Amendment No. 3,,,No,419
+Columbia,52.0 Columbia City,Constitutional Amendment No. 3,,,No,381
+Columbia,110.0 Richardson,Constitutional Amendment No. 3,,,No,332
+Columbia,112.0 SOE Office,Constitutional Amendment No. 3,,,No,163
+Columbia,132.0 SOE Office,Constitutional Amendment No. 3,,,No,0
+Columbia,444.0 Watertown,Constitutional Amendment No. 3,,,No,0
+Columbia,513.0 SOE Office,Constitutional Amendment No. 3,,,No,23
+Columbia,533.0 SOE Office,Constitutional Amendment No. 3,,,No,9
+Columbia,17.0 Richardson,Constitutional Amendment No. 3,,,No,203
+Columbia,553.0 SOE Office,Constitutional Amendment No. 3,,,No,209
+Columbia,554.0 SOE Office,Constitutional Amendment No. 3,,,No,284
+Columbia,18.0 Winfield,Constitutional Amendment No. 3,,,No,48
+Columbia,19.0 Watertown,Constitutional Amendment No. 3,,,No,35
+Columbia,21.0 Westside,Constitutional Amendment No. 3,,,No,262
+Columbia,22.0 Fort White,Constitutional Amendment No. 3,,,No,799
+Columbia,15.0 Deep Creek,Columbia County Referendum,,,Yes,145
+Columbia,23.0 Columbia City,Columbia County Referendum,,,Yes,517
+Columbia,31.0 Westside,Columbia County Referendum,,,Yes,808
+Columbia,33.0 Southside,Columbia County Referendum,,,Yes,1446
+Columbia,41.0 Watertown,Columbia County Referendum,,,Yes,459
+Columbia,42.0 Lulu,Columbia County Referendum,,,Yes,74
+Columbia,43.0 Mason City,Columbia County Referendum,,,Yes,636
+Columbia,45.0 Mason City,Columbia County Referendum,,,Yes,16
+Columbia,46.0 Columbia City,Columbia County Referendum,,,Yes,136
+Columbia,47.0 Fort White,Columbia County Referendum,,,Yes,213
+Columbia,16.0 Winfield,Columbia County Referendum,,,Yes,547
+Columbia,48.0 Bethlehem,Columbia County Referendum,,,Yes,629
+Columbia,50.0 Watertown,Columbia County Referendum,,,Yes,36
+Columbia,51.0 Southside,Columbia County Referendum,,,Yes,581
+Columbia,52.0 Columbia City,Columbia County Referendum,,,Yes,644
+Columbia,110.0 Richardson,Columbia County Referendum,,,Yes,309
+Columbia,112.0 SOE Office,Columbia County Referendum,,,Yes,114
+Columbia,132.0 SOE Office,Columbia County Referendum,,,Yes,0
+Columbia,444.0 Watertown,Columbia County Referendum,,,Yes,0
+Columbia,513.0 SOE Office,Columbia County Referendum,,,Yes,19
+Columbia,533.0 SOE Office,Columbia County Referendum,,,Yes,13
+Columbia,17.0 Richardson,Columbia County Referendum,,,Yes,265
+Columbia,553.0 SOE Office,Columbia County Referendum,,,Yes,243
+Columbia,554.0 SOE Office,Columbia County Referendum,,,Yes,372
+Columbia,18.0 Winfield,Columbia County Referendum,,,Yes,61
+Columbia,19.0 Watertown,Columbia County Referendum,,,Yes,35
+Columbia,21.0 Westside,Columbia County Referendum,,,Yes,447
+Columbia,22.0 Fort White,Columbia County Referendum,,,Yes,1585
+Columbia,15.0 Deep Creek,Columbia County Referendum,,,No,203
+Columbia,23.0 Columbia City,Columbia County Referendum,,,No,576
+Columbia,31.0 Westside,Columbia County Referendum,,,No,1114
+Columbia,33.0 Southside,Columbia County Referendum,,,No,1624
+Columbia,41.0 Watertown,Columbia County Referendum,,,No,506
+Columbia,42.0 Lulu,Columbia County Referendum,,,No,121
+Columbia,43.0 Mason City,Columbia County Referendum,,,No,759
+Columbia,45.0 Mason City,Columbia County Referendum,,,No,16
+Columbia,46.0 Columbia City,Columbia County Referendum,,,No,135
+Columbia,47.0 Fort White,Columbia County Referendum,,,No,250
+Columbia,16.0 Winfield,Columbia County Referendum,,,No,626
+Columbia,48.0 Bethlehem,Columbia County Referendum,,,No,484
+Columbia,50.0 Watertown,Columbia County Referendum,,,No,63
+Columbia,51.0 Southside,Columbia County Referendum,,,No,734
+Columbia,52.0 Columbia City,Columbia County Referendum,,,No,747
+Columbia,110.0 Richardson,Columbia County Referendum,,,No,412
+Columbia,112.0 SOE Office,Columbia County Referendum,,,No,144
+Columbia,132.0 SOE Office,Columbia County Referendum,,,No,0
+Columbia,444.0 Watertown,Columbia County Referendum,,,No,0
+Columbia,513.0 SOE Office,Columbia County Referendum,,,No,18
+Columbia,533.0 SOE Office,Columbia County Referendum,,,No,5
+Columbia,17.0 Richardson,Columbia County Referendum,,,No,284
+Columbia,553.0 SOE Office,Columbia County Referendum,,,No,233
+Columbia,554.0 SOE Office,Columbia County Referendum,,,No,402
+Columbia,18.0 Winfield,Columbia County Referendum,,,No,86
+Columbia,19.0 Watertown,Columbia County Referendum,,,No,51
+Columbia,21.0 Westside,Columbia County Referendum,,,No,491
+Columbia,22.0 Fort White,Columbia County Referendum,,,No,1359

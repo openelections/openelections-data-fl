@@ -1,0 +1,699 @@
+county,precinct,office,district,party,candidate,votes
+Jefferson,1,U.S. Senate,,REP,Ashley Moody,290
+Jefferson,6,U.S. Senate,,REP,Ashley Moody,215
+Jefferson,7,U.S. Senate,,REP,Ashley Moody,262
+Jefferson,8,U.S. Senate,,REP,Ashley Moody,356
+Jefferson,2,U.S. Senate,,REP,Ashley Moody,185
+Jefferson,9,U.S. Senate,,REP,Ashley Moody,420
+Jefferson,10,U.S. Senate,,REP,Ashley Moody,368
+Jefferson,11,U.S. Senate,,REP,Ashley Moody,444
+Jefferson,12,U.S. Senate,,REP,Ashley Moody,313
+Jefferson,13,U.S. Senate,,REP,Ashley Moody,79
+Jefferson,14,U.S. Senate,,REP,Ashley Moody,36
+Jefferson,15,U.S. Senate,,REP,Ashley Moody,330
+Jefferson,16,U.S. Senate,,REP,Ashley Moody,36
+Jefferson,3,U.S. Senate,,REP,Ashley Moody,102
+Jefferson,4,U.S. Senate,,REP,Ashley Moody,384
+Jefferson,5,U.S. Senate,,REP,Ashley Moody,198
+Jefferson,1,U.S. Senate,,DEM,Angie Nixon,158
+Jefferson,6,U.S. Senate,,DEM,Angie Nixon,218
+Jefferson,7,U.S. Senate,,DEM,Angie Nixon,241
+Jefferson,8,U.S. Senate,,DEM,Angie Nixon,292
+Jefferson,2,U.S. Senate,,DEM,Angie Nixon,93
+Jefferson,9,U.S. Senate,,DEM,Angie Nixon,241
+Jefferson,10,U.S. Senate,,DEM,Angie Nixon,256
+Jefferson,11,U.S. Senate,,DEM,Angie Nixon,219
+Jefferson,12,U.S. Senate,,DEM,Angie Nixon,175
+Jefferson,13,U.S. Senate,,DEM,Angie Nixon,32
+Jefferson,14,U.S. Senate,,DEM,Angie Nixon,67
+Jefferson,15,U.S. Senate,,DEM,Angie Nixon,158
+Jefferson,16,U.S. Senate,,DEM,Angie Nixon,34
+Jefferson,3,U.S. Senate,,DEM,Angie Nixon,93
+Jefferson,4,U.S. Senate,,DEM,Angie Nixon,197
+Jefferson,5,U.S. Senate,,DEM,Angie Nixon,440
+Jefferson,1,U.S. Senate,,NPA,Neil J. Gillespie,5
+Jefferson,6,U.S. Senate,,NPA,Neil J. Gillespie,3
+Jefferson,7,U.S. Senate,,NPA,Neil J. Gillespie,5
+Jefferson,8,U.S. Senate,,NPA,Neil J. Gillespie,4
+Jefferson,2,U.S. Senate,,NPA,Neil J. Gillespie,3
+Jefferson,9,U.S. Senate,,NPA,Neil J. Gillespie,5
+Jefferson,10,U.S. Senate,,NPA,Neil J. Gillespie,11
+Jefferson,11,U.S. Senate,,NPA,Neil J. Gillespie,5
+Jefferson,12,U.S. Senate,,NPA,Neil J. Gillespie,4
+Jefferson,13,U.S. Senate,,NPA,Neil J. Gillespie,1
+Jefferson,14,U.S. Senate,,NPA,Neil J. Gillespie,0
+Jefferson,15,U.S. Senate,,NPA,Neil J. Gillespie,2
+Jefferson,16,U.S. Senate,,NPA,Neil J. Gillespie,1
+Jefferson,3,U.S. Senate,,NPA,Neil J. Gillespie,1
+Jefferson,4,U.S. Senate,,NPA,Neil J. Gillespie,8
+Jefferson,5,U.S. Senate,,NPA,Neil J. Gillespie,9
+Jefferson,1,U.S. House,,REP,Austin Rogers,272
+Jefferson,6,U.S. House,,REP,Austin Rogers,199
+Jefferson,7,U.S. House,,REP,Austin Rogers,254
+Jefferson,8,U.S. House,,REP,Austin Rogers,333
+Jefferson,2,U.S. House,,REP,Austin Rogers,172
+Jefferson,9,U.S. House,,REP,Austin Rogers,392
+Jefferson,10,U.S. House,,REP,Austin Rogers,348
+Jefferson,11,U.S. House,,REP,Austin Rogers,426
+Jefferson,12,U.S. House,,REP,Austin Rogers,297
+Jefferson,13,U.S. House,,REP,Austin Rogers,75
+Jefferson,14,U.S. House,,REP,Austin Rogers,33
+Jefferson,15,U.S. House,,REP,Austin Rogers,320
+Jefferson,16,U.S. House,,REP,Austin Rogers,33
+Jefferson,3,U.S. House,,REP,Austin Rogers,98
+Jefferson,4,U.S. House,,REP,Austin Rogers,364
+Jefferson,5,U.S. House,,REP,Austin Rogers,183
+Jefferson,1,U.S. House,,DEM,Amanda Marie Green,175
+Jefferson,6,U.S. House,,DEM,Amanda Marie Green,225
+Jefferson,7,U.S. House,,DEM,Amanda Marie Green,248
+Jefferson,8,U.S. House,,DEM,Amanda Marie Green,319
+Jefferson,2,U.S. House,,DEM,Amanda Marie Green,105
+Jefferson,9,U.S. House,,DEM,Amanda Marie Green,269
+Jefferson,10,U.S. House,,DEM,Amanda Marie Green,281
+Jefferson,11,U.S. House,,DEM,Amanda Marie Green,240
+Jefferson,12,U.S. House,,DEM,Amanda Marie Green,186
+Jefferson,13,U.S. House,,DEM,Amanda Marie Green,35
+Jefferson,14,U.S. House,,DEM,Amanda Marie Green,69
+Jefferson,15,U.S. House,,DEM,Amanda Marie Green,166
+Jefferson,16,U.S. House,,DEM,Amanda Marie Green,38
+Jefferson,3,U.S. House,,DEM,Amanda Marie Green,96
+Jefferson,4,U.S. House,,DEM,Amanda Marie Green,224
+Jefferson,5,U.S. House,,DEM,Amanda Marie Green,453
+Jefferson,1,Governor,,REP,Donalds / Avila,275
+Jefferson,6,Governor,,REP,Donalds / Avila,205
+Jefferson,7,Governor,,REP,Donalds / Avila,253
+Jefferson,8,Governor,,REP,Donalds / Avila,341
+Jefferson,2,Governor,,REP,Donalds / Avila,174
+Jefferson,9,Governor,,REP,Donalds / Avila,397
+Jefferson,10,Governor,,REP,Donalds / Avila,349
+Jefferson,11,Governor,,REP,Donalds / Avila,428
+Jefferson,12,Governor,,REP,Donalds / Avila,306
+Jefferson,13,Governor,,REP,Donalds / Avila,77
+Jefferson,14,Governor,,REP,Donalds / Avila,32
+Jefferson,15,Governor,,REP,Donalds / Avila,320
+Jefferson,16,Governor,,REP,Donalds / Avila,37
+Jefferson,3,Governor,,REP,Donalds / Avila,101
+Jefferson,4,Governor,,REP,Donalds / Avila,375
+Jefferson,5,Governor,,REP,Donalds / Avila,194
+Jefferson,1,Governor,,DEM,Jolly / Graham,166
+Jefferson,6,Governor,,DEM,Jolly / Graham,220
+Jefferson,7,Governor,,DEM,Jolly / Graham,242
+Jefferson,8,Governor,,DEM,Jolly / Graham,308
+Jefferson,2,Governor,,DEM,Jolly / Graham,102
+Jefferson,9,Governor,,DEM,Jolly / Graham,255
+Jefferson,10,Governor,,DEM,Jolly / Graham,269
+Jefferson,11,Governor,,DEM,Jolly / Graham,231
+Jefferson,12,Governor,,DEM,Jolly / Graham,177
+Jefferson,13,Governor,,DEM,Jolly / Graham,34
+Jefferson,14,Governor,,DEM,Jolly / Graham,71
+Jefferson,15,Governor,,DEM,Jolly / Graham,161
+Jefferson,16,Governor,,DEM,Jolly / Graham,33
+Jefferson,3,Governor,,DEM,Jolly / Graham,90
+Jefferson,4,Governor,,DEM,Jolly / Graham,207
+Jefferson,5,Governor,,DEM,Jolly / Graham,439
+Jefferson,1,Governor,,LPF,Jewett / Skelly,2
+Jefferson,6,Governor,,LPF,Jewett / Skelly,4
+Jefferson,7,Governor,,LPF,Jewett / Skelly,6
+Jefferson,8,Governor,,LPF,Jewett / Skelly,2
+Jefferson,2,Governor,,LPF,Jewett / Skelly,2
+Jefferson,9,Governor,,LPF,Jewett / Skelly,4
+Jefferson,10,Governor,,LPF,Jewett / Skelly,7
+Jefferson,11,Governor,,LPF,Jewett / Skelly,2
+Jefferson,12,Governor,,LPF,Jewett / Skelly,2
+Jefferson,13,Governor,,LPF,Jewett / Skelly,1
+Jefferson,14,Governor,,LPF,Jewett / Skelly,0
+Jefferson,15,Governor,,LPF,Jewett / Skelly,3
+Jefferson,16,Governor,,LPF,Jewett / Skelly,0
+Jefferson,3,Governor,,LPF,Jewett / Skelly,1
+Jefferson,4,Governor,,LPF,Jewett / Skelly,1
+Jefferson,5,Governor,,LPF,Jewett / Skelly,6
+Jefferson,1,Governor,,NPA,Burkett / Coto,0
+Jefferson,6,Governor,,NPA,Burkett / Coto,0
+Jefferson,7,Governor,,NPA,Burkett / Coto,1
+Jefferson,8,Governor,,NPA,Burkett / Coto,0
+Jefferson,2,Governor,,NPA,Burkett / Coto,0
+Jefferson,9,Governor,,NPA,Burkett / Coto,1
+Jefferson,10,Governor,,NPA,Burkett / Coto,0
+Jefferson,11,Governor,,NPA,Burkett / Coto,1
+Jefferson,12,Governor,,NPA,Burkett / Coto,1
+Jefferson,13,Governor,,NPA,Burkett / Coto,0
+Jefferson,14,Governor,,NPA,Burkett / Coto,0
+Jefferson,15,Governor,,NPA,Burkett / Coto,0
+Jefferson,16,Governor,,NPA,Burkett / Coto,0
+Jefferson,3,Governor,,NPA,Burkett / Coto,1
+Jefferson,4,Governor,,NPA,Burkett / Coto,2
+Jefferson,5,Governor,,NPA,Burkett / Coto,1
+Jefferson,1,Governor,,NPA,Russo / Rodriguez,4
+Jefferson,6,Governor,,NPA,Russo / Rodriguez,2
+Jefferson,7,Governor,,NPA,Russo / Rodriguez,2
+Jefferson,8,Governor,,NPA,Russo / Rodriguez,2
+Jefferson,2,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,9,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,10,Governor,,NPA,Russo / Rodriguez,2
+Jefferson,11,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,12,Governor,,NPA,Russo / Rodriguez,3
+Jefferson,13,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,14,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,15,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,16,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,3,Governor,,NPA,Russo / Rodriguez,3
+Jefferson,4,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,5,Governor,,NPA,Russo / Rodriguez,0
+Jefferson,1,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,6,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,7,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,8,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,2,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,9,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,10,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,11,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,12,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,13,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,14,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,15,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,16,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,3,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,4,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,5,Governor,,NPA,Dimanche / Rojas,0
+Jefferson,1,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,6,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,7,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,8,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,2,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,9,Governor,,NPA,Abrams / Van Vactor,2
+Jefferson,10,Governor,,NPA,Abrams / Van Vactor,2
+Jefferson,11,Governor,,NPA,Abrams / Van Vactor,1
+Jefferson,12,Governor,,NPA,Abrams / Van Vactor,1
+Jefferson,13,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,14,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,15,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,16,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,3,Governor,,NPA,Abrams / Van Vactor,0
+Jefferson,4,Governor,,NPA,Abrams / Van Vactor,1
+Jefferson,5,Governor,,NPA,Abrams / Van Vactor,1
+Jefferson,1,Governor,,NPA,Datto / Santana,0
+Jefferson,6,Governor,,NPA,Datto / Santana,1
+Jefferson,7,Governor,,NPA,Datto / Santana,1
+Jefferson,8,Governor,,NPA,Datto / Santana,1
+Jefferson,2,Governor,,NPA,Datto / Santana,0
+Jefferson,9,Governor,,NPA,Datto / Santana,2
+Jefferson,10,Governor,,NPA,Datto / Santana,0
+Jefferson,11,Governor,,NPA,Datto / Santana,0
+Jefferson,12,Governor,,NPA,Datto / Santana,0
+Jefferson,13,Governor,,NPA,Datto / Santana,0
+Jefferson,14,Governor,,NPA,Datto / Santana,0
+Jefferson,15,Governor,,NPA,Datto / Santana,0
+Jefferson,16,Governor,,NPA,Datto / Santana,0
+Jefferson,3,Governor,,NPA,Datto / Santana,0
+Jefferson,4,Governor,,NPA,Datto / Santana,0
+Jefferson,5,Governor,,NPA,Datto / Santana,1
+Jefferson,1,Governor,,,Write-in,3
+Jefferson,6,Governor,,,Write-in,0
+Jefferson,7,Governor,,,Write-in,0
+Jefferson,8,Governor,,,Write-in,1
+Jefferson,2,Governor,,,Write-in,2
+Jefferson,9,Governor,,,Write-in,1
+Jefferson,10,Governor,,,Write-in,4
+Jefferson,11,Governor,,,Write-in,1
+Jefferson,12,Governor,,,Write-in,0
+Jefferson,13,Governor,,,Write-in,0
+Jefferson,14,Governor,,,Write-in,0
+Jefferson,15,Governor,,,Write-in,3
+Jefferson,16,Governor,,,Write-in,0
+Jefferson,3,Governor,,,Write-in,0
+Jefferson,4,Governor,,,Write-in,0
+Jefferson,5,Governor,,,Write-in,0
+Jefferson,1,Attorney General,,REP,James Uthmeier,287
+Jefferson,6,Attorney General,,REP,James Uthmeier,215
+Jefferson,7,Attorney General,,REP,James Uthmeier,267
+Jefferson,8,Attorney General,,REP,James Uthmeier,356
+Jefferson,2,Attorney General,,REP,James Uthmeier,185
+Jefferson,9,Attorney General,,REP,James Uthmeier,412
+Jefferson,10,Attorney General,,REP,James Uthmeier,358
+Jefferson,11,Attorney General,,REP,James Uthmeier,434
+Jefferson,12,Attorney General,,REP,James Uthmeier,311
+Jefferson,13,Attorney General,,REP,James Uthmeier,79
+Jefferson,14,Attorney General,,REP,James Uthmeier,36
+Jefferson,15,Attorney General,,REP,James Uthmeier,325
+Jefferson,16,Attorney General,,REP,James Uthmeier,37
+Jefferson,3,Attorney General,,REP,James Uthmeier,105
+Jefferson,4,Attorney General,,REP,James Uthmeier,382
+Jefferson,5,Attorney General,,REP,James Uthmeier,205
+Jefferson,1,Attorney General,,DEM,Jose Javier Rodriguez,158
+Jefferson,6,Attorney General,,DEM,Jose Javier Rodriguez,215
+Jefferson,7,Attorney General,,DEM,Jose Javier Rodriguez,226
+Jefferson,8,Attorney General,,DEM,Jose Javier Rodriguez,293
+Jefferson,2,Attorney General,,DEM,Jose Javier Rodriguez,89
+Jefferson,9,Attorney General,,DEM,Jose Javier Rodriguez,243
+Jefferson,10,Attorney General,,DEM,Jose Javier Rodriguez,263
+Jefferson,11,Attorney General,,DEM,Jose Javier Rodriguez,219
+Jefferson,12,Attorney General,,DEM,Jose Javier Rodriguez,176
+Jefferson,13,Attorney General,,DEM,Jose Javier Rodriguez,30
+Jefferson,14,Attorney General,,DEM,Jose Javier Rodriguez,65
+Jefferson,15,Attorney General,,DEM,Jose Javier Rodriguez,157
+Jefferson,16,Attorney General,,DEM,Jose Javier Rodriguez,33
+Jefferson,3,Attorney General,,DEM,Jose Javier Rodriguez,89
+Jefferson,4,Attorney General,,DEM,Jose Javier Rodriguez,196
+Jefferson,5,Attorney General,,DEM,Jose Javier Rodriguez,433
+Jefferson,1,Chief Financial Officer,,REP,Blaise Ingoglia,286
+Jefferson,6,Chief Financial Officer,,REP,Blaise Ingoglia,207
+Jefferson,7,Chief Financial Officer,,REP,Blaise Ingoglia,268
+Jefferson,8,Chief Financial Officer,,REP,Blaise Ingoglia,352
+Jefferson,2,Chief Financial Officer,,REP,Blaise Ingoglia,182
+Jefferson,9,Chief Financial Officer,,REP,Blaise Ingoglia,408
+Jefferson,10,Chief Financial Officer,,REP,Blaise Ingoglia,356
+Jefferson,11,Chief Financial Officer,,REP,Blaise Ingoglia,434
+Jefferson,12,Chief Financial Officer,,REP,Blaise Ingoglia,304
+Jefferson,13,Chief Financial Officer,,REP,Blaise Ingoglia,79
+Jefferson,14,Chief Financial Officer,,REP,Blaise Ingoglia,35
+Jefferson,15,Chief Financial Officer,,REP,Blaise Ingoglia,321
+Jefferson,16,Chief Financial Officer,,REP,Blaise Ingoglia,32
+Jefferson,3,Chief Financial Officer,,REP,Blaise Ingoglia,103
+Jefferson,4,Chief Financial Officer,,REP,Blaise Ingoglia,378
+Jefferson,5,Chief Financial Officer,,REP,Blaise Ingoglia,195
+Jefferson,1,Chief Financial Officer,,DEM,Annette Taddeo,162
+Jefferson,6,Chief Financial Officer,,DEM,Annette Taddeo,223
+Jefferson,7,Chief Financial Officer,,DEM,Annette Taddeo,236
+Jefferson,8,Chief Financial Officer,,DEM,Annette Taddeo,296
+Jefferson,2,Chief Financial Officer,,DEM,Annette Taddeo,96
+Jefferson,9,Chief Financial Officer,,DEM,Annette Taddeo,244
+Jefferson,10,Chief Financial Officer,,DEM,Annette Taddeo,271
+Jefferson,11,Chief Financial Officer,,DEM,Annette Taddeo,222
+Jefferson,12,Chief Financial Officer,,DEM,Annette Taddeo,180
+Jefferson,13,Chief Financial Officer,,DEM,Annette Taddeo,33
+Jefferson,14,Chief Financial Officer,,DEM,Annette Taddeo,67
+Jefferson,15,Chief Financial Officer,,DEM,Annette Taddeo,165
+Jefferson,16,Chief Financial Officer,,DEM,Annette Taddeo,36
+Jefferson,3,Chief Financial Officer,,DEM,Annette Taddeo,93
+Jefferson,4,Chief Financial Officer,,DEM,Annette Taddeo,204
+Jefferson,5,Chief Financial Officer,,DEM,Annette Taddeo,443
+Jefferson,1,Commissioner of Agriculture,,REP,Wilton Simpson,288
+Jefferson,6,Commissioner of Agriculture,,REP,Wilton Simpson,201
+Jefferson,7,Commissioner of Agriculture,,REP,Wilton Simpson,270
+Jefferson,8,Commissioner of Agriculture,,REP,Wilton Simpson,374
+Jefferson,2,Commissioner of Agriculture,,REP,Wilton Simpson,187
+Jefferson,9,Commissioner of Agriculture,,REP,Wilton Simpson,419
+Jefferson,10,Commissioner of Agriculture,,REP,Wilton Simpson,356
+Jefferson,11,Commissioner of Agriculture,,REP,Wilton Simpson,439
+Jefferson,12,Commissioner of Agriculture,,REP,Wilton Simpson,311
+Jefferson,13,Commissioner of Agriculture,,REP,Wilton Simpson,76
+Jefferson,14,Commissioner of Agriculture,,REP,Wilton Simpson,33
+Jefferson,15,Commissioner of Agriculture,,REP,Wilton Simpson,335
+Jefferson,16,Commissioner of Agriculture,,REP,Wilton Simpson,36
+Jefferson,3,Commissioner of Agriculture,,REP,Wilton Simpson,101
+Jefferson,4,Commissioner of Agriculture,,REP,Wilton Simpson,392
+Jefferson,5,Commissioner of Agriculture,,REP,Wilton Simpson,199
+Jefferson,1,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,155
+Jefferson,6,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,221
+Jefferson,7,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,233
+Jefferson,8,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,274
+Jefferson,2,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,89
+Jefferson,9,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,230
+Jefferson,10,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,255
+Jefferson,11,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,213
+Jefferson,12,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,171
+Jefferson,13,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,32
+Jefferson,14,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,66
+Jefferson,15,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,152
+Jefferson,16,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,35
+Jefferson,3,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,93
+Jefferson,4,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,189
+Jefferson,5,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,433
+Jefferson,1,Commissioner of Agriculture,,,Write-in,1
+Jefferson,6,Commissioner of Agriculture,,,Write-in,1
+Jefferson,7,Commissioner of Agriculture,,,Write-in,1
+Jefferson,8,Commissioner of Agriculture,,,Write-in,0
+Jefferson,2,Commissioner of Agriculture,,,Write-in,0
+Jefferson,9,Commissioner of Agriculture,,,Write-in,2
+Jefferson,10,Commissioner of Agriculture,,,Write-in,4
+Jefferson,11,Commissioner of Agriculture,,,Write-in,0
+Jefferson,12,Commissioner of Agriculture,,,Write-in,1
+Jefferson,13,Commissioner of Agriculture,,,Write-in,1
+Jefferson,14,Commissioner of Agriculture,,,Write-in,1
+Jefferson,15,Commissioner of Agriculture,,,Write-in,0
+Jefferson,16,Commissioner of Agriculture,,,Write-in,0
+Jefferson,3,Commissioner of Agriculture,,,Write-in,1
+Jefferson,4,Commissioner of Agriculture,,,Write-in,1
+Jefferson,5,Commissioner of Agriculture,,,Write-in,2
+Jefferson,1,State House,9,REP,Tracy Robinson,214
+Jefferson,6,State House,9,REP,Tracy Robinson,149
+Jefferson,7,State House,9,REP,Tracy Robinson,171
+Jefferson,8,State House,9,REP,Tracy Robinson,255
+Jefferson,2,State House,9,REP,Tracy Robinson,117
+Jefferson,9,State House,9,REP,Tracy Robinson,287
+Jefferson,10,State House,9,REP,Tracy Robinson,293
+Jefferson,11,State House,9,REP,Tracy Robinson,197
+Jefferson,13,State House,9,REP,Tracy Robinson,48
+Jefferson,14,State House,9,REP,Tracy Robinson,16
+Jefferson,15,State House,9,REP,Tracy Robinson,264
+Jefferson,3,State House,9,REP,Tracy Robinson,60
+Jefferson,4,State House,9,REP,Tracy Robinson,270
+Jefferson,5,State House,9,REP,Tracy Robinson,129
+Jefferson,1,State House,9,DEM,Allison Tant,236
+Jefferson,6,State House,9,DEM,Allison Tant,279
+Jefferson,7,State House,9,DEM,Allison Tant,325
+Jefferson,8,State House,9,DEM,Allison Tant,385
+Jefferson,2,State House,9,DEM,Allison Tant,161
+Jefferson,9,State House,9,DEM,Allison Tant,359
+Jefferson,10,State House,9,DEM,Allison Tant,325
+Jefferson,11,State House,9,DEM,Allison Tant,148
+Jefferson,13,State House,9,DEM,Allison Tant,62
+Jefferson,14,State House,9,DEM,Allison Tant,79
+Jefferson,15,State House,9,DEM,Allison Tant,218
+Jefferson,3,State House,9,DEM,Allison Tant,133
+Jefferson,4,State House,9,DEM,Allison Tant,309
+Jefferson,5,State House,9,DEM,Allison Tant,510
+Jefferson,9,Board of County Commissioners - District 4,,REP,Austin Hosford,410
+Jefferson,10,Board of County Commissioners - District 4,,REP,Austin Hosford,360
+Jefferson,15,Board of County Commissioners - District 4,,REP,Austin Hosford,338
+Jefferson,9,Board of County Commissioners - District 4,,DEM,Lois Howell-Hunter,246
+Jefferson,10,Board of County Commissioners - District 4,,DEM,Lois Howell-Hunter,264
+Jefferson,15,Board of County Commissioners - District 4,,DEM,Lois Howell-Hunter,146
+Jefferson,1,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,253
+Jefferson,6,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,244
+Jefferson,7,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,259
+Jefferson,8,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,333
+Jefferson,2,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,172
+Jefferson,9,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,396
+Jefferson,10,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,336
+Jefferson,11,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,378
+Jefferson,12,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,279
+Jefferson,13,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,74
+Jefferson,14,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,42
+Jefferson,15,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,295
+Jefferson,16,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,31
+Jefferson,3,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,113
+Jefferson,4,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,356
+Jefferson,5,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,Yes,296
+Jefferson,1,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,168
+Jefferson,6,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,158
+Jefferson,7,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,202
+Jefferson,8,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,255
+Jefferson,2,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,85
+Jefferson,9,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,212
+Jefferson,10,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,242
+Jefferson,11,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,222
+Jefferson,12,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,180
+Jefferson,13,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,27
+Jefferson,14,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,51
+Jefferson,15,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,149
+Jefferson,16,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,33
+Jefferson,3,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,79
+Jefferson,4,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,177
+Jefferson,5,Justice of the Supreme Court - Justice Carlos G. Muñiz,,,No,306
+Jefferson,1,District Court of Appeal - Joseph Lewis Jr.,,,Yes,275
+Jefferson,6,District Court of Appeal - Joseph Lewis Jr.,,,Yes,264
+Jefferson,7,District Court of Appeal - Joseph Lewis Jr.,,,Yes,288
+Jefferson,8,District Court of Appeal - Joseph Lewis Jr.,,,Yes,355
+Jefferson,2,District Court of Appeal - Joseph Lewis Jr.,,,Yes,177
+Jefferson,9,District Court of Appeal - Joseph Lewis Jr.,,,Yes,409
+Jefferson,10,District Court of Appeal - Joseph Lewis Jr.,,,Yes,358
+Jefferson,11,District Court of Appeal - Joseph Lewis Jr.,,,Yes,396
+Jefferson,12,District Court of Appeal - Joseph Lewis Jr.,,,Yes,272
+Jefferson,13,District Court of Appeal - Joseph Lewis Jr.,,,Yes,77
+Jefferson,14,District Court of Appeal - Joseph Lewis Jr.,,,Yes,47
+Jefferson,15,District Court of Appeal - Joseph Lewis Jr.,,,Yes,289
+Jefferson,16,District Court of Appeal - Joseph Lewis Jr.,,,Yes,38
+Jefferson,3,District Court of Appeal - Joseph Lewis Jr.,,,Yes,123
+Jefferson,4,District Court of Appeal - Joseph Lewis Jr.,,,Yes,357
+Jefferson,5,District Court of Appeal - Joseph Lewis Jr.,,,Yes,320
+Jefferson,1,District Court of Appeal - Joseph Lewis Jr.,,,No,148
+Jefferson,6,District Court of Appeal - Joseph Lewis Jr.,,,No,139
+Jefferson,7,District Court of Appeal - Joseph Lewis Jr.,,,No,178
+Jefferson,8,District Court of Appeal - Joseph Lewis Jr.,,,No,236
+Jefferson,2,District Court of Appeal - Joseph Lewis Jr.,,,No,86
+Jefferson,9,District Court of Appeal - Joseph Lewis Jr.,,,No,196
+Jefferson,10,District Court of Appeal - Joseph Lewis Jr.,,,No,227
+Jefferson,11,District Court of Appeal - Joseph Lewis Jr.,,,No,207
+Jefferson,12,District Court of Appeal - Joseph Lewis Jr.,,,No,182
+Jefferson,13,District Court of Appeal - Joseph Lewis Jr.,,,No,24
+Jefferson,14,District Court of Appeal - Joseph Lewis Jr.,,,No,49
+Jefferson,15,District Court of Appeal - Joseph Lewis Jr.,,,No,151
+Jefferson,16,District Court of Appeal - Joseph Lewis Jr.,,,No,26
+Jefferson,3,District Court of Appeal - Joseph Lewis Jr.,,,No,69
+Jefferson,4,District Court of Appeal - Joseph Lewis Jr.,,,No,175
+Jefferson,5,District Court of Appeal - Joseph Lewis Jr.,,,No,280
+Jefferson,1,District Court of Appeal - Rachel Nordby,,,Yes,257
+Jefferson,6,District Court of Appeal - Rachel Nordby,,,Yes,251
+Jefferson,7,District Court of Appeal - Rachel Nordby,,,Yes,263
+Jefferson,8,District Court of Appeal - Rachel Nordby,,,Yes,353
+Jefferson,2,District Court of Appeal - Rachel Nordby,,,Yes,174
+Jefferson,9,District Court of Appeal - Rachel Nordby,,,Yes,395
+Jefferson,10,District Court of Appeal - Rachel Nordby,,,Yes,345
+Jefferson,11,District Court of Appeal - Rachel Nordby,,,Yes,397
+Jefferson,12,District Court of Appeal - Rachel Nordby,,,Yes,282
+Jefferson,13,District Court of Appeal - Rachel Nordby,,,Yes,71
+Jefferson,14,District Court of Appeal - Rachel Nordby,,,Yes,44
+Jefferson,15,District Court of Appeal - Rachel Nordby,,,Yes,299
+Jefferson,16,District Court of Appeal - Rachel Nordby,,,Yes,30
+Jefferson,3,District Court of Appeal - Rachel Nordby,,,Yes,118
+Jefferson,4,District Court of Appeal - Rachel Nordby,,,Yes,355
+Jefferson,5,District Court of Appeal - Rachel Nordby,,,Yes,301
+Jefferson,1,District Court of Appeal - Rachel Nordby,,,No,158
+Jefferson,6,District Court of Appeal - Rachel Nordby,,,No,151
+Jefferson,7,District Court of Appeal - Rachel Nordby,,,No,193
+Jefferson,8,District Court of Appeal - Rachel Nordby,,,No,231
+Jefferson,2,District Court of Appeal - Rachel Nordby,,,No,83
+Jefferson,9,District Court of Appeal - Rachel Nordby,,,No,209
+Jefferson,10,District Court of Appeal - Rachel Nordby,,,No,246
+Jefferson,11,District Court of Appeal - Rachel Nordby,,,No,201
+Jefferson,12,District Court of Appeal - Rachel Nordby,,,No,172
+Jefferson,13,District Court of Appeal - Rachel Nordby,,,No,30
+Jefferson,14,District Court of Appeal - Rachel Nordby,,,No,49
+Jefferson,15,District Court of Appeal - Rachel Nordby,,,No,142
+Jefferson,16,District Court of Appeal - Rachel Nordby,,,No,33
+Jefferson,3,District Court of Appeal - Rachel Nordby,,,No,73
+Jefferson,4,District Court of Appeal - Rachel Nordby,,,No,169
+Jefferson,5,District Court of Appeal - Rachel Nordby,,,No,292
+Jefferson,1,District Court of Appeal - Tim Osterhaus,,,Yes,258
+Jefferson,6,District Court of Appeal - Tim Osterhaus,,,Yes,247
+Jefferson,7,District Court of Appeal - Tim Osterhaus,,,Yes,261
+Jefferson,8,District Court of Appeal - Tim Osterhaus,,,Yes,355
+Jefferson,2,District Court of Appeal - Tim Osterhaus,,,Yes,177
+Jefferson,9,District Court of Appeal - Tim Osterhaus,,,Yes,403
+Jefferson,10,District Court of Appeal - Tim Osterhaus,,,Yes,345
+Jefferson,11,District Court of Appeal - Tim Osterhaus,,,Yes,395
+Jefferson,12,District Court of Appeal - Tim Osterhaus,,,Yes,275
+Jefferson,13,District Court of Appeal - Tim Osterhaus,,,Yes,67
+Jefferson,14,District Court of Appeal - Tim Osterhaus,,,Yes,41
+Jefferson,15,District Court of Appeal - Tim Osterhaus,,,Yes,301
+Jefferson,16,District Court of Appeal - Tim Osterhaus,,,Yes,30
+Jefferson,3,District Court of Appeal - Tim Osterhaus,,,Yes,115
+Jefferson,4,District Court of Appeal - Tim Osterhaus,,,Yes,363
+Jefferson,5,District Court of Appeal - Tim Osterhaus,,,Yes,297
+Jefferson,1,District Court of Appeal - Tim Osterhaus,,,No,162
+Jefferson,6,District Court of Appeal - Tim Osterhaus,,,No,157
+Jefferson,7,District Court of Appeal - Tim Osterhaus,,,No,201
+Jefferson,8,District Court of Appeal - Tim Osterhaus,,,No,234
+Jefferson,2,District Court of Appeal - Tim Osterhaus,,,No,84
+Jefferson,9,District Court of Appeal - Tim Osterhaus,,,No,207
+Jefferson,10,District Court of Appeal - Tim Osterhaus,,,No,240
+Jefferson,11,District Court of Appeal - Tim Osterhaus,,,No,201
+Jefferson,12,District Court of Appeal - Tim Osterhaus,,,No,176
+Jefferson,13,District Court of Appeal - Tim Osterhaus,,,No,34
+Jefferson,14,District Court of Appeal - Tim Osterhaus,,,No,54
+Jefferson,15,District Court of Appeal - Tim Osterhaus,,,No,142
+Jefferson,16,District Court of Appeal - Tim Osterhaus,,,No,32
+Jefferson,3,District Court of Appeal - Tim Osterhaus,,,No,76
+Jefferson,4,District Court of Appeal - Tim Osterhaus,,,No,165
+Jefferson,5,District Court of Appeal - Tim Osterhaus,,,No,306
+Jefferson,1,District Court of Appeal - Clay Roberts,,,Yes,248
+Jefferson,6,District Court of Appeal - Clay Roberts,,,Yes,252
+Jefferson,7,District Court of Appeal - Clay Roberts,,,Yes,267
+Jefferson,8,District Court of Appeal - Clay Roberts,,,Yes,334
+Jefferson,2,District Court of Appeal - Clay Roberts,,,Yes,160
+Jefferson,9,District Court of Appeal - Clay Roberts,,,Yes,399
+Jefferson,10,District Court of Appeal - Clay Roberts,,,Yes,328
+Jefferson,11,District Court of Appeal - Clay Roberts,,,Yes,378
+Jefferson,12,District Court of Appeal - Clay Roberts,,,Yes,266
+Jefferson,13,District Court of Appeal - Clay Roberts,,,Yes,66
+Jefferson,14,District Court of Appeal - Clay Roberts,,,Yes,45
+Jefferson,15,District Court of Appeal - Clay Roberts,,,Yes,277
+Jefferson,16,District Court of Appeal - Clay Roberts,,,Yes,32
+Jefferson,3,District Court of Appeal - Clay Roberts,,,Yes,114
+Jefferson,4,District Court of Appeal - Clay Roberts,,,Yes,338
+Jefferson,5,District Court of Appeal - Clay Roberts,,,Yes,301
+Jefferson,1,District Court of Appeal - Clay Roberts,,,No,174
+Jefferson,6,District Court of Appeal - Clay Roberts,,,No,154
+Jefferson,7,District Court of Appeal - Clay Roberts,,,No,195
+Jefferson,8,District Court of Appeal - Clay Roberts,,,No,265
+Jefferson,2,District Court of Appeal - Clay Roberts,,,No,99
+Jefferson,9,District Court of Appeal - Clay Roberts,,,No,209
+Jefferson,10,District Court of Appeal - Clay Roberts,,,No,256
+Jefferson,11,District Court of Appeal - Clay Roberts,,,No,226
+Jefferson,12,District Court of Appeal - Clay Roberts,,,No,189
+Jefferson,13,District Court of Appeal - Clay Roberts,,,No,35
+Jefferson,14,District Court of Appeal - Clay Roberts,,,No,51
+Jefferson,15,District Court of Appeal - Clay Roberts,,,No,166
+Jefferson,16,District Court of Appeal - Clay Roberts,,,No,31
+Jefferson,3,District Court of Appeal - Clay Roberts,,,No,77
+Jefferson,4,District Court of Appeal - Clay Roberts,,,No,193
+Jefferson,5,District Court of Appeal - Clay Roberts,,,No,301
+Jefferson,1,District Court of Appeal - Raymond Treadwell,,,Yes,267
+Jefferson,6,District Court of Appeal - Raymond Treadwell,,,Yes,249
+Jefferson,7,District Court of Appeal - Raymond Treadwell,,,Yes,275
+Jefferson,8,District Court of Appeal - Raymond Treadwell,,,Yes,348
+Jefferson,2,District Court of Appeal - Raymond Treadwell,,,Yes,177
+Jefferson,9,District Court of Appeal - Raymond Treadwell,,,Yes,392
+Jefferson,10,District Court of Appeal - Raymond Treadwell,,,Yes,351
+Jefferson,11,District Court of Appeal - Raymond Treadwell,,,Yes,408
+Jefferson,12,District Court of Appeal - Raymond Treadwell,,,Yes,276
+Jefferson,13,District Court of Appeal - Raymond Treadwell,,,Yes,72
+Jefferson,14,District Court of Appeal - Raymond Treadwell,,,Yes,47
+Jefferson,15,District Court of Appeal - Raymond Treadwell,,,Yes,296
+Jefferson,16,District Court of Appeal - Raymond Treadwell,,,Yes,28
+Jefferson,3,District Court of Appeal - Raymond Treadwell,,,Yes,111
+Jefferson,4,District Court of Appeal - Raymond Treadwell,,,Yes,357
+Jefferson,5,District Court of Appeal - Raymond Treadwell,,,Yes,303
+Jefferson,1,District Court of Appeal - Raymond Treadwell,,,No,150
+Jefferson,6,District Court of Appeal - Raymond Treadwell,,,No,154
+Jefferson,7,District Court of Appeal - Raymond Treadwell,,,No,182
+Jefferson,8,District Court of Appeal - Raymond Treadwell,,,No,247
+Jefferson,2,District Court of Appeal - Raymond Treadwell,,,No,80
+Jefferson,9,District Court of Appeal - Raymond Treadwell,,,No,214
+Jefferson,10,District Court of Appeal - Raymond Treadwell,,,No,233
+Jefferson,11,District Court of Appeal - Raymond Treadwell,,,No,192
+Jefferson,12,District Court of Appeal - Raymond Treadwell,,,No,177
+Jefferson,13,District Court of Appeal - Raymond Treadwell,,,No,26
+Jefferson,14,District Court of Appeal - Raymond Treadwell,,,No,49
+Jefferson,15,District Court of Appeal - Raymond Treadwell,,,No,136
+Jefferson,16,District Court of Appeal - Raymond Treadwell,,,No,35
+Jefferson,3,District Court of Appeal - Raymond Treadwell,,,No,79
+Jefferson,4,District Court of Appeal - Raymond Treadwell,,,No,173
+Jefferson,5,District Court of Appeal - Raymond Treadwell,,,No,286
+Jefferson,6,School Board Member - District 2,,,Jamia Bradley,214
+Jefferson,5,School Board Member - District 2,,,Jamia Bradley,398
+Jefferson,6,School Board Member - District 2,,,Donnie Burdick,186
+Jefferson,5,School Board Member - District 2,,,Donnie Burdick,217
+Jefferson,1,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,156
+Jefferson,6,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,162
+Jefferson,7,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,179
+Jefferson,8,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,252
+Jefferson,2,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,106
+Jefferson,9,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,249
+Jefferson,10,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,229
+Jefferson,11,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,239
+Jefferson,12,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,185
+Jefferson,13,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,46
+Jefferson,14,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,40
+Jefferson,15,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,186
+Jefferson,16,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,24
+Jefferson,3,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,71
+Jefferson,4,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,232
+Jefferson,5,"No. 1 Constitutional AmendmentArticle III, Section 19",,,Yes,233
+Jefferson,1,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,281
+Jefferson,6,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,259
+Jefferson,7,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,308
+Jefferson,8,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,383
+Jefferson,2,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,164
+Jefferson,9,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,392
+Jefferson,10,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,378
+Jefferson,11,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,402
+Jefferson,12,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,290
+Jefferson,13,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,62
+Jefferson,14,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,58
+Jefferson,15,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,287
+Jefferson,16,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,45
+Jefferson,3,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,124
+Jefferson,4,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,334
+Jefferson,5,"No. 1 Constitutional AmendmentArticle III, Section 19",,,No,377
+Jefferson,1,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,313
+Jefferson,6,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,272
+Jefferson,7,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,301
+Jefferson,8,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,386
+Jefferson,2,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,191
+Jefferson,9,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,392
+Jefferson,10,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,406
+Jefferson,11,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,453
+Jefferson,12,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,323
+Jefferson,13,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,79
+Jefferson,14,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,59
+Jefferson,15,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,342
+Jefferson,16,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,37
+Jefferson,3,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,116
+Jefferson,4,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,427
+Jefferson,5,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,Yes,321
+Jefferson,1,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,132
+Jefferson,6,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,154
+Jefferson,7,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,194
+Jefferson,8,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,253
+Jefferson,2,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,83
+Jefferson,9,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,252
+Jefferson,10,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,212
+Jefferson,11,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,194
+Jefferson,12,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,151
+Jefferson,13,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,31
+Jefferson,14,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,41
+Jefferson,15,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,136
+Jefferson,16,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,33
+Jefferson,3,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,76
+Jefferson,4,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,149
+Jefferson,5,"No. 2 Constitutional AmendmentArticle VII, Section 3Article XII",,,No,301
+Jefferson,1,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,285
+Jefferson,6,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,253
+Jefferson,7,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,285
+Jefferson,8,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,357
+Jefferson,2,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,181
+Jefferson,9,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,425
+Jefferson,10,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,382
+Jefferson,11,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,428
+Jefferson,12,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,307
+Jefferson,13,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,62
+Jefferson,14,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,50
+Jefferson,15,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,338
+Jefferson,16,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,45
+Jefferson,3,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,108
+Jefferson,4,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,374
+Jefferson,5,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,Yes,325
+Jefferson,1,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,161
+Jefferson,6,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,172
+Jefferson,7,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,212
+Jefferson,8,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,288
+Jefferson,2,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,93
+Jefferson,9,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,227
+Jefferson,10,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,239
+Jefferson,11,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,225
+Jefferson,12,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,172
+Jefferson,13,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,45
+Jefferson,14,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,51
+Jefferson,15,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,144
+Jefferson,16,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,25
+Jefferson,3,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,85
+Jefferson,4,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,212
+Jefferson,5,"No. 3 Constitutional AmendmentArticle VII, Sections 4, 6 and 9Article X",,,No,307
+Jefferson,6,City of Monticello Amendment 1,,,Yes,70
+Jefferson,7,City of Monticello Amendment 1,,,Yes,5
+Jefferson,8,City of Monticello Amendment 1,,,Yes,57
+Jefferson,2,City of Monticello Amendment 1,,,Yes,35
+Jefferson,9,City of Monticello Amendment 1,,,Yes,213
+Jefferson,5,City of Monticello Amendment 1,,,Yes,356
+Jefferson,6,City of Monticello Amendment 1,,,No,76
+Jefferson,7,City of Monticello Amendment 1,,,No,0
+Jefferson,8,City of Monticello Amendment 1,,,No,15
+Jefferson,2,City of Monticello Amendment 1,,,No,6
+Jefferson,9,City of Monticello Amendment 1,,,No,44
+Jefferson,5,City of Monticello Amendment 1,,,No,257
+Jefferson,6,City of Monticello Amendment 2,,,Yes,75
+Jefferson,7,City of Monticello Amendment 2,,,Yes,5
+Jefferson,8,City of Monticello Amendment 2,,,Yes,55
+Jefferson,2,City of Monticello Amendment 2,,,Yes,36
+Jefferson,9,City of Monticello Amendment 2,,,Yes,209
+Jefferson,5,City of Monticello Amendment 2,,,Yes,359
+Jefferson,6,City of Monticello Amendment 2,,,No,69
+Jefferson,7,City of Monticello Amendment 2,,,No,0
+Jefferson,8,City of Monticello Amendment 2,,,No,16
+Jefferson,2,City of Monticello Amendment 2,,,No,4
+Jefferson,9,City of Monticello Amendment 2,,,No,51
+Jefferson,5,City of Monticello Amendment 2,,,No,249
+Jefferson,6,City of Monticello Amendment 3,,,Yes,129
+Jefferson,7,City of Monticello Amendment 3,,,Yes,5
+Jefferson,8,City of Monticello Amendment 3,,,Yes,66
+Jefferson,2,City of Monticello Amendment 3,,,Yes,43
+Jefferson,9,City of Monticello Amendment 3,,,Yes,233
+Jefferson,5,City of Monticello Amendment 3,,,Yes,492
+Jefferson,6,City of Monticello Amendment 3,,,No,22
+Jefferson,7,City of Monticello Amendment 3,,,No,0
+Jefferson,8,City of Monticello Amendment 3,,,No,10
+Jefferson,2,City of Monticello Amendment 3,,,No,2
+Jefferson,9,City of Monticello Amendment 3,,,No,30
+Jefferson,5,City of Monticello Amendment 3,,,No,130

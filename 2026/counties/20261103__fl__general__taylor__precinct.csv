@@ -1,0 +1,547 @@
+county,precinct,office,district,party,candidate,votes
+Taylor,1-1st United Methodist Ch,U.S. Senate,,REP,Ashley Moody,308
+Taylor,10-Lakeside Bapt Church,U.S. Senate,,REP,Ashley Moody,265
+Taylor,11-Athena Baptist Church,U.S. Senate,,REP,Ashley Moody,247
+Taylor,12-Perry Shrine Bldg,U.S. Senate,,REP,Ashley Moody,245
+Taylor,13-Jerkins Bldg,U.S. Senate,,REP,Ashley Moody,239
+Taylor,14-Mt Carmel Bapt Church,U.S. Senate,,REP,Ashley Moody,877
+Taylor,2-Forest Capital Hall-Pct 2,U.S. Senate,,REP,Ashley Moody,711
+Taylor,3-Taylor Coastal Water & Sewer,U.S. Senate,,REP,Ashley Moody,401
+Taylor,4-Salem Baptist Church,U.S. Senate,,REP,Ashley Moody,77
+Taylor,5-Steinhatchee Comm Cntr,U.S. Senate,,REP,Ashley Moody,524
+Taylor,6-Shady Gr Comm Center,U.S. Senate,,REP,Ashley Moody,203
+Taylor,7-Boyd Methodist Church,U.S. Senate,,REP,Ashley Moody,719
+Taylor,8-New Home Baptist Church,U.S. Senate,,REP,Ashley Moody,277
+Taylor,9-Forest Capital Hall-Pct 9,U.S. Senate,,REP,Ashley Moody,218
+Taylor,1-1st United Methodist Ch,U.S. Senate,,DEM,Angie Nixon,195
+Taylor,10-Lakeside Bapt Church,U.S. Senate,,DEM,Angie Nixon,55
+Taylor,11-Athena Baptist Church,U.S. Senate,,DEM,Angie Nixon,18
+Taylor,12-Perry Shrine Bldg,U.S. Senate,,DEM,Angie Nixon,114
+Taylor,13-Jerkins Bldg,U.S. Senate,,DEM,Angie Nixon,621
+Taylor,14-Mt Carmel Bapt Church,U.S. Senate,,DEM,Angie Nixon,139
+Taylor,2-Forest Capital Hall-Pct 2,U.S. Senate,,DEM,Angie Nixon,98
+Taylor,3-Taylor Coastal Water & Sewer,U.S. Senate,,DEM,Angie Nixon,56
+Taylor,4-Salem Baptist Church,U.S. Senate,,DEM,Angie Nixon,12
+Taylor,5-Steinhatchee Comm Cntr,U.S. Senate,,DEM,Angie Nixon,76
+Taylor,6-Shady Gr Comm Center,U.S. Senate,,DEM,Angie Nixon,25
+Taylor,7-Boyd Methodist Church,U.S. Senate,,DEM,Angie Nixon,88
+Taylor,8-New Home Baptist Church,U.S. Senate,,DEM,Angie Nixon,81
+Taylor,9-Forest Capital Hall-Pct 9,U.S. Senate,,DEM,Angie Nixon,53
+Taylor,1-1st United Methodist Ch,U.S. Senate,,NPA,Neil J. Gillespie,7
+Taylor,10-Lakeside Bapt Church,U.S. Senate,,NPA,Neil J. Gillespie,7
+Taylor,11-Athena Baptist Church,U.S. Senate,,NPA,Neil J. Gillespie,4
+Taylor,12-Perry Shrine Bldg,U.S. Senate,,NPA,Neil J. Gillespie,3
+Taylor,13-Jerkins Bldg,U.S. Senate,,NPA,Neil J. Gillespie,6
+Taylor,14-Mt Carmel Bapt Church,U.S. Senate,,NPA,Neil J. Gillespie,2
+Taylor,2-Forest Capital Hall-Pct 2,U.S. Senate,,NPA,Neil J. Gillespie,8
+Taylor,3-Taylor Coastal Water & Sewer,U.S. Senate,,NPA,Neil J. Gillespie,4
+Taylor,4-Salem Baptist Church,U.S. Senate,,NPA,Neil J. Gillespie,0
+Taylor,5-Steinhatchee Comm Cntr,U.S. Senate,,NPA,Neil J. Gillespie,5
+Taylor,6-Shady Gr Comm Center,U.S. Senate,,NPA,Neil J. Gillespie,0
+Taylor,7-Boyd Methodist Church,U.S. Senate,,NPA,Neil J. Gillespie,4
+Taylor,8-New Home Baptist Church,U.S. Senate,,NPA,Neil J. Gillespie,2
+Taylor,9-Forest Capital Hall-Pct 9,U.S. Senate,,NPA,Neil J. Gillespie,0
+Taylor,1-1st United Methodist Ch,U.S. House,2,REP,Austin Rogers,301
+Taylor,10-Lakeside Bapt Church,U.S. House,2,REP,Austin Rogers,261
+Taylor,11-Athena Baptist Church,U.S. House,2,REP,Austin Rogers,245
+Taylor,12-Perry Shrine Bldg,U.S. House,2,REP,Austin Rogers,238
+Taylor,13-Jerkins Bldg,U.S. House,2,REP,Austin Rogers,234
+Taylor,14-Mt Carmel Bapt Church,U.S. House,2,REP,Austin Rogers,846
+Taylor,2-Forest Capital Hall-Pct 2,U.S. House,2,REP,Austin Rogers,697
+Taylor,3-Taylor Coastal Water & Sewer,U.S. House,2,REP,Austin Rogers,387
+Taylor,4-Salem Baptist Church,U.S. House,2,REP,Austin Rogers,74
+Taylor,5-Steinhatchee Comm Cntr,U.S. House,2,REP,Austin Rogers,521
+Taylor,6-Shady Gr Comm Center,U.S. House,2,REP,Austin Rogers,192
+Taylor,7-Boyd Methodist Church,U.S. House,2,REP,Austin Rogers,691
+Taylor,8-New Home Baptist Church,U.S. House,2,REP,Austin Rogers,269
+Taylor,9-Forest Capital Hall-Pct 9,U.S. House,2,REP,Austin Rogers,212
+Taylor,1-1st United Methodist Ch,U.S. House,2,DEM,Amanda Marie Green,205
+Taylor,10-Lakeside Bapt Church,U.S. House,2,DEM,Amanda Marie Green,63
+Taylor,11-Athena Baptist Church,U.S. House,2,DEM,Amanda Marie Green,21
+Taylor,12-Perry Shrine Bldg,U.S. House,2,DEM,Amanda Marie Green,123
+Taylor,13-Jerkins Bldg,U.S. House,2,DEM,Amanda Marie Green,623
+Taylor,14-Mt Carmel Bapt Church,U.S. House,2,DEM,Amanda Marie Green,168
+Taylor,2-Forest Capital Hall-Pct 2,U.S. House,2,DEM,Amanda Marie Green,114
+Taylor,3-Taylor Coastal Water & Sewer,U.S. House,2,DEM,Amanda Marie Green,68
+Taylor,4-Salem Baptist Church,U.S. House,2,DEM,Amanda Marie Green,12
+Taylor,5-Steinhatchee Comm Cntr,U.S. House,2,DEM,Amanda Marie Green,83
+Taylor,6-Shady Gr Comm Center,U.S. House,2,DEM,Amanda Marie Green,33
+Taylor,7-Boyd Methodist Church,U.S. House,2,DEM,Amanda Marie Green,114
+Taylor,8-New Home Baptist Church,U.S. House,2,DEM,Amanda Marie Green,86
+Taylor,9-Forest Capital Hall-Pct 9,U.S. House,2,DEM,Amanda Marie Green,59
+Taylor,1-1st United Methodist Ch,Governor,,REP,Donalds / Avila,304
+Taylor,10-Lakeside Bapt Church,Governor,,REP,Donalds / Avila,264
+Taylor,11-Athena Baptist Church,Governor,,REP,Donalds / Avila,244
+Taylor,12-Perry Shrine Bldg,Governor,,REP,Donalds / Avila,233
+Taylor,13-Jerkins Bldg,Governor,,REP,Donalds / Avila,226
+Taylor,14-Mt Carmel Bapt Church,Governor,,REP,Donalds / Avila,857
+Taylor,2-Forest Capital Hall-Pct 2,Governor,,REP,Donalds / Avila,695
+Taylor,3-Taylor Coastal Water & Sewer,Governor,,REP,Donalds / Avila,385
+Taylor,4-Salem Baptist Church,Governor,,REP,Donalds / Avila,75
+Taylor,5-Steinhatchee Comm Cntr,Governor,,REP,Donalds / Avila,520
+Taylor,6-Shady Gr Comm Center,Governor,,REP,Donalds / Avila,199
+Taylor,7-Boyd Methodist Church,Governor,,REP,Donalds / Avila,690
+Taylor,8-New Home Baptist Church,Governor,,REP,Donalds / Avila,273
+Taylor,9-Forest Capital Hall-Pct 9,Governor,,REP,Donalds / Avila,212
+Taylor,1-1st United Methodist Ch,Governor,,DEM,Jolly / Graham,194
+Taylor,10-Lakeside Bapt Church,Governor,,DEM,Jolly / Graham,56
+Taylor,11-Athena Baptist Church,Governor,,DEM,Jolly / Graham,19
+Taylor,12-Perry Shrine Bldg,Governor,,DEM,Jolly / Graham,119
+Taylor,13-Jerkins Bldg,Governor,,DEM,Jolly / Graham,612
+Taylor,14-Mt Carmel Bapt Church,Governor,,DEM,Jolly / Graham,148
+Taylor,2-Forest Capital Hall-Pct 2,Governor,,DEM,Jolly / Graham,106
+Taylor,3-Taylor Coastal Water & Sewer,Governor,,DEM,Jolly / Graham,66
+Taylor,4-Salem Baptist Church,Governor,,DEM,Jolly / Graham,11
+Taylor,5-Steinhatchee Comm Cntr,Governor,,DEM,Jolly / Graham,77
+Taylor,6-Shady Gr Comm Center,Governor,,DEM,Jolly / Graham,26
+Taylor,7-Boyd Methodist Church,Governor,,DEM,Jolly / Graham,102
+Taylor,8-New Home Baptist Church,Governor,,DEM,Jolly / Graham,82
+Taylor,9-Forest Capital Hall-Pct 9,Governor,,DEM,Jolly / Graham,54
+Taylor,1-1st United Methodist Ch,Governor,,LPF,Jewett / Skelly,2
+Taylor,10-Lakeside Bapt Church,Governor,,LPF,Jewett / Skelly,2
+Taylor,11-Athena Baptist Church,Governor,,LPF,Jewett / Skelly,3
+Taylor,12-Perry Shrine Bldg,Governor,,LPF,Jewett / Skelly,0
+Taylor,13-Jerkins Bldg,Governor,,LPF,Jewett / Skelly,4
+Taylor,14-Mt Carmel Bapt Church,Governor,,LPF,Jewett / Skelly,4
+Taylor,2-Forest Capital Hall-Pct 2,Governor,,LPF,Jewett / Skelly,2
+Taylor,3-Taylor Coastal Water & Sewer,Governor,,LPF,Jewett / Skelly,3
+Taylor,4-Salem Baptist Church,Governor,,LPF,Jewett / Skelly,1
+Taylor,5-Steinhatchee Comm Cntr,Governor,,LPF,Jewett / Skelly,1
+Taylor,6-Shady Gr Comm Center,Governor,,LPF,Jewett / Skelly,2
+Taylor,7-Boyd Methodist Church,Governor,,LPF,Jewett / Skelly,9
+Taylor,8-New Home Baptist Church,Governor,,LPF,Jewett / Skelly,0
+Taylor,9-Forest Capital Hall-Pct 9,Governor,,LPF,Jewett / Skelly,1
+Taylor,1-1st United Methodist Ch,Governor,,NPA,Burkett / Coto,1
+Taylor,10-Lakeside Bapt Church,Governor,,NPA,Burkett / Coto,1
+Taylor,11-Athena Baptist Church,Governor,,NPA,Burkett / Coto,0
+Taylor,12-Perry Shrine Bldg,Governor,,NPA,Burkett / Coto,1
+Taylor,13-Jerkins Bldg,Governor,,NPA,Burkett / Coto,2
+Taylor,14-Mt Carmel Bapt Church,Governor,,NPA,Burkett / Coto,2
+Taylor,2-Forest Capital Hall-Pct 2,Governor,,NPA,Burkett / Coto,2
+Taylor,3-Taylor Coastal Water & Sewer,Governor,,NPA,Burkett / Coto,1
+Taylor,4-Salem Baptist Church,Governor,,NPA,Burkett / Coto,0
+Taylor,5-Steinhatchee Comm Cntr,Governor,,NPA,Burkett / Coto,1
+Taylor,6-Shady Gr Comm Center,Governor,,NPA,Burkett / Coto,0
+Taylor,7-Boyd Methodist Church,Governor,,NPA,Burkett / Coto,3
+Taylor,8-New Home Baptist Church,Governor,,NPA,Burkett / Coto,0
+Taylor,9-Forest Capital Hall-Pct 9,Governor,,NPA,Burkett / Coto,0
+Taylor,1-1st United Methodist Ch,Governor,,NPA,Russo / Rodriguez,2
+Taylor,10-Lakeside Bapt Church,Governor,,NPA,Russo / Rodriguez,1
+Taylor,11-Athena Baptist Church,Governor,,NPA,Russo / Rodriguez,1
+Taylor,12-Perry Shrine Bldg,Governor,,NPA,Russo / Rodriguez,1
+Taylor,13-Jerkins Bldg,Governor,,NPA,Russo / Rodriguez,3
+Taylor,14-Mt Carmel Bapt Church,Governor,,NPA,Russo / Rodriguez,2
+Taylor,2-Forest Capital Hall-Pct 2,Governor,,NPA,Russo / Rodriguez,5
+Taylor,3-Taylor Coastal Water & Sewer,Governor,,NPA,Russo / Rodriguez,0
+Taylor,4-Salem Baptist Church,Governor,,NPA,Russo / Rodriguez,0
+Taylor,5-Steinhatchee Comm Cntr,Governor,,NPA,Russo / Rodriguez,1
+Taylor,6-Shady Gr Comm Center,Governor,,NPA,Russo / Rodriguez,0
+Taylor,7-Boyd Methodist Church,Governor,,NPA,Russo / Rodriguez,0
+Taylor,8-New Home Baptist Church,Governor,,NPA,Russo / Rodriguez,1
+Taylor,9-Forest Capital Hall-Pct 9,Governor,,NPA,Russo / Rodriguez,1
+Taylor,1-1st United Methodist Ch,Governor,,NPA,Dimanche / Rojas,1
+Taylor,10-Lakeside Bapt Church,Governor,,NPA,Dimanche / Rojas,0
+Taylor,11-Athena Baptist Church,Governor,,NPA,Dimanche / Rojas,0
+Taylor,12-Perry Shrine Bldg,Governor,,NPA,Dimanche / Rojas,0
+Taylor,13-Jerkins Bldg,Governor,,NPA,Dimanche / Rojas,1
+Taylor,14-Mt Carmel Bapt Church,Governor,,NPA,Dimanche / Rojas,0
+Taylor,2-Forest Capital Hall-Pct 2,Governor,,NPA,Dimanche / Rojas,1
+Taylor,3-Taylor Coastal Water & Sewer,Governor,,NPA,Dimanche / Rojas,0
+Taylor,4-Salem Baptist Church,Governor,,NPA,Dimanche / Rojas,0
+Taylor,5-Steinhatchee Comm Cntr,Governor,,NPA,Dimanche / Rojas,0
+Taylor,6-Shady Gr Comm Center,Governor,,NPA,Dimanche / Rojas,0
+Taylor,7-Boyd Methodist Church,Governor,,NPA,Dimanche / Rojas,0
+Taylor,8-New Home Baptist Church,Governor,,NPA,Dimanche / Rojas,0
+Taylor,9-Forest Capital Hall-Pct 9,Governor,,NPA,Dimanche / Rojas,0
+Taylor,1-1st United Methodist Ch,Governor,,NPA,Abrams / Van Vactor,1
+Taylor,10-Lakeside Bapt Church,Governor,,NPA,Abrams / Van Vactor,0
+Taylor,11-Athena Baptist Church,Governor,,NPA,Abrams / Van Vactor,2
+Taylor,12-Perry Shrine Bldg,Governor,,NPA,Abrams / Van Vactor,0
+Taylor,13-Jerkins Bldg,Governor,,NPA,Abrams / Van Vactor,1
+Taylor,14-Mt Carmel Bapt Church,Governor,,NPA,Abrams / Van Vactor,0
+Taylor,2-Forest Capital Hall-Pct 2,Governor,,NPA,Abrams / Van Vactor,1
+Taylor,3-Taylor Coastal Water & Sewer,Governor,,NPA,Abrams / Van Vactor,1
+Taylor,4-Salem Baptist Church,Governor,,NPA,Abrams / Van Vactor,1
+Taylor,5-Steinhatchee Comm Cntr,Governor,,NPA,Abrams / Van Vactor,1
+Taylor,6-Shady Gr Comm Center,Governor,,NPA,Abrams / Van Vactor,0
+Taylor,7-Boyd Methodist Church,Governor,,NPA,Abrams / Van Vactor,2
+Taylor,8-New Home Baptist Church,Governor,,NPA,Abrams / Van Vactor,0
+Taylor,9-Forest Capital Hall-Pct 9,Governor,,NPA,Abrams / Van Vactor,0
+Taylor,1-1st United Methodist Ch,Governor,,NPA,Datto / Santana,2
+Taylor,10-Lakeside Bapt Church,Governor,,NPA,Datto / Santana,1
+Taylor,11-Athena Baptist Church,Governor,,NPA,Datto / Santana,0
+Taylor,12-Perry Shrine Bldg,Governor,,NPA,Datto / Santana,1
+Taylor,13-Jerkins Bldg,Governor,,NPA,Datto / Santana,4
+Taylor,14-Mt Carmel Bapt Church,Governor,,NPA,Datto / Santana,0
+Taylor,2-Forest Capital Hall-Pct 2,Governor,,NPA,Datto / Santana,0
+Taylor,3-Taylor Coastal Water & Sewer,Governor,,NPA,Datto / Santana,0
+Taylor,4-Salem Baptist Church,Governor,,NPA,Datto / Santana,0
+Taylor,5-Steinhatchee Comm Cntr,Governor,,NPA,Datto / Santana,3
+Taylor,6-Shady Gr Comm Center,Governor,,NPA,Datto / Santana,0
+Taylor,7-Boyd Methodist Church,Governor,,NPA,Datto / Santana,0
+Taylor,8-New Home Baptist Church,Governor,,NPA,Datto / Santana,0
+Taylor,9-Forest Capital Hall-Pct 9,Governor,,NPA,Datto / Santana,1
+Taylor,1-1st United Methodist Ch,Attorney General,,REP,James Uthmeier,306
+Taylor,10-Lakeside Bapt Church,Attorney General,,REP,James Uthmeier,269
+Taylor,11-Athena Baptist Church,Attorney General,,REP,James Uthmeier,252
+Taylor,12-Perry Shrine Bldg,Attorney General,,REP,James Uthmeier,239
+Taylor,13-Jerkins Bldg,Attorney General,,REP,James Uthmeier,240
+Taylor,14-Mt Carmel Bapt Church,Attorney General,,REP,James Uthmeier,870
+Taylor,2-Forest Capital Hall-Pct 2,Attorney General,,REP,James Uthmeier,715
+Taylor,3-Taylor Coastal Water & Sewer,Attorney General,,REP,James Uthmeier,403
+Taylor,4-Salem Baptist Church,Attorney General,,REP,James Uthmeier,77
+Taylor,5-Steinhatchee Comm Cntr,Attorney General,,REP,James Uthmeier,537
+Taylor,6-Shady Gr Comm Center,Attorney General,,REP,James Uthmeier,204
+Taylor,7-Boyd Methodist Church,Attorney General,,REP,James Uthmeier,716
+Taylor,8-New Home Baptist Church,Attorney General,,REP,James Uthmeier,280
+Taylor,9-Forest Capital Hall-Pct 9,Attorney General,,REP,James Uthmeier,215
+Taylor,1-1st United Methodist Ch,Attorney General,,DEM,Jose Javier Rodriguez,200
+Taylor,10-Lakeside Bapt Church,Attorney General,,DEM,Jose Javier Rodriguez,56
+Taylor,11-Athena Baptist Church,Attorney General,,DEM,Jose Javier Rodriguez,17
+Taylor,12-Perry Shrine Bldg,Attorney General,,DEM,Jose Javier Rodriguez,120
+Taylor,13-Jerkins Bldg,Attorney General,,DEM,Jose Javier Rodriguez,615
+Taylor,14-Mt Carmel Bapt Church,Attorney General,,DEM,Jose Javier Rodriguez,144
+Taylor,2-Forest Capital Hall-Pct 2,Attorney General,,DEM,Jose Javier Rodriguez,102
+Taylor,3-Taylor Coastal Water & Sewer,Attorney General,,DEM,Jose Javier Rodriguez,54
+Taylor,4-Salem Baptist Church,Attorney General,,DEM,Jose Javier Rodriguez,11
+Taylor,5-Steinhatchee Comm Cntr,Attorney General,,DEM,Jose Javier Rodriguez,70
+Taylor,6-Shady Gr Comm Center,Attorney General,,DEM,Jose Javier Rodriguez,23
+Taylor,7-Boyd Methodist Church,Attorney General,,DEM,Jose Javier Rodriguez,89
+Taylor,8-New Home Baptist Church,Attorney General,,DEM,Jose Javier Rodriguez,75
+Taylor,9-Forest Capital Hall-Pct 9,Attorney General,,DEM,Jose Javier Rodriguez,56
+Taylor,1-1st United Methodist Ch,Chief Financial Officer,,REP,Blaise Ingoglia,308
+Taylor,10-Lakeside Bapt Church,Chief Financial Officer,,REP,Blaise Ingoglia,267
+Taylor,11-Athena Baptist Church,Chief Financial Officer,,REP,Blaise Ingoglia,248
+Taylor,12-Perry Shrine Bldg,Chief Financial Officer,,REP,Blaise Ingoglia,240
+Taylor,13-Jerkins Bldg,Chief Financial Officer,,REP,Blaise Ingoglia,229
+Taylor,14-Mt Carmel Bapt Church,Chief Financial Officer,,REP,Blaise Ingoglia,848
+Taylor,2-Forest Capital Hall-Pct 2,Chief Financial Officer,,REP,Blaise Ingoglia,702
+Taylor,3-Taylor Coastal Water & Sewer,Chief Financial Officer,,REP,Blaise Ingoglia,393
+Taylor,4-Salem Baptist Church,Chief Financial Officer,,REP,Blaise Ingoglia,77
+Taylor,5-Steinhatchee Comm Cntr,Chief Financial Officer,,REP,Blaise Ingoglia,523
+Taylor,6-Shady Gr Comm Center,Chief Financial Officer,,REP,Blaise Ingoglia,190
+Taylor,7-Boyd Methodist Church,Chief Financial Officer,,REP,Blaise Ingoglia,700
+Taylor,8-New Home Baptist Church,Chief Financial Officer,,REP,Blaise Ingoglia,268
+Taylor,9-Forest Capital Hall-Pct 9,Chief Financial Officer,,REP,Blaise Ingoglia,210
+Taylor,1-1st United Methodist Ch,Chief Financial Officer,,DEM,Annette Taddeo,196
+Taylor,10-Lakeside Bapt Church,Chief Financial Officer,,DEM,Annette Taddeo,58
+Taylor,11-Athena Baptist Church,Chief Financial Officer,,DEM,Annette Taddeo,20
+Taylor,12-Perry Shrine Bldg,Chief Financial Officer,,DEM,Annette Taddeo,116
+Taylor,13-Jerkins Bldg,Chief Financial Officer,,DEM,Annette Taddeo,626
+Taylor,14-Mt Carmel Bapt Church,Chief Financial Officer,,DEM,Annette Taddeo,162
+Taylor,2-Forest Capital Hall-Pct 2,Chief Financial Officer,,DEM,Annette Taddeo,109
+Taylor,3-Taylor Coastal Water & Sewer,Chief Financial Officer,,DEM,Annette Taddeo,58
+Taylor,4-Salem Baptist Church,Chief Financial Officer,,DEM,Annette Taddeo,11
+Taylor,5-Steinhatchee Comm Cntr,Chief Financial Officer,,DEM,Annette Taddeo,75
+Taylor,6-Shady Gr Comm Center,Chief Financial Officer,,DEM,Annette Taddeo,33
+Taylor,7-Boyd Methodist Church,Chief Financial Officer,,DEM,Annette Taddeo,97
+Taylor,8-New Home Baptist Church,Chief Financial Officer,,DEM,Annette Taddeo,83
+Taylor,9-Forest Capital Hall-Pct 9,Chief Financial Officer,,DEM,Annette Taddeo,59
+Taylor,1-1st United Methodist Ch,Commissioner of Agriculture,,REP,Wilton Simpson,311
+Taylor,10-Lakeside Bapt Church,Commissioner of Agriculture,,REP,Wilton Simpson,268
+Taylor,11-Athena Baptist Church,Commissioner of Agriculture,,REP,Wilton Simpson,250
+Taylor,12-Perry Shrine Bldg,Commissioner of Agriculture,,REP,Wilton Simpson,239
+Taylor,13-Jerkins Bldg,Commissioner of Agriculture,,REP,Wilton Simpson,235
+Taylor,14-Mt Carmel Bapt Church,Commissioner of Agriculture,,REP,Wilton Simpson,859
+Taylor,2-Forest Capital Hall-Pct 2,Commissioner of Agriculture,,REP,Wilton Simpson,703
+Taylor,3-Taylor Coastal Water & Sewer,Commissioner of Agriculture,,REP,Wilton Simpson,396
+Taylor,4-Salem Baptist Church,Commissioner of Agriculture,,REP,Wilton Simpson,77
+Taylor,5-Steinhatchee Comm Cntr,Commissioner of Agriculture,,REP,Wilton Simpson,530
+Taylor,6-Shady Gr Comm Center,Commissioner of Agriculture,,REP,Wilton Simpson,204
+Taylor,7-Boyd Methodist Church,Commissioner of Agriculture,,REP,Wilton Simpson,715
+Taylor,8-New Home Baptist Church,Commissioner of Agriculture,,REP,Wilton Simpson,272
+Taylor,9-Forest Capital Hall-Pct 9,Commissioner of Agriculture,,REP,Wilton Simpson,216
+Taylor,1-1st United Methodist Ch,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,192
+Taylor,10-Lakeside Bapt Church,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,58
+Taylor,11-Athena Baptist Church,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,19
+Taylor,12-Perry Shrine Bldg,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,116
+Taylor,13-Jerkins Bldg,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,620
+Taylor,14-Mt Carmel Bapt Church,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,149
+Taylor,2-Forest Capital Hall-Pct 2,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,105
+Taylor,3-Taylor Coastal Water & Sewer,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,59
+Taylor,4-Salem Baptist Church,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,11
+Taylor,5-Steinhatchee Comm Cntr,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,73
+Taylor,6-Shady Gr Comm Center,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,21
+Taylor,7-Boyd Methodist Church,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,90
+Taylor,8-New Home Baptist Church,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,80
+Taylor,9-Forest Capital Hall-Pct 9,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,55
+Taylor,1-1st United Methodist Ch,Justice of the Supreme Court - Muñiz,,,Yes,281
+Taylor,10-Lakeside Bapt Church,Justice of the Supreme Court - Muñiz,,,Yes,189
+Taylor,11-Athena Baptist Church,Justice of the Supreme Court - Muñiz,,,Yes,151
+Taylor,12-Perry Shrine Bldg,Justice of the Supreme Court - Muñiz,,,Yes,203
+Taylor,13-Jerkins Bldg,Justice of the Supreme Court - Muñiz,,,Yes,368
+Taylor,14-Mt Carmel Bapt Church,Justice of the Supreme Court - Muñiz,,,Yes,604
+Taylor,2-Forest Capital Hall-Pct 2,Justice of the Supreme Court - Muñiz,,,Yes,520
+Taylor,3-Taylor Coastal Water & Sewer,Justice of the Supreme Court - Muñiz,,,Yes,283
+Taylor,4-Salem Baptist Church,Justice of the Supreme Court - Muñiz,,,Yes,48
+Taylor,5-Steinhatchee Comm Cntr,Justice of the Supreme Court - Muñiz,,,Yes,378
+Taylor,6-Shady Gr Comm Center,Justice of the Supreme Court - Muñiz,,,Yes,146
+Taylor,7-Boyd Methodist Church,Justice of the Supreme Court - Muñiz,,,Yes,463
+Taylor,8-New Home Baptist Church,Justice of the Supreme Court - Muñiz,,,Yes,197
+Taylor,9-Forest Capital Hall-Pct 9,Justice of the Supreme Court - Muñiz,,,Yes,149
+Taylor,1-1st United Methodist Ch,Justice of the Supreme Court - Muñiz,,,No,193
+Taylor,10-Lakeside Bapt Church,Justice of the Supreme Court - Muñiz,,,No,125
+Taylor,11-Athena Baptist Church,Justice of the Supreme Court - Muñiz,,,No,95
+Taylor,12-Perry Shrine Bldg,Justice of the Supreme Court - Muñiz,,,No,140
+Taylor,13-Jerkins Bldg,Justice of the Supreme Court - Muñiz,,,No,429
+Taylor,14-Mt Carmel Bapt Church,Justice of the Supreme Court - Muñiz,,,No,325
+Taylor,2-Forest Capital Hall-Pct 2,Justice of the Supreme Court - Muñiz,,,No,238
+Taylor,3-Taylor Coastal Water & Sewer,Justice of the Supreme Court - Muñiz,,,No,131
+Taylor,4-Salem Baptist Church,Justice of the Supreme Court - Muñiz,,,No,29
+Taylor,5-Steinhatchee Comm Cntr,Justice of the Supreme Court - Muñiz,,,No,174
+Taylor,6-Shady Gr Comm Center,Justice of the Supreme Court - Muñiz,,,No,60
+Taylor,7-Boyd Methodist Church,Justice of the Supreme Court - Muñiz,,,No,283
+Taylor,8-New Home Baptist Church,Justice of the Supreme Court - Muñiz,,,No,131
+Taylor,9-Forest Capital Hall-Pct 9,Justice of the Supreme Court - Muñiz,,,No,114
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Lewis Jr.,,,Yes,315
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Lewis Jr.,,,Yes,193
+Taylor,11-Athena Baptist Church,District Court of Appeal - Lewis Jr.,,,Yes,145
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Lewis Jr.,,,Yes,211
+Taylor,13-Jerkins Bldg,District Court of Appeal - Lewis Jr.,,,Yes,414
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Lewis Jr.,,,Yes,586
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Lewis Jr.,,,Yes,502
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Lewis Jr.,,,Yes,294
+Taylor,4-Salem Baptist Church,District Court of Appeal - Lewis Jr.,,,Yes,50
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Lewis Jr.,,,Yes,367
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Lewis Jr.,,,Yes,130
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Lewis Jr.,,,Yes,465
+Taylor,8-New Home Baptist Church,District Court of Appeal - Lewis Jr.,,,Yes,206
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Lewis Jr.,,,Yes,164
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Lewis Jr.,,,No,165
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Lewis Jr.,,,No,121
+Taylor,11-Athena Baptist Church,District Court of Appeal - Lewis Jr.,,,No,105
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Lewis Jr.,,,No,133
+Taylor,13-Jerkins Bldg,District Court of Appeal - Lewis Jr.,,,No,383
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Lewis Jr.,,,No,341
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Lewis Jr.,,,No,240
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Lewis Jr.,,,No,122
+Taylor,4-Salem Baptist Church,District Court of Appeal - Lewis Jr.,,,No,25
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Lewis Jr.,,,No,177
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Lewis Jr.,,,No,72
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Lewis Jr.,,,No,287
+Taylor,8-New Home Baptist Church,District Court of Appeal - Lewis Jr.,,,No,127
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Lewis Jr.,,,No,102
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Nordby,,,Yes,295
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Nordby,,,Yes,192
+Taylor,11-Athena Baptist Church,District Court of Appeal - Nordby,,,Yes,150
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Nordby,,,Yes,216
+Taylor,13-Jerkins Bldg,District Court of Appeal - Nordby,,,Yes,371
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Nordby,,,Yes,612
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Nordby,,,Yes,511
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Nordby,,,Yes,296
+Taylor,4-Salem Baptist Church,District Court of Appeal - Nordby,,,Yes,50
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Nordby,,,Yes,373
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Nordby,,,Yes,140
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Nordby,,,Yes,467
+Taylor,8-New Home Baptist Church,District Court of Appeal - Nordby,,,Yes,209
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Nordby,,,Yes,164
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Nordby,,,No,175
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Nordby,,,No,118
+Taylor,11-Athena Baptist Church,District Court of Appeal - Nordby,,,No,96
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Nordby,,,No,122
+Taylor,13-Jerkins Bldg,District Court of Appeal - Nordby,,,No,418
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Nordby,,,No,299
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Nordby,,,No,220
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Nordby,,,No,107
+Taylor,4-Salem Baptist Church,District Court of Appeal - Nordby,,,No,22
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Nordby,,,No,160
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Nordby,,,No,57
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Nordby,,,No,266
+Taylor,8-New Home Baptist Church,District Court of Appeal - Nordby,,,No,119
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Nordby,,,No,97
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Osterhaus,,,Yes,279
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Osterhaus,,,Yes,185
+Taylor,11-Athena Baptist Church,District Court of Appeal - Osterhaus,,,Yes,159
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Osterhaus,,,Yes,202
+Taylor,13-Jerkins Bldg,District Court of Appeal - Osterhaus,,,Yes,341
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Osterhaus,,,Yes,594
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Osterhaus,,,Yes,509
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Osterhaus,,,Yes,297
+Taylor,4-Salem Baptist Church,District Court of Appeal - Osterhaus,,,Yes,48
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Osterhaus,,,Yes,365
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Osterhaus,,,Yes,135
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Osterhaus,,,Yes,458
+Taylor,8-New Home Baptist Church,District Court of Appeal - Osterhaus,,,Yes,202
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Osterhaus,,,Yes,161
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Osterhaus,,,No,192
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Osterhaus,,,No,122
+Taylor,11-Athena Baptist Church,District Court of Appeal - Osterhaus,,,No,89
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Osterhaus,,,No,137
+Taylor,13-Jerkins Bldg,District Court of Appeal - Osterhaus,,,No,439
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Osterhaus,,,No,311
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Osterhaus,,,No,220
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Osterhaus,,,No,113
+Taylor,4-Salem Baptist Church,District Court of Appeal - Osterhaus,,,No,25
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Osterhaus,,,No,164
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Osterhaus,,,No,62
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Osterhaus,,,No,283
+Taylor,8-New Home Baptist Church,District Court of Appeal - Osterhaus,,,No,127
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Osterhaus,,,No,98
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Roberts,,,Yes,287
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Roberts,,,Yes,199
+Taylor,11-Athena Baptist Church,District Court of Appeal - Roberts,,,Yes,150
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Roberts,,,Yes,196
+Taylor,13-Jerkins Bldg,District Court of Appeal - Roberts,,,Yes,348
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Roberts,,,Yes,578
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Roberts,,,Yes,499
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Roberts,,,Yes,278
+Taylor,4-Salem Baptist Church,District Court of Appeal - Roberts,,,Yes,48
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Roberts,,,Yes,359
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Roberts,,,Yes,124
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Roberts,,,Yes,441
+Taylor,8-New Home Baptist Church,District Court of Appeal - Roberts,,,Yes,204
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Roberts,,,Yes,152
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Roberts,,,No,187
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Roberts,,,No,111
+Taylor,11-Athena Baptist Church,District Court of Appeal - Roberts,,,No,96
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Roberts,,,No,142
+Taylor,13-Jerkins Bldg,District Court of Appeal - Roberts,,,No,433
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Roberts,,,No,321
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Roberts,,,No,226
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Roberts,,,No,128
+Taylor,4-Salem Baptist Church,District Court of Appeal - Roberts,,,No,26
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Roberts,,,No,163
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Roberts,,,No,72
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Roberts,,,No,297
+Taylor,8-New Home Baptist Church,District Court of Appeal - Roberts,,,No,122
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Roberts,,,No,109
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Treadwell,,,Yes,300
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Treadwell,,,Yes,197
+Taylor,11-Athena Baptist Church,District Court of Appeal - Treadwell,,,Yes,160
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Treadwell,,,Yes,215
+Taylor,13-Jerkins Bldg,District Court of Appeal - Treadwell,,,Yes,355
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Treadwell,,,Yes,607
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Treadwell,,,Yes,529
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Treadwell,,,Yes,301
+Taylor,4-Salem Baptist Church,District Court of Appeal - Treadwell,,,Yes,52
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Treadwell,,,Yes,379
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Treadwell,,,Yes,145
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Treadwell,,,Yes,476
+Taylor,8-New Home Baptist Church,District Court of Appeal - Treadwell,,,Yes,201
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Treadwell,,,Yes,171
+Taylor,1-1st United Methodist Ch,District Court of Appeal - Treadwell,,,No,177
+Taylor,10-Lakeside Bapt Church,District Court of Appeal - Treadwell,,,No,111
+Taylor,11-Athena Baptist Church,District Court of Appeal - Treadwell,,,No,86
+Taylor,12-Perry Shrine Bldg,District Court of Appeal - Treadwell,,,No,127
+Taylor,13-Jerkins Bldg,District Court of Appeal - Treadwell,,,No,423
+Taylor,14-Mt Carmel Bapt Church,District Court of Appeal - Treadwell,,,No,296
+Taylor,2-Forest Capital Hall-Pct 2,District Court of Appeal - Treadwell,,,No,207
+Taylor,3-Taylor Coastal Water & Sewer,District Court of Appeal - Treadwell,,,No,112
+Taylor,4-Salem Baptist Church,District Court of Appeal - Treadwell,,,No,23
+Taylor,5-Steinhatchee Comm Cntr,District Court of Appeal - Treadwell,,,No,156
+Taylor,6-Shady Gr Comm Center,District Court of Appeal - Treadwell,,,No,55
+Taylor,7-Boyd Methodist Church,District Court of Appeal - Treadwell,,,No,262
+Taylor,8-New Home Baptist Church,District Court of Appeal - Treadwell,,,No,126
+Taylor,9-Forest Capital Hall-Pct 9,District Court of Appeal - Treadwell,,,No,90
+Taylor,1-1st United Methodist Ch,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,184
+Taylor,10-Lakeside Bapt Church,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,139
+Taylor,11-Athena Baptist Church,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,99
+Taylor,12-Perry Shrine Bldg,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,163
+Taylor,13-Jerkins Bldg,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,299
+Taylor,14-Mt Carmel Bapt Church,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,421
+Taylor,2-Forest Capital Hall-Pct 2,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,329
+Taylor,3-Taylor Coastal Water & Sewer,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,196
+Taylor,4-Salem Baptist Church,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,30
+Taylor,5-Steinhatchee Comm Cntr,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,280
+Taylor,6-Shady Gr Comm Center,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,84
+Taylor,7-Boyd Methodist Church,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,293
+Taylor,8-New Home Baptist Church,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,149
+Taylor,9-Forest Capital Hall-Pct 9,"No. 1 Constitutional Amendment Article III, Section 19",,,Yes,86
+Taylor,1-1st United Methodist Ch,"No. 1 Constitutional Amendment Article III, Section 19",,,No,303
+Taylor,10-Lakeside Bapt Church,"No. 1 Constitutional Amendment Article III, Section 19",,,No,169
+Taylor,11-Athena Baptist Church,"No. 1 Constitutional Amendment Article III, Section 19",,,No,162
+Taylor,12-Perry Shrine Bldg,"No. 1 Constitutional Amendment Article III, Section 19",,,No,186
+Taylor,13-Jerkins Bldg,"No. 1 Constitutional Amendment Article III, Section 19",,,No,509
+Taylor,14-Mt Carmel Bapt Church,"No. 1 Constitutional Amendment Article III, Section 19",,,No,558
+Taylor,2-Forest Capital Hall-Pct 2,"No. 1 Constitutional Amendment Article III, Section 19",,,No,451
+Taylor,3-Taylor Coastal Water & Sewer,"No. 1 Constitutional Amendment Article III, Section 19",,,No,240
+Taylor,4-Salem Baptist Church,"No. 1 Constitutional Amendment Article III, Section 19",,,No,50
+Taylor,5-Steinhatchee Comm Cntr,"No. 1 Constitutional Amendment Article III, Section 19",,,No,292
+Taylor,6-Shady Gr Comm Center,"No. 1 Constitutional Amendment Article III, Section 19",,,No,131
+Taylor,7-Boyd Methodist Church,"No. 1 Constitutional Amendment Article III, Section 19",,,No,476
+Taylor,8-New Home Baptist Church,"No. 1 Constitutional Amendment Article III, Section 19",,,No,191
+Taylor,9-Forest Capital Hall-Pct 9,"No. 1 Constitutional Amendment Article III, Section 19",,,No,182
+Taylor,1-1st United Methodist Ch,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,293
+Taylor,10-Lakeside Bapt Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,214
+Taylor,11-Athena Baptist Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,203
+Taylor,12-Perry Shrine Bldg,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,224
+Taylor,13-Jerkins Bldg,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,388
+Taylor,14-Mt Carmel Bapt Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,701
+Taylor,2-Forest Capital Hall-Pct 2,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,569
+Taylor,3-Taylor Coastal Water & Sewer,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,324
+Taylor,4-Salem Baptist Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,68
+Taylor,5-Steinhatchee Comm Cntr,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,440
+Taylor,6-Shady Gr Comm Center,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,169
+Taylor,7-Boyd Methodist Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,571
+Taylor,8-New Home Baptist Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,215
+Taylor,9-Forest Capital Hall-Pct 9,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,Yes,175
+Taylor,1-1st United Methodist Ch,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,185
+Taylor,10-Lakeside Bapt Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,81
+Taylor,11-Athena Baptist Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,49
+Taylor,12-Perry Shrine Bldg,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,116
+Taylor,13-Jerkins Bldg,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,374
+Taylor,14-Mt Carmel Bapt Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,254
+Taylor,2-Forest Capital Hall-Pct 2,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,201
+Taylor,3-Taylor Coastal Water & Sewer,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,107
+Taylor,4-Salem Baptist Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,12
+Taylor,5-Steinhatchee Comm Cntr,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,103
+Taylor,6-Shady Gr Comm Center,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,47
+Taylor,7-Boyd Methodist Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,170
+Taylor,8-New Home Baptist Church,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,122
+Taylor,9-Forest Capital Hall-Pct 9,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,,No,82
+Taylor,1-1st United Methodist Ch,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,315
+Taylor,10-Lakeside Bapt Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,211
+Taylor,11-Athena Baptist Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,197
+Taylor,12-Perry Shrine Bldg,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,216
+Taylor,13-Jerkins Bldg,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,392
+Taylor,14-Mt Carmel Bapt Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,708
+Taylor,2-Forest Capital Hall-Pct 2,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,578
+Taylor,3-Taylor Coastal Water & Sewer,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,357
+Taylor,4-Salem Baptist Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,50
+Taylor,5-Steinhatchee Comm Cntr,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,459
+Taylor,6-Shady Gr Comm Center,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,174
+Taylor,7-Boyd Methodist Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,562
+Taylor,8-New Home Baptist Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,235
+Taylor,9-Forest Capital Hall-Pct 9,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,Yes,180
+Taylor,1-1st United Methodist Ch,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,179
+Taylor,10-Lakeside Bapt Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,104
+Taylor,11-Athena Baptist Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,57
+Taylor,12-Perry Shrine Bldg,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,133
+Taylor,13-Jerkins Bldg,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,424
+Taylor,14-Mt Carmel Bapt Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,289
+Taylor,2-Forest Capital Hall-Pct 2,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,221
+Taylor,3-Taylor Coastal Water & Sewer,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,88
+Taylor,4-Salem Baptist Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,35
+Taylor,5-Steinhatchee Comm Cntr,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,132
+Taylor,6-Shady Gr Comm Center,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,49
+Taylor,7-Boyd Methodist Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,217
+Taylor,8-New Home Baptist Church,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,115
+Taylor,9-Forest Capital Hall-Pct 9,"No. 3 Constitutional Amendment Article VII, Sections 4, 6, and 9 Article XI",,,No,84
+Taylor,1-1st United Methodist Ch,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,288
+Taylor,10-Lakeside Bapt Church,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,171
+Taylor,11-Athena Baptist Church,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,128
+Taylor,12-Perry Shrine Bldg,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,195
+Taylor,13-Jerkins Bldg,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,427
+Taylor,14-Mt Carmel Bapt Church,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,519
+Taylor,2-Forest Capital Hall-Pct 2,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,399
+Taylor,3-Taylor Coastal Water & Sewer,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,214
+Taylor,4-Salem Baptist Church,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,49
+Taylor,5-Steinhatchee Comm Cntr,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,342
+Taylor,6-Shady Gr Comm Center,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,116
+Taylor,7-Boyd Methodist Church,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,415
+Taylor,8-New Home Baptist Church,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,184
+Taylor,9-Forest Capital Hall-Pct 9,School Board Referendum - Continuation of 0.25 mills,,,Yes / Sí,141
+Taylor,1-1st United Methodist Ch,School Board Referendum - Continuation of 0.25 mills,,,No / No,199
+Taylor,10-Lakeside Bapt Church,School Board Referendum - Continuation of 0.25 mills,,,No / No,138
+Taylor,11-Athena Baptist Church,School Board Referendum - Continuation of 0.25 mills,,,No / No,126
+Taylor,12-Perry Shrine Bldg,School Board Referendum - Continuation of 0.25 mills,,,No / No,151
+Taylor,13-Jerkins Bldg,School Board Referendum - Continuation of 0.25 mills,,,No / No,356
+Taylor,14-Mt Carmel Bapt Church,School Board Referendum - Continuation of 0.25 mills,,,No / No,451
+Taylor,2-Forest Capital Hall-Pct 2,School Board Referendum - Continuation of 0.25 mills,,,No / No,371
+Taylor,3-Taylor Coastal Water & Sewer,School Board Referendum - Continuation of 0.25 mills,,,No / No,220
+Taylor,4-Salem Baptist Church,School Board Referendum - Continuation of 0.25 mills,,,No / No,31
+Taylor,5-Steinhatchee Comm Cntr,School Board Referendum - Continuation of 0.25 mills,,,No / No,220
+Taylor,6-Shady Gr Comm Center,School Board Referendum - Continuation of 0.25 mills,,,No / No,101
+Taylor,7-Boyd Methodist Church,School Board Referendum - Continuation of 0.25 mills,,,No / No,346
+Taylor,8-New Home Baptist Church,School Board Referendum - Continuation of 0.25 mills,,,No / No,156
+Taylor,9-Forest Capital Hall-Pct 9,School Board Referendum - Continuation of 0.25 mills,,,No / No,119

@@ -1,0 +1,462 @@
+county,precinct,office,district,party,candidate,votes
+Madison,1,U.S. Senate,,REP,Ashley Moody,829
+Madison,8,U.S. Senate,,REP,Ashley Moody,524
+Madison,9,U.S. Senate,,REP,Ashley Moody,71
+Madison,10,U.S. Senate,,REP,Ashley Moody,400
+Madison,11,U.S. Senate,,REP,Ashley Moody,103
+Madison,2,U.S. Senate,,REP,Ashley Moody,50
+Madison,3,U.S. Senate,,REP,Ashley Moody,271
+Madison,4,U.S. Senate,,REP,Ashley Moody,227
+Madison,5,U.S. Senate,,REP,Ashley Moody,1113
+Madison,6,U.S. Senate,,REP,Ashley Moody,129
+Madison,7,U.S. Senate,,REP,Ashley Moody,549
+Madison,1,U.S. Senate,,DEM,Angie Nixon,589
+Madison,8,U.S. Senate,,DEM,Angie Nixon,172
+Madison,9,U.S. Senate,,DEM,Angie Nixon,9
+Madison,10,U.S. Senate,,DEM,Angie Nixon,658
+Madison,11,U.S. Senate,,DEM,Angie Nixon,89
+Madison,2,U.S. Senate,,DEM,Angie Nixon,242
+Madison,3,U.S. Senate,,DEM,Angie Nixon,366
+Madison,4,U.S. Senate,,DEM,Angie Nixon,99
+Madison,5,U.S. Senate,,DEM,Angie Nixon,238
+Madison,6,U.S. Senate,,DEM,Angie Nixon,32
+Madison,7,U.S. Senate,,DEM,Angie Nixon,195
+Madison,1,U.S. Senate,,NPA,Neil J. Gillespie,16
+Madison,8,U.S. Senate,,NPA,Neil J. Gillespie,9
+Madison,9,U.S. Senate,,NPA,Neil J. Gillespie,1
+Madison,10,U.S. Senate,,NPA,Neil J. Gillespie,4
+Madison,11,U.S. Senate,,NPA,Neil J. Gillespie,0
+Madison,2,U.S. Senate,,NPA,Neil J. Gillespie,2
+Madison,3,U.S. Senate,,NPA,Neil J. Gillespie,4
+Madison,4,U.S. Senate,,NPA,Neil J. Gillespie,0
+Madison,5,U.S. Senate,,NPA,Neil J. Gillespie,7
+Madison,6,U.S. Senate,,NPA,Neil J. Gillespie,4
+Madison,7,U.S. Senate,,NPA,Neil J. Gillespie,6
+Madison,1,U.S. House,2,REP,Austin Rogers,804
+Madison,8,U.S. House,2,REP,Austin Rogers,512
+Madison,9,U.S. House,2,REP,Austin Rogers,70
+Madison,10,U.S. House,2,REP,Austin Rogers,383
+Madison,11,U.S. House,2,REP,Austin Rogers,103
+Madison,2,U.S. House,2,REP,Austin Rogers,53
+Madison,3,U.S. House,2,REP,Austin Rogers,249
+Madison,4,U.S. House,2,REP,Austin Rogers,219
+Madison,5,U.S. House,2,REP,Austin Rogers,1080
+Madison,6,U.S. House,2,REP,Austin Rogers,128
+Madison,7,U.S. House,2,REP,Austin Rogers,530
+Madison,1,U.S. House,2,DEM,Amanda Marie Green,617
+Madison,8,U.S. House,2,DEM,Amanda Marie Green,191
+Madison,9,U.S. House,2,DEM,Amanda Marie Green,11
+Madison,10,U.S. House,2,DEM,Amanda Marie Green,671
+Madison,11,U.S. House,2,DEM,Amanda Marie Green,87
+Madison,2,U.S. House,2,DEM,Amanda Marie Green,240
+Madison,3,U.S. House,2,DEM,Amanda Marie Green,390
+Madison,4,U.S. House,2,DEM,Amanda Marie Green,106
+Madison,5,U.S. House,2,DEM,Amanda Marie Green,273
+Madison,6,U.S. House,2,DEM,Amanda Marie Green,37
+Madison,7,U.S. House,2,DEM,Amanda Marie Green,211
+Madison,1,Governor,,REP,Donalds / Avila,830
+Madison,8,Governor,,REP,Donalds / Avila,507
+Madison,9,Governor,,REP,Donalds / Avila,70
+Madison,10,Governor,,REP,Donalds / Avila,405
+Madison,11,Governor,,REP,Donalds / Avila,104
+Madison,2,Governor,,REP,Donalds / Avila,49
+Madison,3,Governor,,REP,Donalds / Avila,259
+Madison,4,Governor,,REP,Donalds / Avila,223
+Madison,5,Governor,,REP,Donalds / Avila,1094
+Madison,6,Governor,,REP,Donalds / Avila,130
+Madison,7,Governor,,REP,Donalds / Avila,540
+Madison,1,Governor,,DEM,Jolly / Graham,583
+Madison,8,Governor,,DEM,Jolly / Graham,183
+Madison,9,Governor,,DEM,Jolly / Graham,10
+Madison,10,Governor,,DEM,Jolly / Graham,636
+Madison,11,Governor,,DEM,Jolly / Graham,88
+Madison,2,Governor,,DEM,Jolly / Graham,232
+Madison,3,Governor,,DEM,Jolly / Graham,374
+Madison,4,Governor,,DEM,Jolly / Graham,101
+Madison,5,Governor,,DEM,Jolly / Graham,245
+Madison,6,Governor,,DEM,Jolly / Graham,34
+Madison,7,Governor,,DEM,Jolly / Graham,193
+Madison,1,Governor,,LPF,Jewett / Skelly,2
+Madison,8,Governor,,LPF,Jewett / Skelly,5
+Madison,9,Governor,,LPF,Jewett / Skelly,0
+Madison,10,Governor,,LPF,Jewett / Skelly,2
+Madison,11,Governor,,LPF,Jewett / Skelly,0
+Madison,2,Governor,,LPF,Jewett / Skelly,3
+Madison,3,Governor,,LPF,Jewett / Skelly,3
+Madison,4,Governor,,LPF,Jewett / Skelly,0
+Madison,5,Governor,,LPF,Jewett / Skelly,6
+Madison,6,Governor,,LPF,Jewett / Skelly,1
+Madison,7,Governor,,LPF,Jewett / Skelly,8
+Madison,1,Governor,,NPA,Burkett / Coto,3
+Madison,8,Governor,,NPA,Burkett / Coto,2
+Madison,9,Governor,,NPA,Burkett / Coto,0
+Madison,10,Governor,,NPA,Burkett / Coto,3
+Madison,11,Governor,,NPA,Burkett / Coto,0
+Madison,2,Governor,,NPA,Burkett / Coto,0
+Madison,3,Governor,,NPA,Burkett / Coto,0
+Madison,4,Governor,,NPA,Burkett / Coto,0
+Madison,5,Governor,,NPA,Burkett / Coto,0
+Madison,6,Governor,,NPA,Burkett / Coto,0
+Madison,7,Governor,,NPA,Burkett / Coto,4
+Madison,1,Governor,,NPA,Russo / Rodriguez,4
+Madison,8,Governor,,NPA,Russo / Rodriguez,1
+Madison,9,Governor,,NPA,Russo / Rodriguez,0
+Madison,10,Governor,,NPA,Russo / Rodriguez,4
+Madison,11,Governor,,NPA,Russo / Rodriguez,0
+Madison,2,Governor,,NPA,Russo / Rodriguez,1
+Madison,3,Governor,,NPA,Russo / Rodriguez,1
+Madison,4,Governor,,NPA,Russo / Rodriguez,2
+Madison,5,Governor,,NPA,Russo / Rodriguez,3
+Madison,6,Governor,,NPA,Russo / Rodriguez,0
+Madison,7,Governor,,NPA,Russo / Rodriguez,0
+Madison,1,Governor,,NPA,Dimanche / Rojas,0
+Madison,8,Governor,,NPA,Dimanche / Rojas,1
+Madison,9,Governor,,NPA,Dimanche / Rojas,0
+Madison,10,Governor,,NPA,Dimanche / Rojas,0
+Madison,11,Governor,,NPA,Dimanche / Rojas,0
+Madison,2,Governor,,NPA,Dimanche / Rojas,1
+Madison,3,Governor,,NPA,Dimanche / Rojas,0
+Madison,4,Governor,,NPA,Dimanche / Rojas,0
+Madison,5,Governor,,NPA,Dimanche / Rojas,0
+Madison,6,Governor,,NPA,Dimanche / Rojas,0
+Madison,7,Governor,,NPA,Dimanche / Rojas,2
+Madison,1,Governor,,NPA,Abrams / Van Vactor,2
+Madison,8,Governor,,NPA,Abrams / Van Vactor,5
+Madison,9,Governor,,NPA,Abrams / Van Vactor,0
+Madison,10,Governor,,NPA,Abrams / Van Vactor,4
+Madison,11,Governor,,NPA,Abrams / Van Vactor,0
+Madison,2,Governor,,NPA,Abrams / Van Vactor,0
+Madison,3,Governor,,NPA,Abrams / Van Vactor,0
+Madison,4,Governor,,NPA,Abrams / Van Vactor,0
+Madison,5,Governor,,NPA,Abrams / Van Vactor,3
+Madison,6,Governor,,NPA,Abrams / Van Vactor,0
+Madison,7,Governor,,NPA,Abrams / Van Vactor,1
+Madison,1,Governor,,NPA,Datto / Santana,2
+Madison,8,Governor,,NPA,Datto / Santana,0
+Madison,9,Governor,,NPA,Datto / Santana,0
+Madison,10,Governor,,NPA,Datto / Santana,1
+Madison,11,Governor,,NPA,Datto / Santana,0
+Madison,2,Governor,,NPA,Datto / Santana,2
+Madison,3,Governor,,NPA,Datto / Santana,2
+Madison,4,Governor,,NPA,Datto / Santana,0
+Madison,5,Governor,,NPA,Datto / Santana,0
+Madison,6,Governor,,NPA,Datto / Santana,0
+Madison,7,Governor,,NPA,Datto / Santana,0
+Madison,1,Governor,,,Write-in,4
+Madison,8,Governor,,,Write-in,1
+Madison,9,Governor,,,Write-in,1
+Madison,10,Governor,,,Write-in,2
+Madison,11,Governor,,,Write-in,0
+Madison,2,Governor,,,Write-in,0
+Madison,3,Governor,,,Write-in,0
+Madison,4,Governor,,,Write-in,0
+Madison,5,Governor,,,Write-in,3
+Madison,6,Governor,,,Write-in,0
+Madison,7,Governor,,,Write-in,2
+Madison,1,Attorney General,,REP,James Uthmeier,831
+Madison,8,Attorney General,,REP,James Uthmeier,511
+Madison,9,Attorney General,,REP,James Uthmeier,66
+Madison,10,Attorney General,,REP,James Uthmeier,397
+Madison,11,Attorney General,,REP,James Uthmeier,105
+Madison,2,Attorney General,,REP,James Uthmeier,53
+Madison,3,Attorney General,,REP,James Uthmeier,270
+Madison,4,Attorney General,,REP,James Uthmeier,224
+Madison,5,Attorney General,,REP,James Uthmeier,1080
+Madison,6,Attorney General,,REP,James Uthmeier,126
+Madison,7,Attorney General,,REP,James Uthmeier,544
+Madison,1,Attorney General,,DEM,Jose Javier Rodriguez,566
+Madison,8,Attorney General,,DEM,Jose Javier Rodriguez,177
+Madison,9,Attorney General,,DEM,Jose Javier Rodriguez,10
+Madison,10,Attorney General,,DEM,Jose Javier Rodriguez,633
+Madison,11,Attorney General,,DEM,Jose Javier Rodriguez,86
+Madison,2,Attorney General,,DEM,Jose Javier Rodriguez,228
+Madison,3,Attorney General,,DEM,Jose Javier Rodriguez,349
+Madison,4,Attorney General,,DEM,Jose Javier Rodriguez,93
+Madison,5,Attorney General,,DEM,Jose Javier Rodriguez,231
+Madison,6,Attorney General,,DEM,Jose Javier Rodriguez,29
+Madison,7,Attorney General,,DEM,Jose Javier Rodriguez,185
+Madison,1,Chief Financial Officer,,REP,Blaise Ingoglia,826
+Madison,8,Chief Financial Officer,,REP,Blaise Ingoglia,519
+Madison,9,Chief Financial Officer,,REP,Blaise Ingoglia,71
+Madison,10,Chief Financial Officer,,REP,Blaise Ingoglia,392
+Madison,11,Chief Financial Officer,,REP,Blaise Ingoglia,100
+Madison,2,Chief Financial Officer,,REP,Blaise Ingoglia,52
+Madison,3,Chief Financial Officer,,REP,Blaise Ingoglia,259
+Madison,4,Chief Financial Officer,,REP,Blaise Ingoglia,222
+Madison,5,Chief Financial Officer,,REP,Blaise Ingoglia,1092
+Madison,6,Chief Financial Officer,,REP,Blaise Ingoglia,134
+Madison,7,Chief Financial Officer,,REP,Blaise Ingoglia,545
+Madison,1,Chief Financial Officer,,DEM,Annette Taddeo,596
+Madison,8,Chief Financial Officer,,DEM,Annette Taddeo,184
+Madison,9,Chief Financial Officer,,DEM,Annette Taddeo,11
+Madison,10,Chief Financial Officer,,DEM,Annette Taddeo,660
+Madison,11,Chief Financial Officer,,DEM,Annette Taddeo,94
+Madison,2,Chief Financial Officer,,DEM,Annette Taddeo,239
+Madison,3,Chief Financial Officer,,DEM,Annette Taddeo,372
+Madison,4,Chief Financial Officer,,DEM,Annette Taddeo,100
+Madison,5,Chief Financial Officer,,DEM,Annette Taddeo,248
+Madison,6,Chief Financial Officer,,DEM,Annette Taddeo,31
+Madison,7,Chief Financial Officer,,DEM,Annette Taddeo,194
+Madison,1,Commissioner of Agriculture,,REP,Wilton Simpson,842
+Madison,8,Commissioner of Agriculture,,REP,Wilton Simpson,520
+Madison,9,Commissioner of Agriculture,,REP,Wilton Simpson,69
+Madison,10,Commissioner of Agriculture,,REP,Wilton Simpson,408
+Madison,11,Commissioner of Agriculture,,REP,Wilton Simpson,106
+Madison,2,Commissioner of Agriculture,,REP,Wilton Simpson,57
+Madison,3,Commissioner of Agriculture,,REP,Wilton Simpson,270
+Madison,4,Commissioner of Agriculture,,REP,Wilton Simpson,223
+Madison,5,Commissioner of Agriculture,,REP,Wilton Simpson,1102
+Madison,6,Commissioner of Agriculture,,REP,Wilton Simpson,130
+Madison,7,Commissioner of Agriculture,,REP,Wilton Simpson,541
+Madison,1,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,578
+Madison,8,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,176
+Madison,9,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,12
+Madison,10,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,640
+Madison,11,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,90
+Madison,2,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,233
+Madison,3,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,360
+Madison,4,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,98
+Madison,5,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,242
+Madison,6,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,35
+Madison,7,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,194
+Madison,1,Commissioner of Agriculture,,,Write-in,4
+Madison,8,Commissioner of Agriculture,,,Write-in,5
+Madison,9,Commissioner of Agriculture,,,Write-in,0
+Madison,10,Commissioner of Agriculture,,,Write-in,4
+Madison,11,Commissioner of Agriculture,,,Write-in,0
+Madison,2,Commissioner of Agriculture,,,Write-in,0
+Madison,3,Commissioner of Agriculture,,,Write-in,0
+Madison,4,Commissioner of Agriculture,,,Write-in,0
+Madison,5,Commissioner of Agriculture,,,Write-in,3
+Madison,6,Commissioner of Agriculture,,,Write-in,0
+Madison,7,Commissioner of Agriculture,,,Write-in,4
+Madison,1,"State House Representative, District 9",,REP,Tracy Robinson,622
+Madison,8,"State House Representative, District 9",,REP,Tracy Robinson,389
+Madison,9,"State House Representative, District 9",,REP,Tracy Robinson,52
+Madison,10,"State House Representative, District 9",,REP,Tracy Robinson,322
+Madison,11,"State House Representative, District 9",,REP,Tracy Robinson,73
+Madison,2,"State House Representative, District 9",,REP,Tracy Robinson,63
+Madison,3,"State House Representative, District 9",,REP,Tracy Robinson,195
+Madison,4,"State House Representative, District 9",,REP,Tracy Robinson,190
+Madison,5,"State House Representative, District 9",,REP,Tracy Robinson,903
+Madison,6,"State House Representative, District 9",,REP,Tracy Robinson,99
+Madison,7,"State House Representative, District 9",,REP,Tracy Robinson,438
+Madison,1,"State House Representative, District 9",,DEM,Allison Tant,785
+Madison,8,"State House Representative, District 9",,DEM,Allison Tant,308
+Madison,9,"State House Representative, District 9",,DEM,Allison Tant,27
+Madison,10,"State House Representative, District 9",,DEM,Allison Tant,729
+Madison,11,"State House Representative, District 9",,DEM,Allison Tant,118
+Madison,2,"State House Representative, District 9",,DEM,Allison Tant,224
+Madison,3,"State House Representative, District 9",,DEM,Allison Tant,433
+Madison,4,"State House Representative, District 9",,DEM,Allison Tant,132
+Madison,5,"State House Representative, District 9",,DEM,Allison Tant,441
+Madison,6,"State House Representative, District 9",,DEM,Allison Tant,66
+Madison,7,"State House Representative, District 9",,DEM,Allison Tant,294
+Madison,10,County Commissioner District 4,,REP,DeWayne O'Quinn,414
+Madison,4,County Commissioner District 4,,REP,DeWayne O'Quinn,224
+Madison,10,County Commissioner District 4,,DEM,Alfred Martin,636
+Madison,4,County Commissioner District 4,,DEM,Alfred Martin,100
+Madison,1,Justice of the Supreme Court-Muniz,,,Yes,754
+Madison,8,Justice of the Supreme Court-Muniz,,,Yes,427
+Madison,9,Justice of the Supreme Court-Muniz,,,Yes,54
+Madison,10,Justice of the Supreme Court-Muniz,,,Yes,482
+Madison,11,Justice of the Supreme Court-Muniz,,,Yes,87
+Madison,2,Justice of the Supreme Court-Muniz,,,Yes,114
+Madison,3,Justice of the Supreme Court-Muniz,,,Yes,323
+Madison,4,Justice of the Supreme Court-Muniz,,,Yes,203
+Madison,5,Justice of the Supreme Court-Muniz,,,Yes,841
+Madison,6,Justice of the Supreme Court-Muniz,,,Yes,87
+Madison,7,Justice of the Supreme Court-Muniz,,,Yes,425
+Madison,1,Justice of the Supreme Court-Muniz,,,No,563
+Madison,8,Justice of the Supreme Court-Muniz,,,No,227
+Madison,9,Justice of the Supreme Court-Muniz,,,No,22
+Madison,10,Justice of the Supreme Court-Muniz,,,No,514
+Madison,11,Justice of the Supreme Court-Muniz,,,No,95
+Madison,2,Justice of the Supreme Court-Muniz,,,No,165
+Madison,3,Justice of the Supreme Court-Muniz,,,No,271
+Madison,4,Justice of the Supreme Court-Muniz,,,No,95
+Madison,5,Justice of the Supreme Court-Muniz,,,No,403
+Madison,6,Justice of the Supreme Court-Muniz,,,No,59
+Madison,7,Justice of the Supreme Court-Muniz,,,No,264
+Madison,1,First District Court of Appeal-Lewis,,,Yes,766
+Madison,8,First District Court of Appeal-Lewis,,,Yes,419
+Madison,9,First District Court of Appeal-Lewis,,,Yes,50
+Madison,10,First District Court of Appeal-Lewis,,,Yes,518
+Madison,11,First District Court of Appeal-Lewis,,,Yes,95
+Madison,2,First District Court of Appeal-Lewis,,,Yes,132
+Madison,3,First District Court of Appeal-Lewis,,,Yes,342
+Madison,4,First District Court of Appeal-Lewis,,,Yes,213
+Madison,5,First District Court of Appeal-Lewis,,,Yes,788
+Madison,6,First District Court of Appeal-Lewis,,,Yes,88
+Madison,7,First District Court of Appeal-Lewis,,,Yes,430
+Madison,1,First District Court of Appeal-Lewis,,,No,551
+Madison,8,First District Court of Appeal-Lewis,,,No,237
+Madison,9,First District Court of Appeal-Lewis,,,No,26
+Madison,10,First District Court of Appeal-Lewis,,,No,482
+Madison,11,First District Court of Appeal-Lewis,,,No,87
+Madison,2,First District Court of Appeal-Lewis,,,No,153
+Madison,3,First District Court of Appeal-Lewis,,,No,260
+Madison,4,First District Court of Appeal-Lewis,,,No,82
+Madison,5,First District Court of Appeal-Lewis,,,No,444
+Madison,6,First District Court of Appeal-Lewis,,,No,61
+Madison,7,First District Court of Appeal-Lewis,,,No,257
+Madison,1,First District Court of Appeal-Nordby,,,Yes,766
+Madison,8,First District Court of Appeal-Nordby,,,Yes,422
+Madison,9,First District Court of Appeal-Nordby,,,Yes,54
+Madison,10,First District Court of Appeal-Nordby,,,Yes,498
+Madison,11,First District Court of Appeal-Nordby,,,Yes,83
+Madison,2,First District Court of Appeal-Nordby,,,Yes,124
+Madison,3,First District Court of Appeal-Nordby,,,Yes,338
+Madison,4,First District Court of Appeal-Nordby,,,Yes,212
+Madison,5,First District Court of Appeal-Nordby,,,Yes,830
+Madison,6,First District Court of Appeal-Nordby,,,Yes,92
+Madison,7,First District Court of Appeal-Nordby,,,Yes,439
+Madison,1,First District Court of Appeal-Nordby,,,No,540
+Madison,8,First District Court of Appeal-Nordby,,,No,229
+Madison,9,First District Court of Appeal-Nordby,,,No,22
+Madison,10,First District Court of Appeal-Nordby,,,No,498
+Madison,11,First District Court of Appeal-Nordby,,,No,96
+Madison,2,First District Court of Appeal-Nordby,,,No,158
+Madison,3,First District Court of Appeal-Nordby,,,No,261
+Madison,4,First District Court of Appeal-Nordby,,,No,81
+Madison,5,First District Court of Appeal-Nordby,,,No,403
+Madison,6,First District Court of Appeal-Nordby,,,No,56
+Madison,7,First District Court of Appeal-Nordby,,,No,244
+Madison,1,First District Court of Appeal-Osterhaus,,,Yes,745
+Madison,8,First District Court of Appeal-Osterhaus,,,Yes,411
+Madison,9,First District Court of Appeal-Osterhaus,,,Yes,52
+Madison,10,First District Court of Appeal-Osterhaus,,,Yes,480
+Madison,11,First District Court of Appeal-Osterhaus,,,Yes,83
+Madison,2,First District Court of Appeal-Osterhaus,,,Yes,109
+Madison,3,First District Court of Appeal-Osterhaus,,,Yes,328
+Madison,4,First District Court of Appeal-Osterhaus,,,Yes,210
+Madison,5,First District Court of Appeal-Osterhaus,,,Yes,816
+Madison,6,First District Court of Appeal-Osterhaus,,,Yes,92
+Madison,7,First District Court of Appeal-Osterhaus,,,Yes,434
+Madison,1,First District Court of Appeal-Osterhaus,,,No,557
+Madison,8,First District Court of Appeal-Osterhaus,,,No,237
+Madison,9,First District Court of Appeal-Osterhaus,,,No,23
+Madison,10,First District Court of Appeal-Osterhaus,,,No,513
+Madison,11,First District Court of Appeal-Osterhaus,,,No,94
+Madison,2,First District Court of Appeal-Osterhaus,,,No,172
+Madison,3,First District Court of Appeal-Osterhaus,,,No,269
+Madison,4,First District Court of Appeal-Osterhaus,,,No,86
+Madison,5,First District Court of Appeal-Osterhaus,,,No,409
+Madison,6,First District Court of Appeal-Osterhaus,,,No,57
+Madison,7,First District Court of Appeal-Osterhaus,,,No,249
+Madison,1,First District Court of Appeal-Roberts,,,Yes,741
+Madison,8,First District Court of Appeal-Roberts,,,Yes,410
+Madison,9,First District Court of Appeal-Roberts,,,Yes,46
+Madison,10,First District Court of Appeal-Roberts,,,Yes,508
+Madison,11,First District Court of Appeal-Roberts,,,Yes,91
+Madison,2,First District Court of Appeal-Roberts,,,Yes,121
+Madison,3,First District Court of Appeal-Roberts,,,Yes,323
+Madison,4,First District Court of Appeal-Roberts,,,Yes,205
+Madison,5,First District Court of Appeal-Roberts,,,Yes,783
+Madison,6,First District Court of Appeal-Roberts,,,Yes,90
+Madison,7,First District Court of Appeal-Roberts,,,Yes,418
+Madison,1,First District Court of Appeal-Roberts,,,No,564
+Madison,8,First District Court of Appeal-Roberts,,,No,236
+Madison,9,First District Court of Appeal-Roberts,,,No,31
+Madison,10,First District Court of Appeal-Roberts,,,No,485
+Madison,11,First District Court of Appeal-Roberts,,,No,88
+Madison,2,First District Court of Appeal-Roberts,,,No,158
+Madison,3,First District Court of Appeal-Roberts,,,No,275
+Madison,4,First District Court of Appeal-Roberts,,,No,90
+Madison,5,First District Court of Appeal-Roberts,,,No,441
+Madison,6,First District Court of Appeal-Roberts,,,No,59
+Madison,7,First District Court of Appeal-Roberts,,,No,266
+Madison,1,First District Court of Appeal-Treadwell,,,Yes,765
+Madison,8,First District Court of Appeal-Treadwell,,,Yes,423
+Madison,9,First District Court of Appeal-Treadwell,,,Yes,52
+Madison,10,First District Court of Appeal-Treadwell,,,Yes,496
+Madison,11,First District Court of Appeal-Treadwell,,,Yes,88
+Madison,2,First District Court of Appeal-Treadwell,,,Yes,121
+Madison,3,First District Court of Appeal-Treadwell,,,Yes,333
+Madison,4,First District Court of Appeal-Treadwell,,,Yes,213
+Madison,5,First District Court of Appeal-Treadwell,,,Yes,826
+Madison,6,First District Court of Appeal-Treadwell,,,Yes,95
+Madison,7,First District Court of Appeal-Treadwell,,,Yes,440
+Madison,1,First District Court of Appeal-Treadwell,,,No,541
+Madison,8,First District Court of Appeal-Treadwell,,,No,222
+Madison,9,First District Court of Appeal-Treadwell,,,No,23
+Madison,10,First District Court of Appeal-Treadwell,,,No,495
+Madison,11,First District Court of Appeal-Treadwell,,,No,92
+Madison,2,First District Court of Appeal-Treadwell,,,No,158
+Madison,3,First District Court of Appeal-Treadwell,,,No,265
+Madison,4,First District Court of Appeal-Treadwell,,,No,82
+Madison,5,First District Court of Appeal-Treadwell,,,No,399
+Madison,6,First District Court of Appeal-Treadwell,,,No,54
+Madison,7,First District Court of Appeal-Treadwell,,,No,239
+Madison,11,"School Board, Dist. 5 (NOP)",,,Mike Maurice,116
+Madison,5,"School Board, Dist. 5 (NOP)",,,Mike Maurice,859
+Madison,11,"School Board, Dist. 5 (NOP)",,,Jonathan L. Mazzella,68
+Madison,5,"School Board, Dist. 5 (NOP)",,,Jonathan L. Mazzella,394
+Madison,1,No. 1 Constitutional Amendment,,,Yes,602
+Madison,8,No. 1 Constitutional Amendment,,,Yes,310
+Madison,9,No. 1 Constitutional Amendment,,,Yes,35
+Madison,10,No. 1 Constitutional Amendment,,,Yes,413
+Madison,11,No. 1 Constitutional Amendment,,,Yes,68
+Madison,2,No. 1 Constitutional Amendment,,,Yes,108
+Madison,3,No. 1 Constitutional Amendment,,,Yes,279
+Madison,4,No. 1 Constitutional Amendment,,,Yes,126
+Madison,5,No. 1 Constitutional Amendment,,,Yes,616
+Madison,6,No. 1 Constitutional Amendment,,,Yes,72
+Madison,7,No. 1 Constitutional Amendment,,,Yes,323
+Madison,1,No. 1 Constitutional Amendment,,,No,774
+Madison,8,No. 1 Constitutional Amendment,,,No,377
+Madison,9,No. 1 Constitutional Amendment,,,No,44
+Madison,10,No. 1 Constitutional Amendment,,,No,606
+Madison,11,No. 1 Constitutional Amendment,,,No,122
+Madison,2,No. 1 Constitutional Amendment,,,No,174
+Madison,3,No. 1 Constitutional Amendment,,,No,340
+Madison,4,No. 1 Constitutional Amendment,,,No,184
+Madison,5,No. 1 Constitutional Amendment,,,No,681
+Madison,6,No. 1 Constitutional Amendment,,,No,81
+Madison,7,No. 1 Constitutional Amendment,,,No,393
+Madison,1,No. 2 Constitutional Amendment,,,Yes,891
+Madison,8,No. 2 Constitutional Amendment,,,Yes,502
+Madison,9,No. 2 Constitutional Amendment,,,Yes,63
+Madison,10,No. 2 Constitutional Amendment,,,Yes,576
+Madison,11,No. 2 Constitutional Amendment,,,Yes,127
+Madison,2,No. 2 Constitutional Amendment,,,Yes,129
+Madison,3,No. 2 Constitutional Amendment,,,Yes,363
+Madison,4,No. 2 Constitutional Amendment,,,Yes,244
+Madison,5,No. 2 Constitutional Amendment,,,Yes,1047
+Madison,6,No. 2 Constitutional Amendment,,,Yes,129
+Madison,7,No. 2 Constitutional Amendment,,,Yes,558
+Madison,1,No. 2 Constitutional Amendment,,,No,492
+Madison,8,No. 2 Constitutional Amendment,,,No,191
+Madison,9,No. 2 Constitutional Amendment,,,No,17
+Madison,10,No. 2 Constitutional Amendment,,,No,441
+Madison,11,No. 2 Constitutional Amendment,,,No,67
+Madison,2,No. 2 Constitutional Amendment,,,No,153
+Madison,3,No. 2 Constitutional Amendment,,,No,262
+Madison,4,No. 2 Constitutional Amendment,,,No,71
+Madison,5,No. 2 Constitutional Amendment,,,No,265
+Madison,6,No. 2 Constitutional Amendment,,,No,33
+Madison,7,No. 2 Constitutional Amendment,,,No,172
+Madison,1,No. 3 Constitutional Amendment,,,Yes,824
+Madison,8,No. 3 Constitutional Amendment,,,Yes,452
+Madison,9,No. 3 Constitutional Amendment,,,Yes,62
+Madison,10,No. 3 Constitutional Amendment,,,Yes,549
+Madison,11,No. 3 Constitutional Amendment,,,Yes,117
+Madison,2,No. 3 Constitutional Amendment,,,Yes,123
+Madison,3,No. 3 Constitutional Amendment,,,Yes,334
+Madison,4,No. 3 Constitutional Amendment,,,Yes,227
+Madison,5,No. 3 Constitutional Amendment,,,Yes,1011
+Madison,6,No. 3 Constitutional Amendment,,,Yes,119
+Madison,7,No. 3 Constitutional Amendment,,,Yes,510
+Madison,1,No. 3 Constitutional Amendment,,,No,563
+Madison,8,No. 3 Constitutional Amendment,,,No,244
+Madison,9,No. 3 Constitutional Amendment,,,No,19
+Madison,10,No. 3 Constitutional Amendment,,,No,465
+Madison,11,No. 3 Constitutional Amendment,,,No,78
+Madison,2,No. 3 Constitutional Amendment,,,No,158
+Madison,3,No. 3 Constitutional Amendment,,,No,294
+Madison,4,No. 3 Constitutional Amendment,,,No,86
+Madison,5,No. 3 Constitutional Amendment,,,No,318
+Madison,6,No. 3 Constitutional Amendment,,,No,45
+Madison,7,No. 3 Constitutional Amendment,,,No,223
+Madison,5,No. 1 Town of Lee Charter Amendment,,,Yes,132
+Madison,5,No. 1 Town of Lee Charter Amendment,,,No,14

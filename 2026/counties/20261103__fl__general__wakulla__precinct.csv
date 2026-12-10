@@ -1,0 +1,533 @@
+county,precinct,office,district,party,candidate,votes
+Wakulla,01 Wakulla Station,U.S. Senate,,REP,Ashley Moody,1185
+Wakulla,02 Crawfordville,U.S. Senate,,REP,Ashley Moody,2807
+Wakulla,03 Sopchoppy,U.S. Senate,,REP,Ashley Moody,631
+Wakulla,04 Smith Creek,U.S. Senate,,REP,Ashley Moody,150
+Wakulla,05 St. Marks,U.S. Senate,,REP,Ashley Moody,166
+Wakulla,06 Medart,U.S. Senate,,REP,Ashley Moody,755
+Wakulla,07 Ivan,U.S. Senate,,REP,Ashley Moody,1641
+Wakulla,08 Shell Point,U.S. Senate,,REP,Ashley Moody,418
+Wakulla,09 Panacea,U.S. Senate,,REP,Ashley Moody,248
+Wakulla,10 Ochlockonee Bay,U.S. Senate,,REP,Ashley Moody,257
+Wakulla,11 Bethel,U.S. Senate,,REP,Ashley Moody,836
+Wakulla,12 Shadeville,U.S. Senate,,REP,Ashley Moody,989
+Wakulla,01 Wakulla Station,U.S. Senate,,DEM,Angie Nixon,585
+Wakulla,02 Crawfordville,U.S. Senate,,DEM,Angie Nixon,1571
+Wakulla,03 Sopchoppy,U.S. Senate,,DEM,Angie Nixon,286
+Wakulla,04 Smith Creek,U.S. Senate,,DEM,Angie Nixon,8
+Wakulla,05 St. Marks,U.S. Senate,,DEM,Angie Nixon,72
+Wakulla,06 Medart,U.S. Senate,,DEM,Angie Nixon,232
+Wakulla,07 Ivan,U.S. Senate,,DEM,Angie Nixon,753
+Wakulla,08 Shell Point,U.S. Senate,,DEM,Angie Nixon,155
+Wakulla,09 Panacea,U.S. Senate,,DEM,Angie Nixon,62
+Wakulla,10 Ochlockonee Bay,U.S. Senate,,DEM,Angie Nixon,94
+Wakulla,11 Bethel,U.S. Senate,,DEM,Angie Nixon,472
+Wakulla,12 Shadeville,U.S. Senate,,DEM,Angie Nixon,588
+Wakulla,01 Wakulla Station,U.S. Senate,,NPA,Neil J. Gillespie,24
+Wakulla,02 Crawfordville,U.S. Senate,,NPA,Neil J. Gillespie,56
+Wakulla,03 Sopchoppy,U.S. Senate,,NPA,Neil J. Gillespie,7
+Wakulla,04 Smith Creek,U.S. Senate,,NPA,Neil J. Gillespie,0
+Wakulla,05 St. Marks,U.S. Senate,,NPA,Neil J. Gillespie,4
+Wakulla,06 Medart,U.S. Senate,,NPA,Neil J. Gillespie,13
+Wakulla,07 Ivan,U.S. Senate,,NPA,Neil J. Gillespie,29
+Wakulla,08 Shell Point,U.S. Senate,,NPA,Neil J. Gillespie,4
+Wakulla,09 Panacea,U.S. Senate,,NPA,Neil J. Gillespie,5
+Wakulla,10 Ochlockonee Bay,U.S. Senate,,NPA,Neil J. Gillespie,3
+Wakulla,11 Bethel,U.S. Senate,,NPA,Neil J. Gillespie,11
+Wakulla,12 Shadeville,U.S. Senate,,NPA,Neil J. Gillespie,21
+Wakulla,01 Wakulla Station,U.S. House,2,REP,Austin Rogers,1137
+Wakulla,02 Crawfordville,U.S. House,2,REP,Austin Rogers,2710
+Wakulla,03 Sopchoppy,U.S. House,2,REP,Austin Rogers,611
+Wakulla,04 Smith Creek,U.S. House,2,REP,Austin Rogers,146
+Wakulla,05 St. Marks,U.S. House,2,REP,Austin Rogers,163
+Wakulla,06 Medart,U.S. House,2,REP,Austin Rogers,734
+Wakulla,07 Ivan,U.S. House,2,REP,Austin Rogers,1589
+Wakulla,08 Shell Point,U.S. House,2,REP,Austin Rogers,408
+Wakulla,09 Panacea,U.S. House,2,REP,Austin Rogers,243
+Wakulla,10 Ochlockonee Bay,U.S. House,2,REP,Austin Rogers,246
+Wakulla,11 Bethel,U.S. House,2,REP,Austin Rogers,805
+Wakulla,12 Shadeville,U.S. House,2,REP,Austin Rogers,956
+Wakulla,01 Wakulla Station,U.S. House,2,DEM,Amanda Marie Green,645
+Wakulla,02 Crawfordville,U.S. House,2,DEM,Amanda Marie Green,1696
+Wakulla,03 Sopchoppy,U.S. House,2,DEM,Amanda Marie Green,307
+Wakulla,04 Smith Creek,U.S. House,2,DEM,Amanda Marie Green,11
+Wakulla,05 St. Marks,U.S. House,2,DEM,Amanda Marie Green,77
+Wakulla,06 Medart,U.S. House,2,DEM,Amanda Marie Green,265
+Wakulla,07 Ivan,U.S. House,2,DEM,Amanda Marie Green,815
+Wakulla,08 Shell Point,U.S. House,2,DEM,Amanda Marie Green,167
+Wakulla,09 Panacea,U.S. House,2,DEM,Amanda Marie Green,70
+Wakulla,10 Ochlockonee Bay,U.S. House,2,DEM,Amanda Marie Green,106
+Wakulla,11 Bethel,U.S. House,2,DEM,Amanda Marie Green,510
+Wakulla,12 Shadeville,U.S. House,2,DEM,Amanda Marie Green,633
+Wakulla,01 Wakulla Station,Governor,,REP,Donalds / Avila,1159
+Wakulla,02 Crawfordville,Governor,,REP,Donalds / Avila,2723
+Wakulla,03 Sopchoppy,Governor,,REP,Donalds / Avila,619
+Wakulla,04 Smith Creek,Governor,,REP,Donalds / Avila,149
+Wakulla,05 St. Marks,Governor,,REP,Donalds / Avila,159
+Wakulla,06 Medart,Governor,,REP,Donalds / Avila,736
+Wakulla,07 Ivan,Governor,,REP,Donalds / Avila,1592
+Wakulla,08 Shell Point,Governor,,REP,Donalds / Avila,405
+Wakulla,09 Panacea,Governor,,REP,Donalds / Avila,241
+Wakulla,10 Ochlockonee Bay,Governor,,REP,Donalds / Avila,254
+Wakulla,11 Bethel,Governor,,REP,Donalds / Avila,816
+Wakulla,12 Shadeville,Governor,,REP,Donalds / Avila,950
+Wakulla,01 Wakulla Station,Governor,,DEM,Jolly / Graham,613
+Wakulla,02 Crawfordville,Governor,,DEM,Jolly / Graham,1628
+Wakulla,03 Sopchoppy,Governor,,DEM,Jolly / Graham,298
+Wakulla,04 Smith Creek,Governor,,DEM,Jolly / Graham,8
+Wakulla,05 St. Marks,Governor,,DEM,Jolly / Graham,79
+Wakulla,06 Medart,Governor,,DEM,Jolly / Graham,252
+Wakulla,07 Ivan,Governor,,DEM,Jolly / Graham,784
+Wakulla,08 Shell Point,Governor,,DEM,Jolly / Graham,166
+Wakulla,09 Panacea,Governor,,DEM,Jolly / Graham,66
+Wakulla,10 Ochlockonee Bay,Governor,,DEM,Jolly / Graham,97
+Wakulla,11 Bethel,Governor,,DEM,Jolly / Graham,485
+Wakulla,12 Shadeville,Governor,,DEM,Jolly / Graham,613
+Wakulla,01 Wakulla Station,Governor,,LPF,Jewett / Skelly,6
+Wakulla,02 Crawfordville,Governor,,LPF,Jewett / Skelly,27
+Wakulla,03 Sopchoppy,Governor,,LPF,Jewett / Skelly,2
+Wakulla,04 Smith Creek,Governor,,LPF,Jewett / Skelly,1
+Wakulla,05 St. Marks,Governor,,LPF,Jewett / Skelly,1
+Wakulla,06 Medart,Governor,,LPF,Jewett / Skelly,3
+Wakulla,07 Ivan,Governor,,LPF,Jewett / Skelly,17
+Wakulla,08 Shell Point,Governor,,LPF,Jewett / Skelly,1
+Wakulla,09 Panacea,Governor,,LPF,Jewett / Skelly,2
+Wakulla,10 Ochlockonee Bay,Governor,,LPF,Jewett / Skelly,2
+Wakulla,11 Bethel,Governor,,LPF,Jewett / Skelly,4
+Wakulla,12 Shadeville,Governor,,LPF,Jewett / Skelly,15
+Wakulla,01 Wakulla Station,Governor,,NPA,Burkett / Coto,5
+Wakulla,02 Crawfordville,Governor,,NPA,Burkett / Coto,9
+Wakulla,03 Sopchoppy,Governor,,NPA,Burkett / Coto,1
+Wakulla,04 Smith Creek,Governor,,NPA,Burkett / Coto,0
+Wakulla,05 St. Marks,Governor,,NPA,Burkett / Coto,0
+Wakulla,06 Medart,Governor,,NPA,Burkett / Coto,1
+Wakulla,07 Ivan,Governor,,NPA,Burkett / Coto,3
+Wakulla,08 Shell Point,Governor,,NPA,Burkett / Coto,0
+Wakulla,09 Panacea,Governor,,NPA,Burkett / Coto,1
+Wakulla,10 Ochlockonee Bay,Governor,,NPA,Burkett / Coto,0
+Wakulla,11 Bethel,Governor,,NPA,Burkett / Coto,5
+Wakulla,12 Shadeville,Governor,,NPA,Burkett / Coto,1
+Wakulla,01 Wakulla Station,Governor,,NPA,Russo / Rodriguez,6
+Wakulla,02 Crawfordville,Governor,,NPA,Russo / Rodriguez,12
+Wakulla,03 Sopchoppy,Governor,,NPA,Russo / Rodriguez,1
+Wakulla,04 Smith Creek,Governor,,NPA,Russo / Rodriguez,0
+Wakulla,05 St. Marks,Governor,,NPA,Russo / Rodriguez,1
+Wakulla,06 Medart,Governor,,NPA,Russo / Rodriguez,1
+Wakulla,07 Ivan,Governor,,NPA,Russo / Rodriguez,5
+Wakulla,08 Shell Point,Governor,,NPA,Russo / Rodriguez,1
+Wakulla,09 Panacea,Governor,,NPA,Russo / Rodriguez,2
+Wakulla,10 Ochlockonee Bay,Governor,,NPA,Russo / Rodriguez,0
+Wakulla,11 Bethel,Governor,,NPA,Russo / Rodriguez,3
+Wakulla,12 Shadeville,Governor,,NPA,Russo / Rodriguez,5
+Wakulla,01 Wakulla Station,Governor,,NPA,Dimanche / Rojas,0
+Wakulla,02 Crawfordville,Governor,,NPA,Dimanche / Rojas,2
+Wakulla,03 Sopchoppy,Governor,,NPA,Dimanche / Rojas,0
+Wakulla,04 Smith Creek,Governor,,NPA,Dimanche / Rojas,0
+Wakulla,05 St. Marks,Governor,,NPA,Dimanche / Rojas,0
+Wakulla,06 Medart,Governor,,NPA,Dimanche / Rojas,1
+Wakulla,07 Ivan,Governor,,NPA,Dimanche / Rojas,2
+Wakulla,08 Shell Point,Governor,,NPA,Dimanche / Rojas,0
+Wakulla,09 Panacea,Governor,,NPA,Dimanche / Rojas,0
+Wakulla,10 Ochlockonee Bay,Governor,,NPA,Dimanche / Rojas,0
+Wakulla,11 Bethel,Governor,,NPA,Dimanche / Rojas,0
+Wakulla,12 Shadeville,Governor,,NPA,Dimanche / Rojas,1
+Wakulla,01 Wakulla Station,Governor,,NPA,Abrams / Van Vactor,2
+Wakulla,02 Crawfordville,Governor,,NPA,Abrams / Van Vactor,7
+Wakulla,03 Sopchoppy,Governor,,NPA,Abrams / Van Vactor,0
+Wakulla,04 Smith Creek,Governor,,NPA,Abrams / Van Vactor,1
+Wakulla,05 St. Marks,Governor,,NPA,Abrams / Van Vactor,0
+Wakulla,06 Medart,Governor,,NPA,Abrams / Van Vactor,3
+Wakulla,07 Ivan,Governor,,NPA,Abrams / Van Vactor,7
+Wakulla,08 Shell Point,Governor,,NPA,Abrams / Van Vactor,1
+Wakulla,09 Panacea,Governor,,NPA,Abrams / Van Vactor,1
+Wakulla,10 Ochlockonee Bay,Governor,,NPA,Abrams / Van Vactor,0
+Wakulla,11 Bethel,Governor,,NPA,Abrams / Van Vactor,0
+Wakulla,12 Shadeville,Governor,,NPA,Abrams / Van Vactor,1
+Wakulla,01 Wakulla Station,Governor,,NPA,Datto / Santana,0
+Wakulla,02 Crawfordville,Governor,,NPA,Datto / Santana,1
+Wakulla,03 Sopchoppy,Governor,,NPA,Datto / Santana,0
+Wakulla,04 Smith Creek,Governor,,NPA,Datto / Santana,0
+Wakulla,05 St. Marks,Governor,,NPA,Datto / Santana,0
+Wakulla,06 Medart,Governor,,NPA,Datto / Santana,0
+Wakulla,07 Ivan,Governor,,NPA,Datto / Santana,2
+Wakulla,08 Shell Point,Governor,,NPA,Datto / Santana,0
+Wakulla,09 Panacea,Governor,,NPA,Datto / Santana,0
+Wakulla,10 Ochlockonee Bay,Governor,,NPA,Datto / Santana,0
+Wakulla,11 Bethel,Governor,,NPA,Datto / Santana,2
+Wakulla,12 Shadeville,Governor,,NPA,Datto / Santana,1
+Wakulla,01 Wakulla Station,Governor,,,Write-in,3
+Wakulla,02 Crawfordville,Governor,,,Write-in,14
+Wakulla,03 Sopchoppy,Governor,,,Write-in,3
+Wakulla,04 Smith Creek,Governor,,,Write-in,0
+Wakulla,05 St. Marks,Governor,,,Write-in,1
+Wakulla,06 Medart,Governor,,,Write-in,3
+Wakulla,07 Ivan,Governor,,,Write-in,6
+Wakulla,08 Shell Point,Governor,,,Write-in,1
+Wakulla,09 Panacea,Governor,,,Write-in,0
+Wakulla,10 Ochlockonee Bay,Governor,,,Write-in,1
+Wakulla,11 Bethel,Governor,,,Write-in,4
+Wakulla,12 Shadeville,Governor,,,Write-in,10
+Wakulla,01 Wakulla Station,Attorney General,,REP,James Uthmeier,1199
+Wakulla,02 Crawfordville,Attorney General,,REP,James Uthmeier,2836
+Wakulla,03 Sopchoppy,Attorney General,,REP,James Uthmeier,628
+Wakulla,04 Smith Creek,Attorney General,,REP,James Uthmeier,144
+Wakulla,05 St. Marks,Attorney General,,REP,James Uthmeier,167
+Wakulla,06 Medart,Attorney General,,REP,James Uthmeier,763
+Wakulla,07 Ivan,Attorney General,,REP,James Uthmeier,1669
+Wakulla,08 Shell Point,Attorney General,,REP,James Uthmeier,416
+Wakulla,09 Panacea,Attorney General,,REP,James Uthmeier,258
+Wakulla,10 Ochlockonee Bay,Attorney General,,REP,James Uthmeier,261
+Wakulla,11 Bethel,Attorney General,,REP,James Uthmeier,844
+Wakulla,12 Shadeville,Attorney General,,REP,James Uthmeier,987
+Wakulla,01 Wakulla Station,Attorney General,,DEM,Jose Javier Rodriguez,584
+Wakulla,02 Crawfordville,Attorney General,,DEM,Jose Javier Rodriguez,1560
+Wakulla,03 Sopchoppy,Attorney General,,DEM,Jose Javier Rodriguez,288
+Wakulla,04 Smith Creek,Attorney General,,DEM,Jose Javier Rodriguez,9
+Wakulla,05 St. Marks,Attorney General,,DEM,Jose Javier Rodriguez,73
+Wakulla,06 Medart,Attorney General,,DEM,Jose Javier Rodriguez,235
+Wakulla,07 Ivan,Attorney General,,DEM,Jose Javier Rodriguez,740
+Wakulla,08 Shell Point,Attorney General,,DEM,Jose Javier Rodriguez,160
+Wakulla,09 Panacea,Attorney General,,DEM,Jose Javier Rodriguez,56
+Wakulla,10 Ochlockonee Bay,Attorney General,,DEM,Jose Javier Rodriguez,93
+Wakulla,11 Bethel,Attorney General,,DEM,Jose Javier Rodriguez,473
+Wakulla,12 Shadeville,Attorney General,,DEM,Jose Javier Rodriguez,595
+Wakulla,01 Wakulla Station,Chief Financial Officer,,REP,Blaise Ingoglia,1170
+Wakulla,02 Crawfordville,Chief Financial Officer,,REP,Blaise Ingoglia,2774
+Wakulla,03 Sopchoppy,Chief Financial Officer,,REP,Blaise Ingoglia,622
+Wakulla,04 Smith Creek,Chief Financial Officer,,REP,Blaise Ingoglia,145
+Wakulla,05 St. Marks,Chief Financial Officer,,REP,Blaise Ingoglia,165
+Wakulla,06 Medart,Chief Financial Officer,,REP,Blaise Ingoglia,760
+Wakulla,07 Ivan,Chief Financial Officer,,REP,Blaise Ingoglia,1643
+Wakulla,08 Shell Point,Chief Financial Officer,,REP,Blaise Ingoglia,412
+Wakulla,09 Panacea,Chief Financial Officer,,REP,Blaise Ingoglia,246
+Wakulla,10 Ochlockonee Bay,Chief Financial Officer,,REP,Blaise Ingoglia,255
+Wakulla,11 Bethel,Chief Financial Officer,,REP,Blaise Ingoglia,829
+Wakulla,12 Shadeville,Chief Financial Officer,,REP,Blaise Ingoglia,984
+Wakulla,01 Wakulla Station,Chief Financial Officer,,DEM,Annette Taddeo,599
+Wakulla,02 Crawfordville,Chief Financial Officer,,DEM,Annette Taddeo,1614
+Wakulla,03 Sopchoppy,Chief Financial Officer,,DEM,Annette Taddeo,292
+Wakulla,04 Smith Creek,Chief Financial Officer,,DEM,Annette Taddeo,10
+Wakulla,05 St. Marks,Chief Financial Officer,,DEM,Annette Taddeo,74
+Wakulla,06 Medart,Chief Financial Officer,,DEM,Annette Taddeo,236
+Wakulla,07 Ivan,Chief Financial Officer,,DEM,Annette Taddeo,752
+Wakulla,08 Shell Point,Chief Financial Officer,,DEM,Annette Taddeo,162
+Wakulla,09 Panacea,Chief Financial Officer,,DEM,Annette Taddeo,66
+Wakulla,10 Ochlockonee Bay,Chief Financial Officer,,DEM,Annette Taddeo,97
+Wakulla,11 Bethel,Chief Financial Officer,,DEM,Annette Taddeo,482
+Wakulla,12 Shadeville,Chief Financial Officer,,DEM,Annette Taddeo,593
+Wakulla,01 Wakulla Station,Commissioner of Agriculture,,REP,Wilton Simpson,1182
+Wakulla,02 Crawfordville,Commissioner of Agriculture,,REP,Wilton Simpson,2822
+Wakulla,03 Sopchoppy,Commissioner of Agriculture,,REP,Wilton Simpson,635
+Wakulla,04 Smith Creek,Commissioner of Agriculture,,REP,Wilton Simpson,145
+Wakulla,05 St. Marks,Commissioner of Agriculture,,REP,Wilton Simpson,175
+Wakulla,06 Medart,Commissioner of Agriculture,,REP,Wilton Simpson,757
+Wakulla,07 Ivan,Commissioner of Agriculture,,REP,Wilton Simpson,1635
+Wakulla,08 Shell Point,Commissioner of Agriculture,,REP,Wilton Simpson,430
+Wakulla,09 Panacea,Commissioner of Agriculture,,REP,Wilton Simpson,248
+Wakulla,10 Ochlockonee Bay,Commissioner of Agriculture,,REP,Wilton Simpson,260
+Wakulla,11 Bethel,Commissioner of Agriculture,,REP,Wilton Simpson,839
+Wakulla,12 Shadeville,Commissioner of Agriculture,,REP,Wilton Simpson,985
+Wakulla,01 Wakulla Station,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,583
+Wakulla,02 Crawfordville,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,1552
+Wakulla,03 Sopchoppy,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,281
+Wakulla,04 Smith Creek,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,9
+Wakulla,05 St. Marks,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,66
+Wakulla,06 Medart,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,233
+Wakulla,07 Ivan,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,758
+Wakulla,08 Shell Point,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,142
+Wakulla,09 Panacea,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,64
+Wakulla,10 Ochlockonee Bay,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,93
+Wakulla,11 Bethel,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,473
+Wakulla,12 Shadeville,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,591
+Wakulla,01 Wakulla Station,Commissioner of Agriculture,,,Write-in,8
+Wakulla,02 Crawfordville,Commissioner of Agriculture,,,Write-in,3
+Wakulla,03 Sopchoppy,Commissioner of Agriculture,,,Write-in,3
+Wakulla,04 Smith Creek,Commissioner of Agriculture,,,Write-in,0
+Wakulla,05 St. Marks,Commissioner of Agriculture,,,Write-in,0
+Wakulla,06 Medart,Commissioner of Agriculture,,,Write-in,6
+Wakulla,07 Ivan,Commissioner of Agriculture,,,Write-in,7
+Wakulla,08 Shell Point,Commissioner of Agriculture,,,Write-in,0
+Wakulla,09 Panacea,Commissioner of Agriculture,,,Write-in,0
+Wakulla,10 Ochlockonee Bay,Commissioner of Agriculture,,,Write-in,0
+Wakulla,11 Bethel,Commissioner of Agriculture,,,Write-in,5
+Wakulla,12 Shadeville,Commissioner of Agriculture,,,Write-in,7
+Wakulla,01 Wakulla Station,County Commissioner District 4,,REP,Carrie Hughes,1242
+Wakulla,02 Crawfordville,County Commissioner District 4,,REP,Carrie Hughes,2944
+Wakulla,03 Sopchoppy,County Commissioner District 4,,REP,Carrie Hughes,656
+Wakulla,04 Smith Creek,County Commissioner District 4,,REP,Carrie Hughes,145
+Wakulla,05 St. Marks,County Commissioner District 4,,REP,Carrie Hughes,175
+Wakulla,06 Medart,County Commissioner District 4,,REP,Carrie Hughes,788
+Wakulla,07 Ivan,County Commissioner District 4,,REP,Carrie Hughes,1697
+Wakulla,08 Shell Point,County Commissioner District 4,,REP,Carrie Hughes,451
+Wakulla,09 Panacea,County Commissioner District 4,,REP,Carrie Hughes,252
+Wakulla,10 Ochlockonee Bay,County Commissioner District 4,,REP,Carrie Hughes,261
+Wakulla,11 Bethel,County Commissioner District 4,,REP,Carrie Hughes,840
+Wakulla,12 Shadeville,County Commissioner District 4,,REP,Carrie Hughes,1050
+Wakulla,01 Wakulla Station,County Commissioner District 4,,DEM,Beverly Keister,513
+Wakulla,02 Crawfordville,County Commissioner District 4,,DEM,Beverly Keister,1382
+Wakulla,03 Sopchoppy,County Commissioner District 4,,DEM,Beverly Keister,240
+Wakulla,04 Smith Creek,County Commissioner District 4,,DEM,Beverly Keister,12
+Wakulla,05 St. Marks,County Commissioner District 4,,DEM,Beverly Keister,63
+Wakulla,06 Medart,County Commissioner District 4,,DEM,Beverly Keister,189
+Wakulla,07 Ivan,County Commissioner District 4,,DEM,Beverly Keister,674
+Wakulla,08 Shell Point,County Commissioner District 4,,DEM,Beverly Keister,112
+Wakulla,09 Panacea,County Commissioner District 4,,DEM,Beverly Keister,49
+Wakulla,10 Ochlockonee Bay,County Commissioner District 4,,DEM,Beverly Keister,84
+Wakulla,11 Bethel,County Commissioner District 4,,DEM,Beverly Keister,445
+Wakulla,12 Shadeville,County Commissioner District 4,,DEM,Beverly Keister,508
+Wakulla,01 Wakulla Station,County Commissioner District 4,,NPA,Patricia Sue Dyszer,24
+Wakulla,02 Crawfordville,County Commissioner District 4,,NPA,Patricia Sue Dyszer,80
+Wakulla,03 Sopchoppy,County Commissioner District 4,,NPA,Patricia Sue Dyszer,17
+Wakulla,04 Smith Creek,County Commissioner District 4,,NPA,Patricia Sue Dyszer,0
+Wakulla,05 St. Marks,County Commissioner District 4,,NPA,Patricia Sue Dyszer,1
+Wakulla,06 Medart,County Commissioner District 4,,NPA,Patricia Sue Dyszer,14
+Wakulla,07 Ivan,County Commissioner District 4,,NPA,Patricia Sue Dyszer,35
+Wakulla,08 Shell Point,County Commissioner District 4,,NPA,Patricia Sue Dyszer,7
+Wakulla,09 Panacea,County Commissioner District 4,,NPA,Patricia Sue Dyszer,11
+Wakulla,10 Ochlockonee Bay,County Commissioner District 4,,NPA,Patricia Sue Dyszer,7
+Wakulla,11 Bethel,County Commissioner District 4,,NPA,Patricia Sue Dyszer,26
+Wakulla,12 Shadeville,County Commissioner District 4,,NPA,Patricia Sue Dyszer,28
+Wakulla,01 Wakulla Station,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,977
+Wakulla,02 Crawfordville,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,2474
+Wakulla,03 Sopchoppy,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,509
+Wakulla,04 Smith Creek,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,108
+Wakulla,05 St. Marks,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,135
+Wakulla,06 Medart,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,563
+Wakulla,07 Ivan,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,1400
+Wakulla,08 Shell Point,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,326
+Wakulla,09 Panacea,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,189
+Wakulla,10 Ochlockonee Bay,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,213
+Wakulla,11 Bethel,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,774
+Wakulla,12 Shadeville,Justice of the Supreme Court - Carlos G. Muniz,,NPA,Yes,878
+Wakulla,01 Wakulla Station,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,649
+Wakulla,02 Crawfordville,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,1619
+Wakulla,03 Sopchoppy,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,340
+Wakulla,04 Smith Creek,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,31
+Wakulla,05 St. Marks,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,79
+Wakulla,06 Medart,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,356
+Wakulla,07 Ivan,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,833
+Wakulla,08 Shell Point,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,202
+Wakulla,09 Panacea,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,100
+Wakulla,10 Ochlockonee Bay,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,105
+Wakulla,11 Bethel,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,459
+Wakulla,12 Shadeville,Justice of the Supreme Court - Carlos G. Muniz,,NPA,No,598
+Wakulla,01 Wakulla Station,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,1009
+Wakulla,02 Crawfordville,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,2513
+Wakulla,03 Sopchoppy,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,518
+Wakulla,04 Smith Creek,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,105
+Wakulla,05 St. Marks,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,150
+Wakulla,06 Medart,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,574
+Wakulla,07 Ivan,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,1439
+Wakulla,08 Shell Point,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,351
+Wakulla,09 Panacea,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,185
+Wakulla,10 Ochlockonee Bay,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,200
+Wakulla,11 Bethel,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,802
+Wakulla,12 Shadeville,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,Yes,925
+Wakulla,01 Wakulla Station,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,597
+Wakulla,02 Crawfordville,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,1525
+Wakulla,03 Sopchoppy,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,323
+Wakulla,04 Smith Creek,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,33
+Wakulla,05 St. Marks,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,60
+Wakulla,06 Medart,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,340
+Wakulla,07 Ivan,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,773
+Wakulla,08 Shell Point,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,171
+Wakulla,09 Panacea,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,101
+Wakulla,10 Ochlockonee Bay,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,116
+Wakulla,11 Bethel,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,432
+Wakulla,12 Shadeville,"First District Court of Appeal Joseph Lewis, Jr.",,NPA,No,546
+Wakulla,01 Wakulla Station,First District Court of Appeal Rachel Nordby,,NPA,Yes,981
+Wakulla,02 Crawfordville,First District Court of Appeal Rachel Nordby,,NPA,Yes,2490
+Wakulla,03 Sopchoppy,First District Court of Appeal Rachel Nordby,,NPA,Yes,510
+Wakulla,04 Smith Creek,First District Court of Appeal Rachel Nordby,,NPA,Yes,109
+Wakulla,05 St. Marks,First District Court of Appeal Rachel Nordby,,NPA,Yes,141
+Wakulla,06 Medart,First District Court of Appeal Rachel Nordby,,NPA,Yes,569
+Wakulla,07 Ivan,First District Court of Appeal Rachel Nordby,,NPA,Yes,1403
+Wakulla,08 Shell Point,First District Court of Appeal Rachel Nordby,,NPA,Yes,329
+Wakulla,09 Panacea,First District Court of Appeal Rachel Nordby,,NPA,Yes,189
+Wakulla,10 Ochlockonee Bay,First District Court of Appeal Rachel Nordby,,NPA,Yes,212
+Wakulla,11 Bethel,First District Court of Appeal Rachel Nordby,,NPA,Yes,784
+Wakulla,12 Shadeville,First District Court of Appeal Rachel Nordby,,NPA,Yes,886
+Wakulla,01 Wakulla Station,First District Court of Appeal Rachel Nordby,,NPA,No,612
+Wakulla,02 Crawfordville,First District Court of Appeal Rachel Nordby,,NPA,No,1532
+Wakulla,03 Sopchoppy,First District Court of Appeal Rachel Nordby,,NPA,No,324
+Wakulla,04 Smith Creek,First District Court of Appeal Rachel Nordby,,NPA,No,27
+Wakulla,05 St. Marks,First District Court of Appeal Rachel Nordby,,NPA,No,71
+Wakulla,06 Medart,First District Court of Appeal Rachel Nordby,,NPA,No,339
+Wakulla,07 Ivan,First District Court of Appeal Rachel Nordby,,NPA,No,800
+Wakulla,08 Shell Point,First District Court of Appeal Rachel Nordby,,NPA,No,191
+Wakulla,09 Panacea,First District Court of Appeal Rachel Nordby,,NPA,No,95
+Wakulla,10 Ochlockonee Bay,First District Court of Appeal Rachel Nordby,,NPA,No,102
+Wakulla,11 Bethel,First District Court of Appeal Rachel Nordby,,NPA,No,450
+Wakulla,12 Shadeville,First District Court of Appeal Rachel Nordby,,NPA,No,574
+Wakulla,01 Wakulla Station,First District Court of Appeal Tim Osterhaus,,NPA,Yes,963
+Wakulla,02 Crawfordville,First District Court of Appeal Tim Osterhaus,,NPA,Yes,2425
+Wakulla,03 Sopchoppy,First District Court of Appeal Tim Osterhaus,,NPA,Yes,500
+Wakulla,04 Smith Creek,First District Court of Appeal Tim Osterhaus,,NPA,Yes,105
+Wakulla,05 St. Marks,First District Court of Appeal Tim Osterhaus,,NPA,Yes,141
+Wakulla,06 Medart,First District Court of Appeal Tim Osterhaus,,NPA,Yes,558
+Wakulla,07 Ivan,First District Court of Appeal Tim Osterhaus,,NPA,Yes,1374
+Wakulla,08 Shell Point,First District Court of Appeal Tim Osterhaus,,NPA,Yes,331
+Wakulla,09 Panacea,First District Court of Appeal Tim Osterhaus,,NPA,Yes,188
+Wakulla,10 Ochlockonee Bay,First District Court of Appeal Tim Osterhaus,,NPA,Yes,202
+Wakulla,11 Bethel,First District Court of Appeal Tim Osterhaus,,NPA,Yes,762
+Wakulla,12 Shadeville,First District Court of Appeal Tim Osterhaus,,NPA,Yes,852
+Wakulla,01 Wakulla Station,First District Court of Appeal Tim Osterhaus,,NPA,No,630
+Wakulla,02 Crawfordville,First District Court of Appeal Tim Osterhaus,,NPA,No,1588
+Wakulla,03 Sopchoppy,First District Court of Appeal Tim Osterhaus,,NPA,No,333
+Wakulla,04 Smith Creek,First District Court of Appeal Tim Osterhaus,,NPA,No,31
+Wakulla,05 St. Marks,First District Court of Appeal Tim Osterhaus,,NPA,No,70
+Wakulla,06 Medart,First District Court of Appeal Tim Osterhaus,,NPA,No,343
+Wakulla,07 Ivan,First District Court of Appeal Tim Osterhaus,,NPA,No,819
+Wakulla,08 Shell Point,First District Court of Appeal Tim Osterhaus,,NPA,No,188
+Wakulla,09 Panacea,First District Court of Appeal Tim Osterhaus,,NPA,No,96
+Wakulla,10 Ochlockonee Bay,First District Court of Appeal Tim Osterhaus,,NPA,No,108
+Wakulla,11 Bethel,First District Court of Appeal Tim Osterhaus,,NPA,No,461
+Wakulla,12 Shadeville,First District Court of Appeal Tim Osterhaus,,NPA,No,608
+Wakulla,01 Wakulla Station,First District Court of Appeal Clay Roberts,,NPA,Yes,971
+Wakulla,02 Crawfordville,First District Court of Appeal Clay Roberts,,NPA,Yes,2431
+Wakulla,03 Sopchoppy,First District Court of Appeal Clay Roberts,,NPA,Yes,515
+Wakulla,04 Smith Creek,First District Court of Appeal Clay Roberts,,NPA,Yes,106
+Wakulla,05 St. Marks,First District Court of Appeal Clay Roberts,,NPA,Yes,145
+Wakulla,06 Medart,First District Court of Appeal Clay Roberts,,NPA,Yes,564
+Wakulla,07 Ivan,First District Court of Appeal Clay Roberts,,NPA,Yes,1411
+Wakulla,08 Shell Point,First District Court of Appeal Clay Roberts,,NPA,Yes,343
+Wakulla,09 Panacea,First District Court of Appeal Clay Roberts,,NPA,Yes,186
+Wakulla,10 Ochlockonee Bay,First District Court of Appeal Clay Roberts,,NPA,Yes,212
+Wakulla,11 Bethel,First District Court of Appeal Clay Roberts,,NPA,Yes,776
+Wakulla,12 Shadeville,First District Court of Appeal Clay Roberts,,NPA,Yes,880
+Wakulla,01 Wakulla Station,First District Court of Appeal Clay Roberts,,NPA,No,622
+Wakulla,02 Crawfordville,First District Court of Appeal Clay Roberts,,NPA,No,1578
+Wakulla,03 Sopchoppy,First District Court of Appeal Clay Roberts,,NPA,No,319
+Wakulla,04 Smith Creek,First District Court of Appeal Clay Roberts,,NPA,No,30
+Wakulla,05 St. Marks,First District Court of Appeal Clay Roberts,,NPA,No,65
+Wakulla,06 Medart,First District Court of Appeal Clay Roberts,,NPA,No,338
+Wakulla,07 Ivan,First District Court of Appeal Clay Roberts,,NPA,No,788
+Wakulla,08 Shell Point,First District Court of Appeal Clay Roberts,,NPA,No,177
+Wakulla,09 Panacea,First District Court of Appeal Clay Roberts,,NPA,No,96
+Wakulla,10 Ochlockonee Bay,First District Court of Appeal Clay Roberts,,NPA,No,100
+Wakulla,11 Bethel,First District Court of Appeal Clay Roberts,,NPA,No,447
+Wakulla,12 Shadeville,First District Court of Appeal Clay Roberts,,NPA,No,579
+Wakulla,01 Wakulla Station,First District Court of Appeal Raymond Treadwell,,NPA,Yes,982
+Wakulla,02 Crawfordville,First District Court of Appeal Raymond Treadwell,,NPA,Yes,2501
+Wakulla,03 Sopchoppy,First District Court of Appeal Raymond Treadwell,,NPA,Yes,514
+Wakulla,04 Smith Creek,First District Court of Appeal Raymond Treadwell,,NPA,Yes,107
+Wakulla,05 St. Marks,First District Court of Appeal Raymond Treadwell,,NPA,Yes,140
+Wakulla,06 Medart,First District Court of Appeal Raymond Treadwell,,NPA,Yes,566
+Wakulla,07 Ivan,First District Court of Appeal Raymond Treadwell,,NPA,Yes,1408
+Wakulla,08 Shell Point,First District Court of Appeal Raymond Treadwell,,NPA,Yes,335
+Wakulla,09 Panacea,First District Court of Appeal Raymond Treadwell,,NPA,Yes,183
+Wakulla,10 Ochlockonee Bay,First District Court of Appeal Raymond Treadwell,,NPA,Yes,207
+Wakulla,11 Bethel,First District Court of Appeal Raymond Treadwell,,NPA,Yes,769
+Wakulla,12 Shadeville,First District Court of Appeal Raymond Treadwell,,NPA,Yes,892
+Wakulla,01 Wakulla Station,First District Court of Appeal Raymond Treadwell,,NPA,No,609
+Wakulla,02 Crawfordville,First District Court of Appeal Raymond Treadwell,,NPA,No,1523
+Wakulla,03 Sopchoppy,First District Court of Appeal Raymond Treadwell,,NPA,No,325
+Wakulla,04 Smith Creek,First District Court of Appeal Raymond Treadwell,,NPA,No,29
+Wakulla,05 St. Marks,First District Court of Appeal Raymond Treadwell,,NPA,No,71
+Wakulla,06 Medart,First District Court of Appeal Raymond Treadwell,,NPA,No,337
+Wakulla,07 Ivan,First District Court of Appeal Raymond Treadwell,,NPA,No,797
+Wakulla,08 Shell Point,First District Court of Appeal Raymond Treadwell,,NPA,No,187
+Wakulla,09 Panacea,First District Court of Appeal Raymond Treadwell,,NPA,No,98
+Wakulla,10 Ochlockonee Bay,First District Court of Appeal Raymond Treadwell,,NPA,No,102
+Wakulla,11 Bethel,First District Court of Appeal Raymond Treadwell,,NPA,No,460
+Wakulla,12 Shadeville,First District Court of Appeal Raymond Treadwell,,NPA,No,573
+Wakulla,05 St. Marks,St. Marks City Commissioner Seat 3 City of St Marks,,NPA,Corey Ingram,71
+Wakulla,05 St. Marks,St. Marks City Commissioner Seat 3 City of St Marks,,NPA,Crystal McGrath,79
+Wakulla,05 St. Marks,St. Marks City Commissioner Seat 4 City of St Marks,,NPA,Jeremy Alday,48
+Wakulla,05 St. Marks,St. Marks City Commissioner Seat 4 City of St Marks,,NPA,Billy Bishop,103
+Wakulla,01 Wakulla Station,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,658
+Wakulla,02 Crawfordville,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,1749
+Wakulla,03 Sopchoppy,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,351
+Wakulla,04 Smith Creek,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,65
+Wakulla,05 St. Marks,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,94
+Wakulla,06 Medart,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,378
+Wakulla,07 Ivan,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,944
+Wakulla,08 Shell Point,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,227
+Wakulla,09 Panacea,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,141
+Wakulla,10 Ochlockonee Bay,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,135
+Wakulla,11 Bethel,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,533
+Wakulla,12 Shadeville,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,Yes,604
+Wakulla,01 Wakulla Station,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,1056
+Wakulla,02 Crawfordville,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,2494
+Wakulla,03 Sopchoppy,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,535
+Wakulla,04 Smith Creek,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,86
+Wakulla,05 St. Marks,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,132
+Wakulla,06 Medart,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,574
+Wakulla,07 Ivan,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,1369
+Wakulla,08 Shell Point,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,322
+Wakulla,09 Panacea,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,159
+Wakulla,10 Ochlockonee Bay,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,209
+Wakulla,11 Bethel,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,736
+Wakulla,12 Shadeville,"No. 1 Constitutional Amendment Article III, Section 19",,NPA,No,925
+Wakulla,01 Wakulla Station,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,1150
+Wakulla,02 Crawfordville,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,2786
+Wakulla,03 Sopchoppy,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,617
+Wakulla,04 Smith Creek,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,135
+Wakulla,05 St. Marks,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,152
+Wakulla,06 Medart,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,687
+Wakulla,07 Ivan,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,1517
+Wakulla,08 Shell Point,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,373
+Wakulla,09 Panacea,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,208
+Wakulla,10 Ochlockonee Bay,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,227
+Wakulla,11 Bethel,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,855
+Wakulla,12 Shadeville,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,Yes,1023
+Wakulla,01 Wakulla Station,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,595
+Wakulla,02 Crawfordville,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,1498
+Wakulla,03 Sopchoppy,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,286
+Wakulla,04 Smith Creek,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,16
+Wakulla,05 St. Marks,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,81
+Wakulla,06 Medart,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,282
+Wakulla,07 Ivan,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,824
+Wakulla,08 Shell Point,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,183
+Wakulla,09 Panacea,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,94
+Wakulla,10 Ochlockonee Bay,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,117
+Wakulla,11 Bethel,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,420
+Wakulla,12 Shadeville,"No. 2 Constitutional Amendment Article VII, Section 3 Article XII",,NPA,No,513
+Wakulla,01 Wakulla Station,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,1139
+Wakulla,02 Crawfordville,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,2869
+Wakulla,03 Sopchoppy,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,592
+Wakulla,04 Smith Creek,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,124
+Wakulla,05 St. Marks,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,146
+Wakulla,06 Medart,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,694
+Wakulla,07 Ivan,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,1548
+Wakulla,08 Shell Point,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,389
+Wakulla,09 Panacea,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,202
+Wakulla,10 Ochlockonee Bay,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,251
+Wakulla,11 Bethel,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,874
+Wakulla,12 Shadeville,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,Yes,1049
+Wakulla,01 Wakulla Station,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,621
+Wakulla,02 Crawfordville,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,1476
+Wakulla,03 Sopchoppy,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,310
+Wakulla,04 Smith Creek,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,28
+Wakulla,05 St. Marks,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,90
+Wakulla,06 Medart,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,278
+Wakulla,07 Ivan,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,823
+Wakulla,08 Shell Point,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,169
+Wakulla,09 Panacea,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,102
+Wakulla,10 Ochlockonee Bay,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,96
+Wakulla,11 Bethel,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,421
+Wakulla,12 Shadeville,"No. 3 Constitutional Amendment Article VII, Sections 4, 6 and 9 Article XII",,NPA,No,509
+Wakulla,01 Wakulla Station,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,998
+Wakulla,02 Crawfordville,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,2523
+Wakulla,03 Sopchoppy,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,511
+Wakulla,04 Smith Creek,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,62
+Wakulla,05 St. Marks,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,126
+Wakulla,06 Medart,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,492
+Wakulla,07 Ivan,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,1337
+Wakulla,08 Shell Point,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,278
+Wakulla,09 Panacea,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,167
+Wakulla,10 Ochlockonee Bay,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,152
+Wakulla,11 Bethel,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,752
+Wakulla,12 Shadeville,Wakulla County School Board Referendum No. 2026-35,,NPA,Yes,911
+Wakulla,01 Wakulla Station,Wakulla County School Board Referendum No. 2026-35,,NPA,No,764
+Wakulla,02 Crawfordville,Wakulla County School Board Referendum No. 2026-35,,NPA,No,1824
+Wakulla,03 Sopchoppy,Wakulla County School Board Referendum No. 2026-35,,NPA,No,396
+Wakulla,04 Smith Creek,Wakulla County School Board Referendum No. 2026-35,,NPA,No,95
+Wakulla,05 St. Marks,Wakulla County School Board Referendum No. 2026-35,,NPA,No,106
+Wakulla,06 Medart,Wakulla County School Board Referendum No. 2026-35,,NPA,No,491
+Wakulla,07 Ivan,Wakulla County School Board Referendum No. 2026-35,,NPA,No,1034
+Wakulla,08 Shell Point,Wakulla County School Board Referendum No. 2026-35,,NPA,No,288
+Wakulla,09 Panacea,Wakulla County School Board Referendum No. 2026-35,,NPA,No,137
+Wakulla,10 Ochlockonee Bay,Wakulla County School Board Referendum No. 2026-35,,NPA,No,197
+Wakulla,11 Bethel,Wakulla County School Board Referendum No. 2026-35,,NPA,No,543
+Wakulla,12 Shadeville,Wakulla County School Board Referendum No. 2026-35,,NPA,No,657

@@ -1,0 +1,603 @@
+county,precinct,office,district,party,candidate,votes
+Bradford,Precinct 1,U.S. Senate,,REP,Ashley Moody,851
+Bradford,Precinct 2,U.S. Senate,,REP,Ashley Moody,133
+Bradford,Precinct 3,U.S. Senate,,REP,Ashley Moody,876
+Bradford,Precinct 4,U.S. Senate,,REP,Ashley Moody,132
+Bradford,Precinct 5,U.S. Senate,,REP,Ashley Moody,717
+Bradford,Precinct 6,U.S. Senate,,REP,Ashley Moody,287
+Bradford,Precinct 7,U.S. Senate,,REP,Ashley Moody,602
+Bradford,Precinct 8,U.S. Senate,,REP,Ashley Moody,473
+Bradford,Precinct 9,U.S. Senate,,REP,Ashley Moody,583
+Bradford,Precinct 10,U.S. Senate,,REP,Ashley Moody,597
+Bradford,Precinct 11,U.S. Senate,,REP,Ashley Moody,548
+Bradford,Precinct 12,U.S. Senate,,REP,Ashley Moody,1032
+Bradford,Precinct 13,U.S. Senate,,REP,Ashley Moody,403
+Bradford,Precinct 1,U.S. Senate,,DEM,Angie Nixon,119
+Bradford,Precinct 2,U.S. Senate,,DEM,Angie Nixon,193
+Bradford,Precinct 3,U.S. Senate,,DEM,Angie Nixon,115
+Bradford,Precinct 4,U.S. Senate,,DEM,Angie Nixon,268
+Bradford,Precinct 5,U.S. Senate,,DEM,Angie Nixon,106
+Bradford,Precinct 6,U.S. Senate,,DEM,Angie Nixon,383
+Bradford,Precinct 7,U.S. Senate,,DEM,Angie Nixon,326
+Bradford,Precinct 8,U.S. Senate,,DEM,Angie Nixon,97
+Bradford,Precinct 9,U.S. Senate,,DEM,Angie Nixon,105
+Bradford,Precinct 10,U.S. Senate,,DEM,Angie Nixon,97
+Bradford,Precinct 11,U.S. Senate,,DEM,Angie Nixon,147
+Bradford,Precinct 12,U.S. Senate,,DEM,Angie Nixon,335
+Bradford,Precinct 13,U.S. Senate,,DEM,Angie Nixon,95
+Bradford,Precinct 1,U.S. Senate,,NPA,Neil J. Gillespie,13
+Bradford,Precinct 2,U.S. Senate,,NPA,Neil J. Gillespie,4
+Bradford,Precinct 3,U.S. Senate,,NPA,Neil J. Gillespie,9
+Bradford,Precinct 4,U.S. Senate,,NPA,Neil J. Gillespie,1
+Bradford,Precinct 5,U.S. Senate,,NPA,Neil J. Gillespie,4
+Bradford,Precinct 6,U.S. Senate,,NPA,Neil J. Gillespie,9
+Bradford,Precinct 7,U.S. Senate,,NPA,Neil J. Gillespie,15
+Bradford,Precinct 8,U.S. Senate,,NPA,Neil J. Gillespie,3
+Bradford,Precinct 9,U.S. Senate,,NPA,Neil J. Gillespie,10
+Bradford,Precinct 10,U.S. Senate,,NPA,Neil J. Gillespie,10
+Bradford,Precinct 11,U.S. Senate,,NPA,Neil J. Gillespie,2
+Bradford,Precinct 12,U.S. Senate,,NPA,Neil J. Gillespie,13
+Bradford,Precinct 13,U.S. Senate,,NPA,Neil J. Gillespie,4
+Bradford,Precinct 1,U.S. House,,REP,Kat Cammack,855
+Bradford,Precinct 2,U.S. House,,REP,Kat Cammack,136
+Bradford,Precinct 3,U.S. House,,REP,Kat Cammack,868
+Bradford,Precinct 4,U.S. House,,REP,Kat Cammack,136
+Bradford,Precinct 5,U.S. House,,REP,Kat Cammack,714
+Bradford,Precinct 6,U.S. House,,REP,Kat Cammack,293
+Bradford,Precinct 7,U.S. House,,REP,Kat Cammack,595
+Bradford,Precinct 8,U.S. House,,REP,Kat Cammack,468
+Bradford,Precinct 9,U.S. House,,REP,Kat Cammack,588
+Bradford,Precinct 10,U.S. House,,REP,Kat Cammack,594
+Bradford,Precinct 11,U.S. House,,REP,Kat Cammack,536
+Bradford,Precinct 12,U.S. House,,REP,Kat Cammack,1011
+Bradford,Precinct 13,U.S. House,,REP,Kat Cammack,401
+Bradford,Precinct 1,U.S. House,,DEM,Seth Harp,115
+Bradford,Precinct 2,U.S. House,,DEM,Seth Harp,177
+Bradford,Precinct 3,U.S. House,,DEM,Seth Harp,113
+Bradford,Precinct 4,U.S. House,,DEM,Seth Harp,251
+Bradford,Precinct 5,U.S. House,,DEM,Seth Harp,100
+Bradford,Precinct 6,U.S. House,,DEM,Seth Harp,358
+Bradford,Precinct 7,U.S. House,,DEM,Seth Harp,320
+Bradford,Precinct 8,U.S. House,,DEM,Seth Harp,96
+Bradford,Precinct 9,U.S. House,,DEM,Seth Harp,101
+Bradford,Precinct 10,U.S. House,,DEM,Seth Harp,95
+Bradford,Precinct 11,U.S. House,,DEM,Seth Harp,148
+Bradford,Precinct 12,U.S. House,,DEM,Seth Harp,342
+Bradford,Precinct 13,U.S. House,,DEM,Seth Harp,92
+Bradford,Precinct 1,U.S. House,,NPA,Mike Klein,7
+Bradford,Precinct 2,U.S. House,,NPA,Mike Klein,9
+Bradford,Precinct 3,U.S. House,,NPA,Mike Klein,11
+Bradford,Precinct 4,U.S. House,,NPA,Mike Klein,8
+Bradford,Precinct 5,U.S. House,,NPA,Mike Klein,11
+Bradford,Precinct 6,U.S. House,,NPA,Mike Klein,13
+Bradford,Precinct 7,U.S. House,,NPA,Mike Klein,19
+Bradford,Precinct 8,U.S. House,,NPA,Mike Klein,8
+Bradford,Precinct 9,U.S. House,,NPA,Mike Klein,11
+Bradford,Precinct 10,U.S. House,,NPA,Mike Klein,12
+Bradford,Precinct 11,U.S. House,,NPA,Mike Klein,10
+Bradford,Precinct 12,U.S. House,,NPA,Mike Klein,26
+Bradford,Precinct 13,U.S. House,,NPA,Mike Klein,7
+Bradford,Precinct 1,Governor,,REP,Donalds / Avila,827
+Bradford,Precinct 2,Governor,,REP,Donalds / Avila,139
+Bradford,Precinct 3,Governor,,REP,Donalds / Avila,853
+Bradford,Precinct 4,Governor,,REP,Donalds / Avila,139
+Bradford,Precinct 5,Governor,,REP,Donalds / Avila,696
+Bradford,Precinct 6,Governor,,REP,Donalds / Avila,299
+Bradford,Precinct 7,Governor,,REP,Donalds / Avila,578
+Bradford,Precinct 8,Governor,,REP,Donalds / Avila,461
+Bradford,Precinct 9,Governor,,REP,Donalds / Avila,579
+Bradford,Precinct 10,Governor,,REP,Donalds / Avila,593
+Bradford,Precinct 11,Governor,,REP,Donalds / Avila,530
+Bradford,Precinct 12,Governor,,REP,Donalds / Avila,1005
+Bradford,Precinct 13,Governor,,REP,Donalds / Avila,391
+Bradford,Precinct 1,Governor,,DEM,Jolly / Graham,131
+Bradford,Precinct 2,Governor,,DEM,Jolly / Graham,186
+Bradford,Precinct 3,Governor,,DEM,Jolly / Graham,126
+Bradford,Precinct 4,Governor,,DEM,Jolly / Graham,252
+Bradford,Precinct 5,Governor,,DEM,Jolly / Graham,116
+Bradford,Precinct 6,Governor,,DEM,Jolly / Graham,364
+Bradford,Precinct 7,Governor,,DEM,Jolly / Graham,340
+Bradford,Precinct 8,Governor,,DEM,Jolly / Graham,97
+Bradford,Precinct 9,Governor,,DEM,Jolly / Graham,103
+Bradford,Precinct 10,Governor,,DEM,Jolly / Graham,103
+Bradford,Precinct 11,Governor,,DEM,Jolly / Graham,148
+Bradford,Precinct 12,Governor,,DEM,Jolly / Graham,352
+Bradford,Precinct 13,Governor,,DEM,Jolly / Graham,104
+Bradford,Precinct 1,Governor,,LPF,Jewett / Skelly,6
+Bradford,Precinct 2,Governor,,LPF,Jewett / Skelly,2
+Bradford,Precinct 3,Governor,,LPF,Jewett / Skelly,3
+Bradford,Precinct 4,Governor,,LPF,Jewett / Skelly,1
+Bradford,Precinct 5,Governor,,LPF,Jewett / Skelly,3
+Bradford,Precinct 6,Governor,,LPF,Jewett / Skelly,2
+Bradford,Precinct 7,Governor,,LPF,Jewett / Skelly,7
+Bradford,Precinct 8,Governor,,LPF,Jewett / Skelly,2
+Bradford,Precinct 9,Governor,,LPF,Jewett / Skelly,9
+Bradford,Precinct 10,Governor,,LPF,Jewett / Skelly,1
+Bradford,Precinct 11,Governor,,LPF,Jewett / Skelly,1
+Bradford,Precinct 12,Governor,,LPF,Jewett / Skelly,9
+Bradford,Precinct 13,Governor,,LPF,Jewett / Skelly,2
+Bradford,Precinct 1,Governor,,NPA,Burkett / Coto,4
+Bradford,Precinct 2,Governor,,NPA,Burkett / Coto,0
+Bradford,Precinct 3,Governor,,NPA,Burkett / Coto,3
+Bradford,Precinct 4,Governor,,NPA,Burkett / Coto,1
+Bradford,Precinct 5,Governor,,NPA,Burkett / Coto,0
+Bradford,Precinct 6,Governor,,NPA,Burkett / Coto,1
+Bradford,Precinct 7,Governor,,NPA,Burkett / Coto,4
+Bradford,Precinct 8,Governor,,NPA,Burkett / Coto,0
+Bradford,Precinct 9,Governor,,NPA,Burkett / Coto,2
+Bradford,Precinct 10,Governor,,NPA,Burkett / Coto,3
+Bradford,Precinct 11,Governor,,NPA,Burkett / Coto,1
+Bradford,Precinct 12,Governor,,NPA,Burkett / Coto,1
+Bradford,Precinct 13,Governor,,NPA,Burkett / Coto,0
+Bradford,Precinct 1,Governor,,NPA,Russo / Rodriguez,2
+Bradford,Precinct 2,Governor,,NPA,Russo / Rodriguez,2
+Bradford,Precinct 3,Governor,,NPA,Russo / Rodriguez,1
+Bradford,Precinct 4,Governor,,NPA,Russo / Rodriguez,4
+Bradford,Precinct 5,Governor,,NPA,Russo / Rodriguez,0
+Bradford,Precinct 6,Governor,,NPA,Russo / Rodriguez,7
+Bradford,Precinct 7,Governor,,NPA,Russo / Rodriguez,1
+Bradford,Precinct 8,Governor,,NPA,Russo / Rodriguez,4
+Bradford,Precinct 9,Governor,,NPA,Russo / Rodriguez,0
+Bradford,Precinct 10,Governor,,NPA,Russo / Rodriguez,1
+Bradford,Precinct 11,Governor,,NPA,Russo / Rodriguez,1
+Bradford,Precinct 12,Governor,,NPA,Russo / Rodriguez,2
+Bradford,Precinct 13,Governor,,NPA,Russo / Rodriguez,0
+Bradford,Precinct 1,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 2,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 3,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 4,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 5,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 6,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 7,Governor,,NPA,Dimanche / Rojas,1
+Bradford,Precinct 8,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 9,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 10,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 11,Governor,,NPA,Dimanche / Rojas,1
+Bradford,Precinct 12,Governor,,NPA,Dimanche / Rojas,0
+Bradford,Precinct 13,Governor,,NPA,Dimanche / Rojas,1
+Bradford,Precinct 1,Governor,,NPA,Abrams / Van Vactor,2
+Bradford,Precinct 2,Governor,,NPA,Abrams / Van Vactor,0
+Bradford,Precinct 3,Governor,,NPA,Abrams / Van Vactor,2
+Bradford,Precinct 4,Governor,,NPA,Abrams / Van Vactor,1
+Bradford,Precinct 5,Governor,,NPA,Abrams / Van Vactor,2
+Bradford,Precinct 6,Governor,,NPA,Abrams / Van Vactor,1
+Bradford,Precinct 7,Governor,,NPA,Abrams / Van Vactor,4
+Bradford,Precinct 8,Governor,,NPA,Abrams / Van Vactor,2
+Bradford,Precinct 9,Governor,,NPA,Abrams / Van Vactor,2
+Bradford,Precinct 10,Governor,,NPA,Abrams / Van Vactor,0
+Bradford,Precinct 11,Governor,,NPA,Abrams / Van Vactor,2
+Bradford,Precinct 12,Governor,,NPA,Abrams / Van Vactor,3
+Bradford,Precinct 13,Governor,,NPA,Abrams / Van Vactor,1
+Bradford,Precinct 1,Governor,,NPA,Datto / Santana,1
+Bradford,Precinct 2,Governor,,NPA,Datto / Santana,1
+Bradford,Precinct 3,Governor,,NPA,Datto / Santana,1
+Bradford,Precinct 4,Governor,,NPA,Datto / Santana,0
+Bradford,Precinct 5,Governor,,NPA,Datto / Santana,1
+Bradford,Precinct 6,Governor,,NPA,Datto / Santana,1
+Bradford,Precinct 7,Governor,,NPA,Datto / Santana,3
+Bradford,Precinct 8,Governor,,NPA,Datto / Santana,0
+Bradford,Precinct 9,Governor,,NPA,Datto / Santana,1
+Bradford,Precinct 10,Governor,,NPA,Datto / Santana,0
+Bradford,Precinct 11,Governor,,NPA,Datto / Santana,0
+Bradford,Precinct 12,Governor,,NPA,Datto / Santana,1
+Bradford,Precinct 13,Governor,,NPA,Datto / Santana,0
+Bradford,Precinct 1,Governor,,,Write-in,3
+Bradford,Precinct 2,Governor,,,Write-in,0
+Bradford,Precinct 3,Governor,,,Write-in,4
+Bradford,Precinct 4,Governor,,,Write-in,0
+Bradford,Precinct 5,Governor,,,Write-in,6
+Bradford,Precinct 6,Governor,,,Write-in,0
+Bradford,Precinct 7,Governor,,,Write-in,2
+Bradford,Precinct 8,Governor,,,Write-in,5
+Bradford,Precinct 9,Governor,,,Write-in,0
+Bradford,Precinct 10,Governor,,,Write-in,0
+Bradford,Precinct 11,Governor,,,Write-in,8
+Bradford,Precinct 12,Governor,,,Write-in,4
+Bradford,Precinct 13,Governor,,,Write-in,2
+Bradford,Precinct 1,Attorney General,,REP,James Uthmeier,856
+Bradford,Precinct 2,Attorney General,,REP,James Uthmeier,136
+Bradford,Precinct 3,Attorney General,,REP,James Uthmeier,868
+Bradford,Precinct 4,Attorney General,,REP,James Uthmeier,137
+Bradford,Precinct 5,Attorney General,,REP,James Uthmeier,712
+Bradford,Precinct 6,Attorney General,,REP,James Uthmeier,291
+Bradford,Precinct 7,Attorney General,,REP,James Uthmeier,596
+Bradford,Precinct 8,Attorney General,,REP,James Uthmeier,469
+Bradford,Precinct 9,Attorney General,,REP,James Uthmeier,589
+Bradford,Precinct 10,Attorney General,,REP,James Uthmeier,599
+Bradford,Precinct 11,Attorney General,,REP,James Uthmeier,543
+Bradford,Precinct 12,Attorney General,,REP,James Uthmeier,1032
+Bradford,Precinct 13,Attorney General,,REP,James Uthmeier,399
+Bradford,Precinct 1,Attorney General,,DEM,Jose Javier Rodriguez,121
+Bradford,Precinct 2,Attorney General,,DEM,Jose Javier Rodriguez,181
+Bradford,Precinct 3,Attorney General,,DEM,Jose Javier Rodriguez,116
+Bradford,Precinct 4,Attorney General,,DEM,Jose Javier Rodriguez,258
+Bradford,Precinct 5,Attorney General,,DEM,Jose Javier Rodriguez,111
+Bradford,Precinct 6,Attorney General,,DEM,Jose Javier Rodriguez,374
+Bradford,Precinct 7,Attorney General,,DEM,Jose Javier Rodriguez,337
+Bradford,Precinct 8,Attorney General,,DEM,Jose Javier Rodriguez,103
+Bradford,Precinct 9,Attorney General,,DEM,Jose Javier Rodriguez,105
+Bradford,Precinct 10,Attorney General,,DEM,Jose Javier Rodriguez,101
+Bradford,Precinct 11,Attorney General,,DEM,Jose Javier Rodriguez,146
+Bradford,Precinct 12,Attorney General,,DEM,Jose Javier Rodriguez,337
+Bradford,Precinct 13,Attorney General,,DEM,Jose Javier Rodriguez,97
+Bradford,Precinct 1,Chief Financial Officer,,REP,Blaise Ingoglia,855
+Bradford,Precinct 2,Chief Financial Officer,,REP,Blaise Ingoglia,127
+Bradford,Precinct 3,Chief Financial Officer,,REP,Blaise Ingoglia,858
+Bradford,Precinct 4,Chief Financial Officer,,REP,Blaise Ingoglia,134
+Bradford,Precinct 5,Chief Financial Officer,,REP,Blaise Ingoglia,700
+Bradford,Precinct 6,Chief Financial Officer,,REP,Blaise Ingoglia,285
+Bradford,Precinct 7,Chief Financial Officer,,REP,Blaise Ingoglia,588
+Bradford,Precinct 8,Chief Financial Officer,,REP,Blaise Ingoglia,467
+Bradford,Precinct 9,Chief Financial Officer,,REP,Blaise Ingoglia,582
+Bradford,Precinct 10,Chief Financial Officer,,REP,Blaise Ingoglia,596
+Bradford,Precinct 11,Chief Financial Officer,,REP,Blaise Ingoglia,535
+Bradford,Precinct 12,Chief Financial Officer,,REP,Blaise Ingoglia,1021
+Bradford,Precinct 13,Chief Financial Officer,,REP,Blaise Ingoglia,396
+Bradford,Precinct 1,Chief Financial Officer,,DEM,Annette Taddeo,116
+Bradford,Precinct 2,Chief Financial Officer,,DEM,Annette Taddeo,189
+Bradford,Precinct 3,Chief Financial Officer,,DEM,Annette Taddeo,120
+Bradford,Precinct 4,Chief Financial Officer,,DEM,Annette Taddeo,261
+Bradford,Precinct 5,Chief Financial Officer,,DEM,Annette Taddeo,111
+Bradford,Precinct 6,Chief Financial Officer,,DEM,Annette Taddeo,370
+Bradford,Precinct 7,Chief Financial Officer,,DEM,Annette Taddeo,338
+Bradford,Precinct 8,Chief Financial Officer,,DEM,Annette Taddeo,96
+Bradford,Precinct 9,Chief Financial Officer,,DEM,Annette Taddeo,107
+Bradford,Precinct 10,Chief Financial Officer,,DEM,Annette Taddeo,97
+Bradford,Precinct 11,Chief Financial Officer,,DEM,Annette Taddeo,150
+Bradford,Precinct 12,Chief Financial Officer,,DEM,Annette Taddeo,337
+Bradford,Precinct 13,Chief Financial Officer,,DEM,Annette Taddeo,98
+Bradford,Precinct 1,Comm. of Ag.,,REP,Wilton Simpson,843
+Bradford,Precinct 2,Comm. of Ag.,,REP,Wilton Simpson,132
+Bradford,Precinct 3,Comm. of Ag.,,REP,Wilton Simpson,866
+Bradford,Precinct 4,Comm. of Ag.,,REP,Wilton Simpson,133
+Bradford,Precinct 5,Comm. of Ag.,,REP,Wilton Simpson,707
+Bradford,Precinct 6,Comm. of Ag.,,REP,Wilton Simpson,288
+Bradford,Precinct 7,Comm. of Ag.,,REP,Wilton Simpson,598
+Bradford,Precinct 8,Comm. of Ag.,,REP,Wilton Simpson,466
+Bradford,Precinct 9,Comm. of Ag.,,REP,Wilton Simpson,584
+Bradford,Precinct 10,Comm. of Ag.,,REP,Wilton Simpson,598
+Bradford,Precinct 11,Comm. of Ag.,,REP,Wilton Simpson,537
+Bradford,Precinct 12,Comm. of Ag.,,REP,Wilton Simpson,1027
+Bradford,Precinct 13,Comm. of Ag.,,REP,Wilton Simpson,407
+Bradford,Precinct 1,Comm. of Ag.,,DEM,Joey Mendoza Atkins,123
+Bradford,Precinct 2,Comm. of Ag.,,DEM,Joey Mendoza Atkins,186
+Bradford,Precinct 3,Comm. of Ag.,,DEM,Joey Mendoza Atkins,105
+Bradford,Precinct 4,Comm. of Ag.,,DEM,Joey Mendoza Atkins,260
+Bradford,Precinct 5,Comm. of Ag.,,DEM,Joey Mendoza Atkins,104
+Bradford,Precinct 6,Comm. of Ag.,,DEM,Joey Mendoza Atkins,370
+Bradford,Precinct 7,Comm. of Ag.,,DEM,Joey Mendoza Atkins,335
+Bradford,Precinct 8,Comm. of Ag.,,DEM,Joey Mendoza Atkins,101
+Bradford,Precinct 9,Comm. of Ag.,,DEM,Joey Mendoza Atkins,108
+Bradford,Precinct 10,Comm. of Ag.,,DEM,Joey Mendoza Atkins,101
+Bradford,Precinct 11,Comm. of Ag.,,DEM,Joey Mendoza Atkins,143
+Bradford,Precinct 12,Comm. of Ag.,,DEM,Joey Mendoza Atkins,329
+Bradford,Precinct 13,Comm. of Ag.,,DEM,Joey Mendoza Atkins,90
+Bradford,Precinct 1,Comm. of Ag.,,,Write-in,1
+Bradford,Precinct 2,Comm. of Ag.,,,Write-in,2
+Bradford,Precinct 3,Comm. of Ag.,,,Write-in,6
+Bradford,Precinct 4,Comm. of Ag.,,,Write-in,4
+Bradford,Precinct 5,Comm. of Ag.,,,Write-in,0
+Bradford,Precinct 6,Comm. of Ag.,,,Write-in,0
+Bradford,Precinct 7,Comm. of Ag.,,,Write-in,1
+Bradford,Precinct 8,Comm. of Ag.,,,Write-in,3
+Bradford,Precinct 9,Comm. of Ag.,,,Write-in,2
+Bradford,Precinct 10,Comm. of Ag.,,,Write-in,0
+Bradford,Precinct 11,Comm. of Ag.,,,Write-in,2
+Bradford,Precinct 12,Comm. of Ag.,,,Write-in,7
+Bradford,Precinct 13,Comm. of Ag.,,,Write-in,0
+Bradford,Precinct 1,State Senate,,REP,Jennifer Bradley,851
+Bradford,Precinct 2,State Senate,,REP,Jennifer Bradley,133
+Bradford,Precinct 3,State Senate,,REP,Jennifer Bradley,854
+Bradford,Precinct 4,State Senate,,REP,Jennifer Bradley,137
+Bradford,Precinct 5,State Senate,,REP,Jennifer Bradley,703
+Bradford,Precinct 6,State Senate,,REP,Jennifer Bradley,298
+Bradford,Precinct 7,State Senate,,REP,Jennifer Bradley,592
+Bradford,Precinct 8,State Senate,,REP,Jennifer Bradley,463
+Bradford,Precinct 9,State Senate,,REP,Jennifer Bradley,585
+Bradford,Precinct 10,State Senate,,REP,Jennifer Bradley,583
+Bradford,Precinct 11,State Senate,,REP,Jennifer Bradley,538
+Bradford,Precinct 12,State Senate,,REP,Jennifer Bradley,1007
+Bradford,Precinct 13,State Senate,,REP,Jennifer Bradley,395
+Bradford,Precinct 1,State Senate,,DEM,Jason Bellamy-Fults,113
+Bradford,Precinct 2,State Senate,,DEM,Jason Bellamy-Fults,179
+Bradford,Precinct 3,State Senate,,DEM,Jason Bellamy-Fults,116
+Bradford,Precinct 4,State Senate,,DEM,Jason Bellamy-Fults,251
+Bradford,Precinct 5,State Senate,,DEM,Jason Bellamy-Fults,103
+Bradford,Precinct 6,State Senate,,DEM,Jason Bellamy-Fults,357
+Bradford,Precinct 7,State Senate,,DEM,Jason Bellamy-Fults,327
+Bradford,Precinct 8,State Senate,,DEM,Jason Bellamy-Fults,100
+Bradford,Precinct 9,State Senate,,DEM,Jason Bellamy-Fults,103
+Bradford,Precinct 10,State Senate,,DEM,Jason Bellamy-Fults,98
+Bradford,Precinct 11,State Senate,,DEM,Jason Bellamy-Fults,141
+Bradford,Precinct 12,State Senate,,DEM,Jason Bellamy-Fults,335
+Bradford,Precinct 13,State Senate,,DEM,Jason Bellamy-Fults,97
+Bradford,Precinct 1,State Senate,,ASP,Joseph Thornton,7
+Bradford,Precinct 2,State Senate,,ASP,Joseph Thornton,4
+Bradford,Precinct 3,State Senate,,ASP,Joseph Thornton,10
+Bradford,Precinct 4,State Senate,,ASP,Joseph Thornton,2
+Bradford,Precinct 5,State Senate,,ASP,Joseph Thornton,5
+Bradford,Precinct 6,State Senate,,ASP,Joseph Thornton,2
+Bradford,Precinct 7,State Senate,,ASP,Joseph Thornton,12
+Bradford,Precinct 8,State Senate,,ASP,Joseph Thornton,10
+Bradford,Precinct 9,State Senate,,ASP,Joseph Thornton,9
+Bradford,Precinct 10,State Senate,,ASP,Joseph Thornton,5
+Bradford,Precinct 11,State Senate,,ASP,Joseph Thornton,3
+Bradford,Precinct 12,State Senate,,ASP,Joseph Thornton,13
+Bradford,Precinct 13,State Senate,,ASP,Joseph Thornton,5
+Bradford,Precinct 1,State House,,REP,Marshall Rawson,841
+Bradford,Precinct 2,State House,,REP,Marshall Rawson,131
+Bradford,Precinct 3,State House,,REP,Marshall Rawson,852
+Bradford,Precinct 4,State House,,REP,Marshall Rawson,136
+Bradford,Precinct 5,State House,,REP,Marshall Rawson,693
+Bradford,Precinct 6,State House,,REP,Marshall Rawson,282
+Bradford,Precinct 7,State House,,REP,Marshall Rawson,580
+Bradford,Precinct 8,State House,,REP,Marshall Rawson,459
+Bradford,Precinct 9,State House,,REP,Marshall Rawson,584
+Bradford,Precinct 10,State House,,REP,Marshall Rawson,589
+Bradford,Precinct 11,State House,,REP,Marshall Rawson,527
+Bradford,Precinct 12,State House,,REP,Marshall Rawson,1000
+Bradford,Precinct 13,State House,,REP,Marshall Rawson,396
+Bradford,Precinct 1,State House,,DEM,Merrillee Malwitz Jipson,125
+Bradford,Precinct 2,State House,,DEM,Merrillee Malwitz Jipson,184
+Bradford,Precinct 3,State House,,DEM,Merrillee Malwitz Jipson,116
+Bradford,Precinct 4,State House,,DEM,Merrillee Malwitz Jipson,253
+Bradford,Precinct 5,State House,,DEM,Merrillee Malwitz Jipson,117
+Bradford,Precinct 6,State House,,DEM,Merrillee Malwitz Jipson,366
+Bradford,Precinct 7,State House,,DEM,Merrillee Malwitz Jipson,342
+Bradford,Precinct 8,State House,,DEM,Merrillee Malwitz Jipson,99
+Bradford,Precinct 9,State House,,DEM,Merrillee Malwitz Jipson,105
+Bradford,Precinct 10,State House,,DEM,Merrillee Malwitz Jipson,99
+Bradford,Precinct 11,State House,,DEM,Merrillee Malwitz Jipson,147
+Bradford,Precinct 12,State House,,DEM,Merrillee Malwitz Jipson,341
+Bradford,Precinct 13,State House,,DEM,Merrillee Malwitz Jipson,104
+Bradford,Precinct 1,State House,,,Write-in,1
+Bradford,Precinct 2,State House,,,Write-in,0
+Bradford,Precinct 3,State House,,,Write-in,0
+Bradford,Precinct 4,State House,,,Write-in,1
+Bradford,Precinct 5,State House,,,Write-in,1
+Bradford,Precinct 6,State House,,,Write-in,0
+Bradford,Precinct 7,State House,,,Write-in,2
+Bradford,Precinct 8,State House,,,Write-in,6
+Bradford,Precinct 9,State House,,,Write-in,2
+Bradford,Precinct 10,State House,,,Write-in,2
+Bradford,Precinct 11,State House,,,Write-in,1
+Bradford,Precinct 12,State House,,,Write-in,6
+Bradford,Precinct 13,State House,,,Write-in,0
+Bradford,Precinct 1,County Commissioner District 2,,REP,Jason Bennett,856
+Bradford,Precinct 3,County Commissioner District 2,,REP,Jason Bennett,861
+Bradford,Precinct 1,County Commissioner District 2,,DEM,Jenna Talleda,113
+Bradford,Precinct 3,County Commissioner District 2,,DEM,Jenna Talleda,106
+Bradford,Precinct 1,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,547
+Bradford,Precinct 2,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,140
+Bradford,Precinct 3,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,525
+Bradford,Precinct 4,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,180
+Bradford,Precinct 5,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,451
+Bradford,Precinct 6,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,275
+Bradford,Precinct 7,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,484
+Bradford,Precinct 8,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,327
+Bradford,Precinct 9,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,382
+Bradford,Precinct 10,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,414
+Bradford,Precinct 11,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,340
+Bradford,Precinct 12,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,805
+Bradford,Precinct 13,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,263
+Bradford,Precinct 1,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,311
+Bradford,Precinct 2,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,154
+Bradford,Precinct 3,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,304
+Bradford,Precinct 4,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,181
+Bradford,Precinct 5,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,228
+Bradford,Precinct 6,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,318
+Bradford,Precinct 7,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,349
+Bradford,Precinct 8,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,168
+Bradford,Precinct 9,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,203
+Bradford,Precinct 10,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,167
+Bradford,Precinct 11,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,223
+Bradford,Precinct 12,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,402
+Bradford,Precinct 13,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,158
+Bradford,Precinct 1,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,519
+Bradford,Precinct 2,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,164
+Bradford,Precinct 3,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,502
+Bradford,Precinct 4,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,189
+Bradford,Precinct 5,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,406
+Bradford,Precinct 6,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,322
+Bradford,Precinct 7,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,514
+Bradford,Precinct 8,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,324
+Bradford,Precinct 9,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,379
+Bradford,Precinct 10,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,373
+Bradford,Precinct 11,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,311
+Bradford,Precinct 12,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,752
+Bradford,Precinct 13,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,252
+Bradford,Precinct 1,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,327
+Bradford,Precinct 2,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,133
+Bradford,Precinct 3,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,320
+Bradford,Precinct 4,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,175
+Bradford,Precinct 5,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,265
+Bradford,Precinct 6,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,265
+Bradford,Precinct 7,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,311
+Bradford,Precinct 8,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,163
+Bradford,Precinct 9,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,198
+Bradford,Precinct 10,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,197
+Bradford,Precinct 11,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,247
+Bradford,Precinct 12,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,435
+Bradford,Precinct 13,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,156
+Bradford,Precinct 1,First District Court of Appeal - Rachel Nordby,,NOP,Yes,552
+Bradford,Precinct 2,First District Court of Appeal - Rachel Nordby,,NOP,Yes,143
+Bradford,Precinct 3,First District Court of Appeal - Rachel Nordby,,NOP,Yes,525
+Bradford,Precinct 4,First District Court of Appeal - Rachel Nordby,,NOP,Yes,176
+Bradford,Precinct 5,First District Court of Appeal - Rachel Nordby,,NOP,Yes,444
+Bradford,Precinct 6,First District Court of Appeal - Rachel Nordby,,NOP,Yes,278
+Bradford,Precinct 7,First District Court of Appeal - Rachel Nordby,,NOP,Yes,492
+Bradford,Precinct 8,First District Court of Appeal - Rachel Nordby,,NOP,Yes,318
+Bradford,Precinct 9,First District Court of Appeal - Rachel Nordby,,NOP,Yes,386
+Bradford,Precinct 10,First District Court of Appeal - Rachel Nordby,,NOP,Yes,407
+Bradford,Precinct 11,First District Court of Appeal - Rachel Nordby,,NOP,Yes,322
+Bradford,Precinct 12,First District Court of Appeal - Rachel Nordby,,NOP,Yes,798
+Bradford,Precinct 13,First District Court of Appeal - Rachel Nordby,,NOP,Yes,262
+Bradford,Precinct 1,First District Court of Appeal - Rachel Nordby,,NOP,No,295
+Bradford,Precinct 2,First District Court of Appeal - Rachel Nordby,,NOP,No,153
+Bradford,Precinct 3,First District Court of Appeal - Rachel Nordby,,NOP,No,290
+Bradford,Precinct 4,First District Court of Appeal - Rachel Nordby,,NOP,No,184
+Bradford,Precinct 5,First District Court of Appeal - Rachel Nordby,,NOP,No,225
+Bradford,Precinct 6,First District Court of Appeal - Rachel Nordby,,NOP,No,304
+Bradford,Precinct 7,First District Court of Appeal - Rachel Nordby,,NOP,No,331
+Bradford,Precinct 8,First District Court of Appeal - Rachel Nordby,,NOP,No,166
+Bradford,Precinct 9,First District Court of Appeal - Rachel Nordby,,NOP,No,187
+Bradford,Precinct 10,First District Court of Appeal - Rachel Nordby,,NOP,No,163
+Bradford,Precinct 11,First District Court of Appeal - Rachel Nordby,,NOP,No,230
+Bradford,Precinct 12,First District Court of Appeal - Rachel Nordby,,NOP,No,380
+Bradford,Precinct 13,First District Court of Appeal - Rachel Nordby,,NOP,No,144
+Bradford,Precinct 1,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,534
+Bradford,Precinct 2,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,131
+Bradford,Precinct 3,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,509
+Bradford,Precinct 4,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,169
+Bradford,Precinct 5,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,444
+Bradford,Precinct 6,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,273
+Bradford,Precinct 7,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,484
+Bradford,Precinct 8,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,310
+Bradford,Precinct 9,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,368
+Bradford,Precinct 10,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,398
+Bradford,Precinct 11,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,320
+Bradford,Precinct 12,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,790
+Bradford,Precinct 13,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,262
+Bradford,Precinct 1,First District Court of Appeal - Tim Osterhaus,,NOP,No,303
+Bradford,Precinct 2,First District Court of Appeal - Tim Osterhaus,,NOP,No,164
+Bradford,Precinct 3,First District Court of Appeal - Tim Osterhaus,,NOP,No,303
+Bradford,Precinct 4,First District Court of Appeal - Tim Osterhaus,,NOP,No,192
+Bradford,Precinct 5,First District Court of Appeal - Tim Osterhaus,,NOP,No,225
+Bradford,Precinct 6,First District Court of Appeal - Tim Osterhaus,,NOP,No,303
+Bradford,Precinct 7,First District Court of Appeal - Tim Osterhaus,,NOP,No,337
+Bradford,Precinct 8,First District Court of Appeal - Tim Osterhaus,,NOP,No,174
+Bradford,Precinct 9,First District Court of Appeal - Tim Osterhaus,,NOP,No,203
+Bradford,Precinct 10,First District Court of Appeal - Tim Osterhaus,,NOP,No,166
+Bradford,Precinct 11,First District Court of Appeal - Tim Osterhaus,,NOP,No,230
+Bradford,Precinct 12,First District Court of Appeal - Tim Osterhaus,,NOP,No,389
+Bradford,Precinct 13,First District Court of Appeal - Tim Osterhaus,,NOP,No,144
+Bradford,Precinct 1,First District Court of Appeal - Clay Roberts,,NOP,Yes,531
+Bradford,Precinct 2,First District Court of Appeal - Clay Roberts,,NOP,Yes,146
+Bradford,Precinct 3,First District Court of Appeal - Clay Roberts,,NOP,Yes,493
+Bradford,Precinct 4,First District Court of Appeal - Clay Roberts,,NOP,Yes,169
+Bradford,Precinct 5,First District Court of Appeal - Clay Roberts,,NOP,Yes,419
+Bradford,Precinct 6,First District Court of Appeal - Clay Roberts,,NOP,Yes,277
+Bradford,Precinct 7,First District Court of Appeal - Clay Roberts,,NOP,Yes,491
+Bradford,Precinct 8,First District Court of Appeal - Clay Roberts,,NOP,Yes,317
+Bradford,Precinct 9,First District Court of Appeal - Clay Roberts,,NOP,Yes,365
+Bradford,Precinct 10,First District Court of Appeal - Clay Roberts,,NOP,Yes,385
+Bradford,Precinct 11,First District Court of Appeal - Clay Roberts,,NOP,Yes,297
+Bradford,Precinct 12,First District Court of Appeal - Clay Roberts,,NOP,Yes,724
+Bradford,Precinct 13,First District Court of Appeal - Clay Roberts,,NOP,Yes,247
+Bradford,Precinct 1,First District Court of Appeal - Clay Roberts,,NOP,No,312
+Bradford,Precinct 2,First District Court of Appeal - Clay Roberts,,NOP,No,148
+Bradford,Precinct 3,First District Court of Appeal - Clay Roberts,,NOP,No,319
+Bradford,Precinct 4,First District Court of Appeal - Clay Roberts,,NOP,No,190
+Bradford,Precinct 5,First District Court of Appeal - Clay Roberts,,NOP,No,252
+Bradford,Precinct 6,First District Court of Appeal - Clay Roberts,,NOP,No,301
+Bradford,Precinct 7,First District Court of Appeal - Clay Roberts,,NOP,No,332
+Bradford,Precinct 8,First District Court of Appeal - Clay Roberts,,NOP,No,167
+Bradford,Precinct 9,First District Court of Appeal - Clay Roberts,,NOP,No,200
+Bradford,Precinct 10,First District Court of Appeal - Clay Roberts,,NOP,No,176
+Bradford,Precinct 11,First District Court of Appeal - Clay Roberts,,NOP,No,257
+Bradford,Precinct 12,First District Court of Appeal - Clay Roberts,,NOP,No,452
+Bradford,Precinct 13,First District Court of Appeal - Clay Roberts,,NOP,No,159
+Bradford,Precinct 1,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,554
+Bradford,Precinct 2,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,141
+Bradford,Precinct 3,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,534
+Bradford,Precinct 4,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,177
+Bradford,Precinct 5,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,457
+Bradford,Precinct 6,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,276
+Bradford,Precinct 7,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,493
+Bradford,Precinct 8,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,322
+Bradford,Precinct 9,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,385
+Bradford,Precinct 10,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,406
+Bradford,Precinct 11,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,338
+Bradford,Precinct 12,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,801
+Bradford,Precinct 13,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,266
+Bradford,Precinct 1,First District Court of Appeal - Raymond Treadwell,,NOP,No,291
+Bradford,Precinct 2,First District Court of Appeal - Raymond Treadwell,,NOP,No,156
+Bradford,Precinct 3,First District Court of Appeal - Raymond Treadwell,,NOP,No,276
+Bradford,Precinct 4,First District Court of Appeal - Raymond Treadwell,,NOP,No,185
+Bradford,Precinct 5,First District Court of Appeal - Raymond Treadwell,,NOP,No,211
+Bradford,Precinct 6,First District Court of Appeal - Raymond Treadwell,,NOP,No,302
+Bradford,Precinct 7,First District Court of Appeal - Raymond Treadwell,,NOP,No,330
+Bradford,Precinct 8,First District Court of Appeal - Raymond Treadwell,,NOP,No,162
+Bradford,Precinct 9,First District Court of Appeal - Raymond Treadwell,,NOP,No,186
+Bradford,Precinct 10,First District Court of Appeal - Raymond Treadwell,,NOP,No,160
+Bradford,Precinct 11,First District Court of Appeal - Raymond Treadwell,,NOP,No,215
+Bradford,Precinct 12,First District Court of Appeal - Raymond Treadwell,,NOP,No,375
+Bradford,Precinct 13,First District Court of Appeal - Raymond Treadwell,,NOP,No,139
+Bradford,Precinct 1,Amendment 1,,NOP,Yes,360
+Bradford,Precinct 2,Amendment 1,,NOP,Yes,100
+Bradford,Precinct 3,Amendment 1,,NOP,Yes,386
+Bradford,Precinct 4,Amendment 1,,NOP,Yes,146
+Bradford,Precinct 5,Amendment 1,,NOP,Yes,334
+Bradford,Precinct 6,Amendment 1,,NOP,Yes,245
+Bradford,Precinct 7,Amendment 1,,NOP,Yes,368
+Bradford,Precinct 8,Amendment 1,,NOP,Yes,240
+Bradford,Precinct 9,Amendment 1,,NOP,Yes,265
+Bradford,Precinct 10,Amendment 1,,NOP,Yes,312
+Bradford,Precinct 11,Amendment 1,,NOP,Yes,284
+Bradford,Precinct 12,Amendment 1,,NOP,Yes,497
+Bradford,Precinct 13,Amendment 1,,NOP,Yes,161
+Bradford,Precinct 1,Amendment 1,,NOP,No,570
+Bradford,Precinct 2,Amendment 1,,NOP,No,207
+Bradford,Precinct 3,Amendment 1,,NOP,No,530
+Bradford,Precinct 4,Amendment 1,,NOP,No,230
+Bradford,Precinct 5,Amendment 1,,NOP,No,438
+Bradford,Precinct 6,Amendment 1,,NOP,No,380
+Bradford,Precinct 7,Amendment 1,,NOP,No,504
+Bradford,Precinct 8,Amendment 1,,NOP,No,290
+Bradford,Precinct 9,Amendment 1,,NOP,No,368
+Bradford,Precinct 10,Amendment 1,,NOP,No,331
+Bradford,Precinct 11,Amendment 1,,NOP,No,352
+Bradford,Precinct 12,Amendment 1,,NOP,No,799
+Bradford,Precinct 13,Amendment 1,,NOP,No,295
+Bradford,Precinct 1,Amendment 2,,NOP,Yes,781
+Bradford,Precinct 2,Amendment 2,,NOP,Yes,179
+Bradford,Precinct 3,Amendment 2,,NOP,Yes,772
+Bradford,Precinct 4,Amendment 2,,NOP,Yes,200
+Bradford,Precinct 5,Amendment 2,,NOP,Yes,641
+Bradford,Precinct 6,Amendment 2,,NOP,Yes,358
+Bradford,Precinct 7,Amendment 2,,NOP,Yes,593
+Bradford,Precinct 8,Amendment 2,,NOP,Yes,446
+Bradford,Precinct 9,Amendment 2,,NOP,Yes,527
+Bradford,Precinct 10,Amendment 2,,NOP,Yes,523
+Bradford,Precinct 11,Amendment 2,,NOP,Yes,498
+Bradford,Precinct 12,Amendment 2,,NOP,Yes,956
+Bradford,Precinct 13,Amendment 2,,NOP,Yes,383
+Bradford,Precinct 1,Amendment 2,,NOP,No,175
+Bradford,Precinct 2,Amendment 2,,NOP,No,137
+Bradford,Precinct 3,Amendment 2,,NOP,No,171
+Bradford,Precinct 4,Amendment 2,,NOP,No,179
+Bradford,Precinct 5,Amendment 2,,NOP,No,155
+Bradford,Precinct 6,Amendment 2,,NOP,No,281
+Bradford,Precinct 7,Amendment 2,,NOP,No,302
+Bradford,Precinct 8,Amendment 2,,NOP,No,95
+Bradford,Precinct 9,Amendment 2,,NOP,No,127
+Bradford,Precinct 10,Amendment 2,,NOP,No,132
+Bradford,Precinct 11,Amendment 2,,NOP,No,161
+Bradford,Precinct 12,Amendment 2,,NOP,No,376
+Bradford,Precinct 13,Amendment 2,,NOP,No,96
+Bradford,Precinct 1,Amendment 3,,NOP,Yes,713
+Bradford,Precinct 2,Amendment 3,,NOP,Yes,161
+Bradford,Precinct 3,Amendment 3,,NOP,Yes,735
+Bradford,Precinct 4,Amendment 3,,NOP,Yes,192
+Bradford,Precinct 5,Amendment 3,,NOP,Yes,637
+Bradford,Precinct 6,Amendment 3,,NOP,Yes,338
+Bradford,Precinct 7,Amendment 3,,NOP,Yes,569
+Bradford,Precinct 8,Amendment 3,,NOP,Yes,401
+Bradford,Precinct 9,Amendment 3,,NOP,Yes,519
+Bradford,Precinct 10,Amendment 3,,NOP,Yes,481
+Bradford,Precinct 11,Amendment 3,,NOP,Yes,495
+Bradford,Precinct 12,Amendment 3,,NOP,Yes,978
+Bradford,Precinct 13,Amendment 3,,NOP,Yes,333
+Bradford,Precinct 1,Amendment 3,,NOP,No,251
+Bradford,Precinct 2,Amendment 3,,NOP,No,156
+Bradford,Precinct 3,Amendment 3,,NOP,No,233
+Bradford,Precinct 4,Amendment 3,,NOP,No,192
+Bradford,Precinct 5,Amendment 3,,NOP,No,180
+Bradford,Precinct 6,Amendment 3,,NOP,No,318
+Bradford,Precinct 7,Amendment 3,,NOP,No,350
+Bradford,Precinct 8,Amendment 3,,NOP,No,151
+Bradford,Precinct 9,Amendment 3,,NOP,No,154
+Bradford,Precinct 10,Amendment 3,,NOP,No,188
+Bradford,Precinct 11,Amendment 3,,NOP,No,180
+Bradford,Precinct 12,Amendment 3,,NOP,No,375
+Bradford,Precinct 13,Amendment 3,,NOP,No,151

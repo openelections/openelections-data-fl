@@ -1,0 +1,357 @@
+county,precinct,office,district,party,candidate,votes
+Holmes,Ponce de Leon,U.S. Senate,,REP,Ashley Moody,550
+Holmes,Pine Log,U.S. Senate,,REP,Ashley Moody,597
+Holmes,New Hope,U.S. Senate,,REP,Ashley Moody,473
+Holmes,Bethlehem,U.S. Senate,,REP,Ashley Moody,791
+Holmes,Gritney,U.S. Senate,,REP,Ashley Moody,275
+Holmes,Noma,U.S. Senate,,REP,Ashley Moody,1215
+Holmes,West Bonifay,U.S. Senate,,REP,Ashley Moody,917
+Holmes,East Bonifay,U.S. Senate,,REP,Ashley Moody,596
+Holmes,Ponce de Leon,U.S. Senate,,DEM,Angie Nixon,81
+Holmes,Pine Log,U.S. Senate,,DEM,Angie Nixon,73
+Holmes,New Hope,U.S. Senate,,DEM,Angie Nixon,75
+Holmes,Bethlehem,U.S. Senate,,DEM,Angie Nixon,108
+Holmes,Gritney,U.S. Senate,,DEM,Angie Nixon,28
+Holmes,Noma,U.S. Senate,,DEM,Angie Nixon,108
+Holmes,West Bonifay,U.S. Senate,,DEM,Angie Nixon,130
+Holmes,East Bonifay,U.S. Senate,,DEM,Angie Nixon,127
+Holmes,Ponce de Leon,U.S. Senate,,NPA,Neil J. Gillespie,6
+Holmes,Pine Log,U.S. Senate,,NPA,Neil J. Gillespie,9
+Holmes,New Hope,U.S. Senate,,NPA,Neil J. Gillespie,7
+Holmes,Bethlehem,U.S. Senate,,NPA,Neil J. Gillespie,9
+Holmes,Gritney,U.S. Senate,,NPA,Neil J. Gillespie,2
+Holmes,Noma,U.S. Senate,,NPA,Neil J. Gillespie,12
+Holmes,West Bonifay,U.S. Senate,,NPA,Neil J. Gillespie,13
+Holmes,East Bonifay,U.S. Senate,,NPA,Neil J. Gillespie,6
+Holmes,Ponce de Leon,U.S. House,2,REP,Austin Rogers,543
+Holmes,Pine Log,U.S. House,2,REP,Austin Rogers,593
+Holmes,New Hope,U.S. House,2,REP,Austin Rogers,466
+Holmes,Bethlehem,U.S. House,2,REP,Austin Rogers,788
+Holmes,Gritney,U.S. House,2,REP,Austin Rogers,272
+Holmes,Noma,U.S. House,2,REP,Austin Rogers,1208
+Holmes,West Bonifay,U.S. House,2,REP,Austin Rogers,910
+Holmes,East Bonifay,U.S. House,2,REP,Austin Rogers,580
+Holmes,Ponce de Leon,U.S. House,2,DEM,Amanda Marie Green,90
+Holmes,Pine Log,U.S. House,2,DEM,Amanda Marie Green,79
+Holmes,New Hope,U.S. House,2,DEM,Amanda Marie Green,86
+Holmes,Bethlehem,U.S. House,2,DEM,Amanda Marie Green,115
+Holmes,Gritney,U.S. House,2,DEM,Amanda Marie Green,31
+Holmes,Noma,U.S. House,2,DEM,Amanda Marie Green,124
+Holmes,West Bonifay,U.S. House,2,DEM,Amanda Marie Green,144
+Holmes,East Bonifay,U.S. House,2,DEM,Amanda Marie Green,145
+Holmes,Ponce de Leon,Governor,,REP,Donalds / Avila,534
+Holmes,Pine Log,Governor,,REP,Donalds / Avila,584
+Holmes,New Hope,Governor,,REP,Donalds / Avila,469
+Holmes,Bethlehem,Governor,,REP,Donalds / Avila,775
+Holmes,Gritney,Governor,,REP,Donalds / Avila,267
+Holmes,Noma,Governor,,REP,Donalds / Avila,1185
+Holmes,West Bonifay,Governor,,REP,Donalds / Avila,891
+Holmes,East Bonifay,Governor,,REP,Donalds / Avila,580
+Holmes,Ponce de Leon,Governor,,DEM,Jolly / Graham,88
+Holmes,Pine Log,Governor,,DEM,Jolly / Graham,79
+Holmes,New Hope,Governor,,DEM,Jolly / Graham,76
+Holmes,Bethlehem,Governor,,DEM,Jolly / Graham,105
+Holmes,Gritney,Governor,,DEM,Jolly / Graham,30
+Holmes,Noma,Governor,,DEM,Jolly / Graham,115
+Holmes,West Bonifay,Governor,,DEM,Jolly / Graham,139
+Holmes,East Bonifay,Governor,,DEM,Jolly / Graham,141
+Holmes,Ponce de Leon,Governor,,LPF,Jewett / Skelly,6
+Holmes,Pine Log,Governor,,LPF,Jewett / Skelly,4
+Holmes,New Hope,Governor,,LPF,Jewett / Skelly,3
+Holmes,Bethlehem,Governor,,LPF,Jewett / Skelly,8
+Holmes,Gritney,Governor,,LPF,Jewett / Skelly,1
+Holmes,Noma,Governor,,LPF,Jewett / Skelly,3
+Holmes,West Bonifay,Governor,,LPF,Jewett / Skelly,5
+Holmes,East Bonifay,Governor,,LPF,Jewett / Skelly,3
+Holmes,Ponce de Leon,Governor,,NPA,Burkett / Coto,0
+Holmes,Pine Log,Governor,,NPA,Burkett / Coto,3
+Holmes,New Hope,Governor,,NPA,Burkett / Coto,1
+Holmes,Bethlehem,Governor,,NPA,Burkett / Coto,3
+Holmes,Gritney,Governor,,NPA,Burkett / Coto,1
+Holmes,Noma,Governor,,NPA,Burkett / Coto,5
+Holmes,West Bonifay,Governor,,NPA,Burkett / Coto,8
+Holmes,East Bonifay,Governor,,NPA,Burkett / Coto,0
+Holmes,Ponce de Leon,Governor,,NPA,Russo / Rodriguez,3
+Holmes,Pine Log,Governor,,NPA,Russo / Rodriguez,1
+Holmes,New Hope,Governor,,NPA,Russo / Rodriguez,2
+Holmes,Bethlehem,Governor,,NPA,Russo / Rodriguez,4
+Holmes,Gritney,Governor,,NPA,Russo / Rodriguez,4
+Holmes,Noma,Governor,,NPA,Russo / Rodriguez,1
+Holmes,West Bonifay,Governor,,NPA,Russo / Rodriguez,2
+Holmes,East Bonifay,Governor,,NPA,Russo / Rodriguez,2
+Holmes,Ponce de Leon,Governor,,NPA,Dimanche / Rojas,0
+Holmes,Pine Log,Governor,,NPA,Dimanche / Rojas,1
+Holmes,New Hope,Governor,,NPA,Dimanche / Rojas,0
+Holmes,Bethlehem,Governor,,NPA,Dimanche / Rojas,0
+Holmes,Gritney,Governor,,NPA,Dimanche / Rojas,0
+Holmes,Noma,Governor,,NPA,Dimanche / Rojas,1
+Holmes,West Bonifay,Governor,,NPA,Dimanche / Rojas,3
+Holmes,East Bonifay,Governor,,NPA,Dimanche / Rojas,0
+Holmes,Ponce de Leon,Governor,,NPA,Abrams / Van Vactor,0
+Holmes,Pine Log,Governor,,NPA,Abrams / Van Vactor,0
+Holmes,New Hope,Governor,,NPA,Abrams / Van Vactor,1
+Holmes,Bethlehem,Governor,,NPA,Abrams / Van Vactor,2
+Holmes,Gritney,Governor,,NPA,Abrams / Van Vactor,0
+Holmes,Noma,Governor,,NPA,Abrams / Van Vactor,5
+Holmes,West Bonifay,Governor,,NPA,Abrams / Van Vactor,3
+Holmes,East Bonifay,Governor,,NPA,Abrams / Van Vactor,0
+Holmes,Ponce de Leon,Governor,,NPA,Datto / Santana,1
+Holmes,Pine Log,Governor,,NPA,Datto / Santana,0
+Holmes,New Hope,Governor,,NPA,Datto / Santana,0
+Holmes,Bethlehem,Governor,,NPA,Datto / Santana,5
+Holmes,Gritney,Governor,,NPA,Datto / Santana,0
+Holmes,Noma,Governor,,NPA,Datto / Santana,2
+Holmes,West Bonifay,Governor,,NPA,Datto / Santana,3
+Holmes,East Bonifay,Governor,,NPA,Datto / Santana,0
+Holmes,Ponce de Leon,Attorney General,,REP,James Uthmeier,556
+Holmes,Pine Log,Attorney General,,REP,James Uthmeier,601
+Holmes,New Hope,Attorney General,,REP,James Uthmeier,470
+Holmes,Bethlehem,Attorney General,,REP,James Uthmeier,798
+Holmes,Gritney,Attorney General,,REP,James Uthmeier,276
+Holmes,Noma,Attorney General,,REP,James Uthmeier,1218
+Holmes,West Bonifay,Attorney General,,REP,James Uthmeier,927
+Holmes,East Bonifay,Attorney General,,REP,James Uthmeier,587
+Holmes,Ponce de Leon,Attorney General,,DEM,Jose Javier Rodriguez,80
+Holmes,Pine Log,Attorney General,,DEM,Jose Javier Rodriguez,72
+Holmes,New Hope,Attorney General,,DEM,Jose Javier Rodriguez,78
+Holmes,Bethlehem,Attorney General,,DEM,Jose Javier Rodriguez,108
+Holmes,Gritney,Attorney General,,DEM,Jose Javier Rodriguez,26
+Holmes,Noma,Attorney General,,DEM,Jose Javier Rodriguez,113
+Holmes,West Bonifay,Attorney General,,DEM,Jose Javier Rodriguez,134
+Holmes,East Bonifay,Attorney General,,DEM,Jose Javier Rodriguez,139
+Holmes,Ponce de Leon,Chief Financial Officer,,REP,Blaise Ingoglia,545
+Holmes,Pine Log,Chief Financial Officer,,REP,Blaise Ingoglia,591
+Holmes,New Hope,Chief Financial Officer,,REP,Blaise Ingoglia,468
+Holmes,Bethlehem,Chief Financial Officer,,REP,Blaise Ingoglia,786
+Holmes,Gritney,Chief Financial Officer,,REP,Blaise Ingoglia,276
+Holmes,Noma,Chief Financial Officer,,REP,Blaise Ingoglia,1205
+Holmes,West Bonifay,Chief Financial Officer,,REP,Blaise Ingoglia,904
+Holmes,East Bonifay,Chief Financial Officer,,REP,Blaise Ingoglia,582
+Holmes,Ponce de Leon,Chief Financial Officer,,DEM,Annette Taddeo,86
+Holmes,Pine Log,Chief Financial Officer,,DEM,Annette Taddeo,77
+Holmes,New Hope,Chief Financial Officer,,DEM,Annette Taddeo,79
+Holmes,Bethlehem,Chief Financial Officer,,DEM,Annette Taddeo,115
+Holmes,Gritney,Chief Financial Officer,,DEM,Annette Taddeo,27
+Holmes,Noma,Chief Financial Officer,,DEM,Annette Taddeo,119
+Holmes,West Bonifay,Chief Financial Officer,,DEM,Annette Taddeo,149
+Holmes,East Bonifay,Chief Financial Officer,,DEM,Annette Taddeo,139
+Holmes,Ponce de Leon,Commissioner of Agriculture,,REP,Wilton Simpson,554
+Holmes,Pine Log,Commissioner of Agriculture,,REP,Wilton Simpson,605
+Holmes,New Hope,Commissioner of Agriculture,,REP,Wilton Simpson,478
+Holmes,Bethlehem,Commissioner of Agriculture,,REP,Wilton Simpson,789
+Holmes,Gritney,Commissioner of Agriculture,,REP,Wilton Simpson,278
+Holmes,Noma,Commissioner of Agriculture,,REP,Wilton Simpson,1202
+Holmes,West Bonifay,Commissioner of Agriculture,,REP,Wilton Simpson,916
+Holmes,East Bonifay,Commissioner of Agriculture,,REP,Wilton Simpson,589
+Holmes,Ponce de Leon,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,81
+Holmes,Pine Log,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,69
+Holmes,New Hope,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,72
+Holmes,Bethlehem,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,115
+Holmes,Gritney,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,26
+Holmes,Noma,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,120
+Holmes,West Bonifay,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,138
+Holmes,East Bonifay,Commissioner of Agriculture,,DEM,Joey Mendoza Atkins,135
+Holmes,Ponce de Leon,State Senate,2,REP,Jay Trumbull,555
+Holmes,Pine Log,State Senate,2,REP,Jay Trumbull,605
+Holmes,New Hope,State Senate,2,REP,Jay Trumbull,480
+Holmes,Bethlehem,State Senate,2,REP,Jay Trumbull,795
+Holmes,Gritney,State Senate,2,REP,Jay Trumbull,279
+Holmes,Noma,State Senate,2,REP,Jay Trumbull,1213
+Holmes,West Bonifay,State Senate,2,REP,Jay Trumbull,922
+Holmes,East Bonifay,State Senate,2,REP,Jay Trumbull,594
+Holmes,Ponce de Leon,State Senate,2,DEM,Lauren Donahoo,80
+Holmes,Pine Log,State Senate,2,DEM,Lauren Donahoo,71
+Holmes,New Hope,State Senate,2,DEM,Lauren Donahoo,73
+Holmes,Bethlehem,State Senate,2,DEM,Lauren Donahoo,109
+Holmes,Gritney,State Senate,2,DEM,Lauren Donahoo,26
+Holmes,Noma,State Senate,2,DEM,Lauren Donahoo,116
+Holmes,West Bonifay,State Senate,2,DEM,Lauren Donahoo,133
+Holmes,East Bonifay,State Senate,2,DEM,Lauren Donahoo,133
+Holmes,Ponce de Leon,State House,5,REP,Shane Abbott,561
+Holmes,Pine Log,State House,5,REP,Shane Abbott,610
+Holmes,New Hope,State House,5,REP,Shane Abbott,483
+Holmes,Bethlehem,State House,5,REP,Shane Abbott,800
+Holmes,Gritney,State House,5,REP,Shane Abbott,276
+Holmes,Noma,State House,5,REP,Shane Abbott,1211
+Holmes,West Bonifay,State House,5,REP,Shane Abbott,934
+Holmes,East Bonifay,State House,5,REP,Shane Abbott,594
+Holmes,Ponce de Leon,State House,5,DEM,Alex Finney,73
+Holmes,Pine Log,State House,5,DEM,Alex Finney,63
+Holmes,New Hope,State House,5,DEM,Alex Finney,64
+Holmes,Bethlehem,State House,5,DEM,Alex Finney,100
+Holmes,Gritney,State House,5,DEM,Alex Finney,26
+Holmes,Noma,State House,5,DEM,Alex Finney,113
+Holmes,West Bonifay,State House,5,DEM,Alex Finney,122
+Holmes,East Bonifay,State House,5,DEM,Alex Finney,130
+Holmes,Ponce de Leon,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,352
+Holmes,Pine Log,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,348
+Holmes,New Hope,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,356
+Holmes,Bethlehem,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,535
+Holmes,Gritney,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,171
+Holmes,Noma,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,801
+Holmes,West Bonifay,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,661
+Holmes,East Bonifay,Justice of the Supreme Court - Carlos G. Muniz,,NOP,Yes,431
+Holmes,Ponce de Leon,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,228
+Holmes,Pine Log,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,252
+Holmes,New Hope,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,157
+Holmes,Bethlehem,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,300
+Holmes,Gritney,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,103
+Holmes,Noma,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,427
+Holmes,West Bonifay,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,340
+Holmes,East Bonifay,Justice of the Supreme Court - Carlos G. Muniz,,NOP,No,244
+Holmes,Ponce de Leon,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,343
+Holmes,Pine Log,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,328
+Holmes,New Hope,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,310
+Holmes,Bethlehem,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,511
+Holmes,Gritney,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,168
+Holmes,Noma,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,745
+Holmes,West Bonifay,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,618
+Holmes,East Bonifay,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,Yes,444
+Holmes,Ponce de Leon,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,233
+Holmes,Pine Log,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,264
+Holmes,New Hope,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,195
+Holmes,Bethlehem,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,323
+Holmes,Gritney,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,104
+Holmes,Noma,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,467
+Holmes,West Bonifay,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,378
+Holmes,East Bonifay,"First District Court of Appeal - Joseph Lewis, Jr.",,NOP,No,234
+Holmes,Ponce de Leon,First District Court of Appeal - Rachel Nordby,,NOP,Yes,371
+Holmes,Pine Log,First District Court of Appeal - Rachel Nordby,,NOP,Yes,369
+Holmes,New Hope,First District Court of Appeal - Rachel Nordby,,NOP,Yes,349
+Holmes,Bethlehem,First District Court of Appeal - Rachel Nordby,,NOP,Yes,554
+Holmes,Gritney,First District Court of Appeal - Rachel Nordby,,NOP,Yes,182
+Holmes,Noma,First District Court of Appeal - Rachel Nordby,,NOP,Yes,806
+Holmes,West Bonifay,First District Court of Appeal - Rachel Nordby,,NOP,Yes,675
+Holmes,East Bonifay,First District Court of Appeal - Rachel Nordby,,NOP,Yes,435
+Holmes,Ponce de Leon,First District Court of Appeal - Rachel Nordby,,NOP,No,207
+Holmes,Pine Log,First District Court of Appeal - Rachel Nordby,,NOP,No,223
+Holmes,New Hope,First District Court of Appeal - Rachel Nordby,,NOP,No,156
+Holmes,Bethlehem,First District Court of Appeal - Rachel Nordby,,NOP,No,279
+Holmes,Gritney,First District Court of Appeal - Rachel Nordby,,NOP,No,93
+Holmes,Noma,First District Court of Appeal - Rachel Nordby,,NOP,No,397
+Holmes,West Bonifay,First District Court of Appeal - Rachel Nordby,,NOP,No,319
+Holmes,East Bonifay,First District Court of Appeal - Rachel Nordby,,NOP,No,242
+Holmes,Ponce de Leon,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,353
+Holmes,Pine Log,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,349
+Holmes,New Hope,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,348
+Holmes,Bethlehem,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,524
+Holmes,Gritney,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,173
+Holmes,Noma,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,776
+Holmes,West Bonifay,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,654
+Holmes,East Bonifay,First District Court of Appeal - Tim Osterhaus,,NOP,Yes,440
+Holmes,Ponce de Leon,First District Court of Appeal - Tim Osterhaus,,NOP,No,222
+Holmes,Pine Log,First District Court of Appeal - Tim Osterhaus,,NOP,No,235
+Holmes,New Hope,First District Court of Appeal - Tim Osterhaus,,NOP,No,155
+Holmes,Bethlehem,First District Court of Appeal - Tim Osterhaus,,NOP,No,305
+Holmes,Gritney,First District Court of Appeal - Tim Osterhaus,,NOP,No,101
+Holmes,Noma,First District Court of Appeal - Tim Osterhaus,,NOP,No,430
+Holmes,West Bonifay,First District Court of Appeal - Tim Osterhaus,,NOP,No,338
+Holmes,East Bonifay,First District Court of Appeal - Tim Osterhaus,,NOP,No,236
+Holmes,Ponce de Leon,First District Court of Appeal - Clay Roberts,,NOP,Yes,351
+Holmes,Pine Log,First District Court of Appeal - Clay Roberts,,NOP,Yes,333
+Holmes,New Hope,First District Court of Appeal - Clay Roberts,,NOP,Yes,324
+Holmes,Bethlehem,First District Court of Appeal - Clay Roberts,,NOP,Yes,515
+Holmes,Gritney,First District Court of Appeal - Clay Roberts,,NOP,Yes,173
+Holmes,Noma,First District Court of Appeal - Clay Roberts,,NOP,Yes,781
+Holmes,West Bonifay,First District Court of Appeal - Clay Roberts,,NOP,Yes,632
+Holmes,East Bonifay,First District Court of Appeal - Clay Roberts,,NOP,Yes,442
+Holmes,Ponce de Leon,First District Court of Appeal - Clay Roberts,,NOP,No,226
+Holmes,Pine Log,First District Court of Appeal - Clay Roberts,,NOP,No,254
+Holmes,New Hope,First District Court of Appeal - Clay Roberts,,NOP,No,180
+Holmes,Bethlehem,First District Court of Appeal - Clay Roberts,,NOP,No,312
+Holmes,Gritney,First District Court of Appeal - Clay Roberts,,NOP,No,100
+Holmes,Noma,First District Court of Appeal - Clay Roberts,,NOP,No,428
+Holmes,West Bonifay,First District Court of Appeal - Clay Roberts,,NOP,No,355
+Holmes,East Bonifay,First District Court of Appeal - Clay Roberts,,NOP,No,234
+Holmes,Ponce de Leon,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,382
+Holmes,Pine Log,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,375
+Holmes,New Hope,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,366
+Holmes,Bethlehem,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,565
+Holmes,Gritney,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,178
+Holmes,Noma,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,830
+Holmes,West Bonifay,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,691
+Holmes,East Bonifay,First District Court of Appeal - Raymond Treadwell,,NOP,Yes,457
+Holmes,Ponce de Leon,First District Court of Appeal - Raymond Treadwell,,NOP,No,196
+Holmes,Pine Log,First District Court of Appeal - Raymond Treadwell,,NOP,No,217
+Holmes,New Hope,First District Court of Appeal - Raymond Treadwell,,NOP,No,138
+Holmes,Bethlehem,First District Court of Appeal - Raymond Treadwell,,NOP,No,268
+Holmes,Gritney,First District Court of Appeal - Raymond Treadwell,,NOP,No,96
+Holmes,Noma,First District Court of Appeal - Raymond Treadwell,,NOP,No,380
+Holmes,West Bonifay,First District Court of Appeal - Raymond Treadwell,,NOP,No,303
+Holmes,East Bonifay,First District Court of Appeal - Raymond Treadwell,,NOP,No,220
+Holmes,West Bonifay,Bonifay City Council Seat 1,,NPA,Eddie Dixon,186
+Holmes,East Bonifay,Bonifay City Council Seat 1,,NPA,Eddie Dixon,217
+Holmes,West Bonifay,Bonifay City Council Seat 1,,NPA,Stephanie Newcomb,131
+Holmes,East Bonifay,Bonifay City Council Seat 1,,NPA,Stephanie Newcomb,136
+Holmes,West Bonifay,Bonifay City Council Seat 2,,NPA,Jason Powell,147
+Holmes,East Bonifay,Bonifay City Council Seat 2,,NPA,Jason Powell,172
+Holmes,West Bonifay,Bonifay City Council Seat 2,,NPA,James Sellers,168
+Holmes,East Bonifay,Bonifay City Council Seat 2,,NPA,James Sellers,183
+Holmes,West Bonifay,Bonifay City Council Seat 3,,NPA,Shelley Carroll,138
+Holmes,East Bonifay,Bonifay City Council Seat 3,,NPA,Shelley Carroll,147
+Holmes,West Bonifay,Bonifay City Council Seat 3,,NPA,Lynn Marshall,176
+Holmes,East Bonifay,Bonifay City Council Seat 3,,NPA,Lynn Marshall,206
+Holmes,Ponce de Leon,Budget Stabilization Fund,,NOP,Yes,302
+Holmes,Pine Log,Budget Stabilization Fund,,NOP,Yes,298
+Holmes,New Hope,Budget Stabilization Fund,,NOP,Yes,214
+Holmes,Bethlehem,Budget Stabilization Fund,,NOP,Yes,436
+Holmes,Gritney,Budget Stabilization Fund,,NOP,Yes,141
+Holmes,Noma,Budget Stabilization Fund,,NOP,Yes,565
+Holmes,West Bonifay,Budget Stabilization Fund,,NOP,Yes,444
+Holmes,East Bonifay,Budget Stabilization Fund,,NOP,Yes,306
+Holmes,Ponce de Leon,Budget Stabilization Fund,,NOP,No,307
+Holmes,Pine Log,Budget Stabilization Fund,,NOP,No,337
+Holmes,New Hope,Budget Stabilization Fund,,NOP,No,311
+Holmes,Bethlehem,Budget Stabilization Fund,,NOP,No,419
+Holmes,Gritney,Budget Stabilization Fund,,NOP,No,145
+Holmes,Noma,Budget Stabilization Fund,,NOP,No,729
+Holmes,West Bonifay,Budget Stabilization Fund,,NOP,No,565
+Holmes,East Bonifay,Budget Stabilization Fund,,NOP,No,392
+Holmes,Ponce de Leon,Tangible Personal Property Tax,,NOP,Yes,520
+Holmes,Pine Log,Tangible Personal Property Tax,,NOP,Yes,552
+Holmes,New Hope,Tangible Personal Property Tax,,NOP,Yes,435
+Holmes,Bethlehem,Tangible Personal Property Tax,,NOP,Yes,744
+Holmes,Gritney,Tangible Personal Property Tax,,NOP,Yes,255
+Holmes,Noma,Tangible Personal Property Tax,,NOP,Yes,1083
+Holmes,West Bonifay,Tangible Personal Property Tax,,NOP,Yes,813
+Holmes,East Bonifay,Tangible Personal Property Tax,,NOP,Yes,520
+Holmes,Ponce de Leon,Tangible Personal Property Tax,,NOP,No,103
+Holmes,Pine Log,Tangible Personal Property Tax,,NOP,No,103
+Holmes,New Hope,Tangible Personal Property Tax,,NOP,No,104
+Holmes,Bethlehem,Tangible Personal Property Tax,,NOP,No,133
+Holmes,Gritney,Tangible Personal Property Tax,,NOP,No,42
+Holmes,Noma,Tangible Personal Property Tax,,NOP,No,226
+Holmes,West Bonifay,Tangible Personal Property Tax,,NOP,No,222
+Holmes,East Bonifay,Tangible Personal Property Tax,,NOP,No,186
+Holmes,Ponce de Leon,Increased Homestead Exemption,,NOP,Yes,475
+Holmes,Pine Log,Increased Homestead Exemption,,NOP,Yes,479
+Holmes,New Hope,Increased Homestead Exemption,,NOP,Yes,402
+Holmes,Bethlehem,Increased Homestead Exemption,,NOP,Yes,692
+Holmes,Gritney,Increased Homestead Exemption,,NOP,Yes,242
+Holmes,Noma,Increased Homestead Exemption,,NOP,Yes,1030
+Holmes,West Bonifay,Increased Homestead Exemption,,NOP,Yes,794
+Holmes,East Bonifay,Increased Homestead Exemption,,NOP,Yes,500
+Holmes,Ponce de Leon,Increased Homestead Exemption,,NOP,No,149
+Holmes,Pine Log,Increased Homestead Exemption,,NOP,No,181
+Holmes,New Hope,Increased Homestead Exemption,,NOP,No,136
+Holmes,Bethlehem,Increased Homestead Exemption,,NOP,No,191
+Holmes,Gritney,Increased Homestead Exemption,,NOP,No,55
+Holmes,Noma,Increased Homestead Exemption,,NOP,No,288
+Holmes,West Bonifay,Increased Homestead Exemption,,NOP,No,243
+Holmes,East Bonifay,Increased Homestead Exemption,,NOP,No,211
+Holmes,Ponce de Leon,Holmes County Resolution 2026-03-31,,NOP,Yes,350
+Holmes,Pine Log,Holmes County Resolution 2026-03-31,,NOP,Yes,323
+Holmes,New Hope,Holmes County Resolution 2026-03-31,,NOP,Yes,247
+Holmes,Bethlehem,Holmes County Resolution 2026-03-31,,NOP,Yes,353
+Holmes,Gritney,Holmes County Resolution 2026-03-31,,NOP,Yes,139
+Holmes,Noma,Holmes County Resolution 2026-03-31,,NOP,Yes,553
+Holmes,West Bonifay,Holmes County Resolution 2026-03-31,,NOP,Yes,413
+Holmes,East Bonifay,Holmes County Resolution 2026-03-31,,NOP,Yes,296
+Holmes,Ponce de Leon,Holmes County Resolution 2026-03-31,,NOP,No,270
+Holmes,Pine Log,Holmes County Resolution 2026-03-31,,NOP,No,338
+Holmes,New Hope,Holmes County Resolution 2026-03-31,,NOP,No,286
+Holmes,Bethlehem,Holmes County Resolution 2026-03-31,,NOP,No,530
+Holmes,Gritney,Holmes County Resolution 2026-03-31,,NOP,No,158
+Holmes,Noma,Holmes County Resolution 2026-03-31,,NOP,No,752
+Holmes,West Bonifay,Holmes County Resolution 2026-03-31,,NOP,No,626
+Holmes,East Bonifay,Holmes County Resolution 2026-03-31,,NOP,No,416
