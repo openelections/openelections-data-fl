@@ -149,7 +149,7 @@ def main():
     label_codes = collections.defaultdict(set)
     for r in rows:
         # primaries give each party its own contest code (suffix 1/2); those are one contest here
-        c = r["code"][:5] if a.election == "primary" and (r["code"] in OFFICE_BY_CODE or r["code"][:2] in OFFICE_BY_PREFIX) else r["code"]
+        c = r["code"][:5] if a.election.endswith("primary") and (r["code"] in OFFICE_BY_CODE or r["code"][:2] in OFFICE_BY_PREFIX) else r["code"]
         label_codes[(r["cc"], office_of(r), district_of(r))].add(c)
     clash = {k for k, v in label_codes.items() if len(v) > 1}
 
@@ -169,7 +169,7 @@ def main():
             off = f"{off} (contest {r['code']})"
         cand = special_name(r) or canon.get((r["code"], r["doe_no"]), r["candidate"])
         party = "NA" if special_name(r) else (r["party"] or "NA")
-        if special_name(r) and a.election == "primary" and r["code"][-1:] in ("1", "2") and \
+        if special_name(r) and a.election.endswith("primary") and r["code"][-1:] in ("1", "2") and \
                 (r["code"] in OFFICE_BY_CODE or r["code"][:2] in OFFICE_BY_PREFIX):
             party = "REP" if r["code"][-1] == "1" else "DEM"     # over/under rows belong to a party's primary
         k = (county, pct, off, dist, party, cand)
