@@ -22,6 +22,12 @@ DISTRICTED = [(r"^(Representative (in )?Congress|Rep in Congress|U\.?S\.? Congre
               (r"^State Representative\b", "State House"), (r"^State Senator\b", "State Senate")]
 
 
+# Contests whose source name carries no district number; districts confirmed by matching the candidates
+# against other counties' files (county -> {office: district}).
+DISTRICT_OVERRIDES = {"Bradford": {"U.S. House": "3", "State Senate": "6", "State House": "10"},
+                      "Jefferson": {"U.S. House": "2"}}
+
+
 def clean(s):
     return re.sub(r"\s+", " ", s.replace("“", '"').replace("”", '"')).strip()
 
@@ -69,6 +75,8 @@ def convert(src, county, out_dir, problems):
         votes = r["Total Votes"].replace(",", "").strip()
         if not votes.isdigit():
             problems.append((county, "bad votes", r)); continue
+        if not district:
+            district = DISTRICT_OVERRIDES.get(county, {}).get(office, "")
         if office in ("U.S. House", "State House", "State Senate") and not district:
             problems.append((county, "no district", r["Contest"]))
         key = (clean(r["Precinct Name"]), office, district, party, cand)
