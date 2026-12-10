@@ -27,7 +27,12 @@ COLS = ["cc", "county", "elec_no", "date", "elec_name", "pct", "pct_loc", "reg",
 OFFICE_BY_PREFIX = {"10": "President", "12": "U.S. Senate", "14": "U.S. House",
                     "24": "State Senate", "26": "State House"}
 OFFICE_BY_CODE = {"160000": "Governor", "160200": "Attorney General",       # statewide offices
-                  "160500": "Chief Financial Officer", "160800": "Commissioner of Agriculture"}
+                  "160500": "Chief Financial Officer", "160800": "Commissioner of Agriculture",
+                  # primaries: one contest code per party (suffix 1 = REP, 2 = DEM)
+                  "120001": "U.S. Senate", "120002": "U.S. Senate", "160001": "Governor", "160002": "Governor",
+                  "160201": "Attorney General", "160202": "Attorney General",
+                  "160501": "Chief Financial Officer", "160502": "Chief Financial Officer",
+                  "160801": "Commissioner of Agriculture", "160802": "Commissioner of Agriculture"}
 DISTRICTED = {"14", "24", "26"}           # district = digits 3-5 of the contest code
 
 
@@ -40,7 +45,7 @@ def read(path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("folder"); ap.add_argument("date"); ap.add_argument("--out", default=".")
+    ap.add_argument("folder"); ap.add_argument("date"); ap.add_argument("--out", default="."); ap.add_argument("--election", default="general")
     a = ap.parse_args()
     files = sorted(glob.glob(os.path.join(a.folder, "*_Pct*.txt")))
     main_files = [f for f in files if "recount" not in f.lower()]
@@ -143,7 +148,9 @@ def main():
     # both called "City of Sebastian 2 Year Term") are told apart by appending the contest code.
     label_codes = collections.defaultdict(set)
     for r in rows:
-        label_codes[(r["cc"], office_of(r), district_of(r))].add(r["code"])
+        # primaries give each party its own contest code (suffix 1/2); those are one contest here
+        c = r["code"][:5] if a.election == "primary" and (r["code"] in OFFICE_BY_CODE or r["code"][:2] in OFFICE_BY_PREFIX) else r["code"]
+        label_codes[(r["cc"], office_of(r), district_of(r))].add(c)
     clash = {k for k, v in label_codes.items() if len(v) > 1}
 
     # Some counties report a precinct in several pieces (e.g. Miami-Dade 2016: one row set per
@@ -162,6 +169,9 @@ def main():
             off = f"{off} (contest {r['code']})"
         cand = special_name(r) or canon.get((r["code"], r["doe_no"]), r["candidate"])
         party = "NA" if special_name(r) else (r["party"] or "NA")
+        if special_name(r) and a.election == "primary" and r["code"][-1:] in ("1", "2") and \
+                (r["code"] in OFFICE_BY_CODE or r["code"][:2] in OFFICE_BY_PREFIX):
+            party = "REP" if r["code"][-1] == "1" else "DEM"     # over/under rows belong to a party's primary
         k = (county, pct, off, dist, party, cand)
         if k in agg:
             n_pieces += 1
@@ -174,7 +184,7 @@ def main():
         out_rows.append([county, pct, off, dist, party, cand, v])
 
     os.makedirs(a.out, exist_ok=True)
-    fn = os.path.join(a.out, f"{a.date}__fl__general__precinct.csv")
+    fn = os.path.join(a.out, f"{a.date}__fl__{a.election}__precinct.csv")
     with open(fn, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(["county", "precinct", "office", "district", "party", "candidate", "votes"])
